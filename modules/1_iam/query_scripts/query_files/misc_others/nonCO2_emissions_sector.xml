@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<queries>
+	<aQuery>
+            <emissionsQueryBuilder title="specific nonCO2 emissions by sector (excluding resource production)">
+                <axis1 name="sector">sector</axis1>
+                <axis2 name="Year">emissions</axis2>
+                <xPath buildList="true" dataName="emissions" group="false" sumAll="false">*[@type = 'sector']//*[@type = 'GHG' and (@name='BC' or @name='BC_AWB' or @name='OC' or @name='OC_AWB' or
+																    @name='NMVOC' or @name='NMVOC_AGR' or @name='NMVOC_AWB' or @name='PM2.5' or
+																    @name='SO2_3' or @name='SO2_3_AWB' or @name='SO2_1' or @name='SO2_1_AWB' or
+																    @name='SO2_2' or @name='SO2_2_AWB' or @name='SO2_4' or @name='SO2_4_AWB' or
+																    @name='SO2' or @name='NOx' or @name='NOx_AGR' or @name='NOx_AWB' or
+																    @name='NH3' or @name='NH3_AGR' or @name='NH3_AWB' or
+																    @name='CH4' or @name='CH4_AGR' or @name='CH4_AWB')]/emissions/node()</xPath>
+                <comments/>
+            </emissionsQueryBuilder>
+	</aQuery>
+</queries>

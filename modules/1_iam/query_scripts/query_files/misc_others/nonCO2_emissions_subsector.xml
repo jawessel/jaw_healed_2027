@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<queries>
+
+	<aQuery>
+            <emissionsQueryBuilder title="specific nonCO2 emissions by subsector (excluding resource production)">
+                <axis1 name="sector">sector</axis1>
+                <axis2 name="Year">emissions</axis2>
+                <xPath buildList="true" dataName="emissions" group="false" sumAll="false">*[@type = 'sector']/*[@type = 'subsector']//*[@type = 'GHG' and (@name='BC' or @name='BC_AWB' or
+																    @name='OC' or @name='OC_AWB' or
+																    @name='NMVOC' or @name='NMVOC_AGR' or @name='NMVOC_AWB' or
+																    @name='PM2.5' or @name='PM10' or
+																    @name='SO2_3' or @name='SO2_3_AWB' or @name='SO2_1' or @name='SO2_1_AWB' or
+																    @name='SO2_2' or @name='SO2_2_AWB' or @name='SO2_4' or @name='SO2_4_AWB' or
+																    @name='SO2' or @name='NOx' or @name='NOx_AGR' or @name='NOx_AWB' or
+																    @name='NH3' or @name='NH3_AGR' or @name='NH3_AWB' or
+																    @name='CO' or @name='CO_AWB' or
+																    @name='CH4' or @name='CH4_AGR' or @name='CH4_AWB')]/emissions/node()</xPath>
+                <comments/>
+            </emissionsQueryBuilder>
+	</aQuery>
+
+	<aQuery>
+            <emissionsQueryBuilder title="nonCO2 emissions by resource production">
+                <axis1 name="GHG">GHG</axis1>
+                <axis2 name="Year">emissions</axis2>
+                <xPath buildList="true" dataName="emissions" group="false" sumAll="false">*[@type = 'resource']//*[@type = 'GHG' and @name != 'CO2' and @name != 'CO2_FUG']/emissions/node()</xPath>
+                <comments/>
+                <labelRewriteList append-values="false">
+                    <level name="GHG">
+                        <rewrite from="CO2_FUG" to="CO2"/>
+                    </level>
+                </labelRewriteList>
+            </emissionsQueryBuilder>
+	</aQuery>
+
+
+</queries>

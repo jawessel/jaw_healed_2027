@@ -1,0 +1,1366 @@
+# Interpolated orginal data into all model years
+sector.name,subsector.name,technology,year,minicam.energy.input,coefficient
+H2 central production,biomass,biomass to H2,1975,elect_td_ind,0.0293653
+H2 central production,biomass,biomass to H2,1990,elect_td_ind,0.0293653
+H2 central production,biomass,biomass to H2,2005,elect_td_ind,0.0293653
+H2 central production,biomass,biomass to H2,2010,elect_td_ind,0.0293653
+H2 central production,biomass,biomass to H2,2015,elect_td_ind,0.0293653
+H2 central production,biomass,biomass to H2,2021,elect_td_ind,0.029102
+H2 central production,biomass,biomass to H2,2025,elect_td_ind,0.0289278
+H2 central production,biomass,biomass to H2,2030,elect_td_ind,0.0287115
+H2 central production,biomass,biomass to H2,2035,elect_td_ind,0.0284969
+H2 central production,biomass,biomass to H2,2040,elect_td_ind,0.0282838
+H2 central production,biomass,biomass to H2,2045,elect_td_ind,0.0280724
+H2 central production,biomass,biomass to H2,2050,elect_td_ind,0.0278625
+H2 central production,biomass,biomass to H2,2055,elect_td_ind,0.0276542
+H2 central production,biomass,biomass to H2,2060,elect_td_ind,0.0274474
+H2 central production,biomass,biomass to H2,2065,elect_td_ind,0.0272422
+H2 central production,biomass,biomass to H2,2070,elect_td_ind,0.0270385
+H2 central production,biomass,biomass to H2,2075,elect_td_ind,0.0268364
+H2 central production,biomass,biomass to H2,2080,elect_td_ind,0.0266358
+H2 central production,biomass,biomass to H2,2085,elect_td_ind,0.0264366
+H2 central production,biomass,biomass to H2,2090,elect_td_ind,0.026239
+H2 central production,biomass,biomass to H2,2095,elect_td_ind,0.0260428
+H2 central production,biomass,biomass to H2,2100,elect_td_ind,0.0258481
+H2 central production,biomass,biomass to H2,1975,regional biomass,2.1939938
+H2 central production,biomass,biomass to H2,1990,regional biomass,2.1939938
+H2 central production,biomass,biomass to H2,2005,regional biomass,2.1939938
+H2 central production,biomass,biomass to H2,2010,regional biomass,2.1939938
+H2 central production,biomass,biomass to H2,2015,regional biomass,2.1939938
+H2 central production,biomass,biomass to H2,2021,regional biomass,2.1757465
+H2 central production,biomass,biomass to H2,2025,regional biomass,2.163666
+H2 central production,biomass,biomass to H2,2030,regional biomass,2.1486597
+H2 central production,biomass,biomass to H2,2035,regional biomass,2.1337574
+H2 central production,biomass,biomass to H2,2040,regional biomass,2.1189585
+H2 central production,biomass,biomass to H2,2045,regional biomass,2.1042622
+H2 central production,biomass,biomass to H2,2050,regional biomass,2.0896679
+H2 central production,biomass,biomass to H2,2055,regional biomass,2.0751748
+H2 central production,biomass,biomass to H2,2060,regional biomass,2.0607822
+H2 central production,biomass,biomass to H2,2065,regional biomass,2.0464894
+H2 central production,biomass,biomass to H2,2070,regional biomass,2.0322957
+H2 central production,biomass,biomass to H2,2075,regional biomass,2.0182005
+H2 central production,biomass,biomass to H2,2080,regional biomass,2.0042031
+H2 central production,biomass,biomass to H2,2085,regional biomass,1.9903027
+H2 central production,biomass,biomass to H2,2090,regional biomass,1.9764987
+H2 central production,biomass,biomass to H2,2095,regional biomass,1.9627905
+H2 central production,biomass,biomass to H2,2100,regional biomass,1.9491773
+H2 central production,biomass,biomass to H2,1975,regional natural gas,0.0517428
+H2 central production,biomass,biomass to H2,1990,regional natural gas,0.0517428
+H2 central production,biomass,biomass to H2,2005,regional natural gas,0.0517428
+H2 central production,biomass,biomass to H2,2010,regional natural gas,0.0517428
+H2 central production,biomass,biomass to H2,2015,regional natural gas,0.0517428
+H2 central production,biomass,biomass to H2,2021,regional natural gas,0.043813
+H2 central production,biomass,biomass to H2,2025,regional natural gas,0.0392137
+H2 central production,biomass,biomass to H2,2030,regional natural gas,0.0341375
+H2 central production,biomass,biomass to H2,2035,regional natural gas,0.0297184
+H2 central production,biomass,biomass to H2,2040,regional natural gas,0.0258714
+H2 central production,biomass,biomass to H2,2045,regional natural gas,0.0246394
+H2 central production,biomass,biomass to H2,2050,regional natural gas,0.0246394
+H2 central production,biomass,biomass to H2,2055,regional natural gas,0.0246394
+H2 central production,biomass,biomass to H2,2060,regional natural gas,0.0246394
+H2 central production,biomass,biomass to H2,2065,regional natural gas,0.0246394
+H2 central production,biomass,biomass to H2,2070,regional natural gas,0.0246394
+H2 central production,biomass,biomass to H2,2075,regional natural gas,0.0246394
+H2 central production,biomass,biomass to H2,2080,regional natural gas,0.0246394
+H2 central production,biomass,biomass to H2,2085,regional natural gas,0.0246394
+H2 central production,biomass,biomass to H2,2090,regional natural gas,0.0246394
+H2 central production,biomass,biomass to H2,2095,regional natural gas,0.0246394
+H2 central production,biomass,biomass to H2,2100,regional natural gas,0.0246394
+H2 central production,biomass,biomass to H2,1975,water_td_ind_C,0.1030951
+H2 central production,biomass,biomass to H2,1990,water_td_ind_C,0.1030951
+H2 central production,biomass,biomass to H2,2005,water_td_ind_C,0.1030951
+H2 central production,biomass,biomass to H2,2010,water_td_ind_C,0.1030951
+H2 central production,biomass,biomass to H2,2015,water_td_ind_C,0.1030951
+H2 central production,biomass,biomass to H2,2021,water_td_ind_C,0.1024378
+H2 central production,biomass,biomass to H2,2025,water_td_ind_C,0.1020019
+H2 central production,biomass,biomass to H2,2030,water_td_ind_C,0.1014597
+H2 central production,biomass,biomass to H2,2035,water_td_ind_C,0.1009204
+H2 central production,biomass,biomass to H2,2040,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2,2045,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2,2050,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2,2055,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2,2060,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2,2065,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2,2070,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2,2075,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2,2080,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2,2085,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2,2090,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2,2095,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2,2100,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2,1975,water_td_ind_W,0.1061212
+H2 central production,biomass,biomass to H2,1990,water_td_ind_W,0.1061212
+H2 central production,biomass,biomass to H2,2005,water_td_ind_W,0.1061212
+H2 central production,biomass,biomass to H2,2010,water_td_ind_W,0.1061212
+H2 central production,biomass,biomass to H2,2015,water_td_ind_W,0.1061212
+H2 central production,biomass,biomass to H2,2021,water_td_ind_W,0.105434
+H2 central production,biomass,biomass to H2,2025,water_td_ind_W,0.1049784
+H2 central production,biomass,biomass to H2,2030,water_td_ind_W,0.1044116
+H2 central production,biomass,biomass to H2,2035,water_td_ind_W,0.1038478
+H2 central production,biomass,biomass to H2,2040,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2,2045,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2,2050,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2,2055,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2,2060,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2,2065,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2,2070,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2,2075,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2,2080,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2,2085,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2,2090,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2,2095,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2,2100,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2 CCS,1975,elect_td_ind,0.035866
+H2 central production,biomass,biomass to H2 CCS,1990,elect_td_ind,0.035866
+H2 central production,biomass,biomass to H2 CCS,2005,elect_td_ind,0.035866
+H2 central production,biomass,biomass to H2 CCS,2010,elect_td_ind,0.035866
+H2 central production,biomass,biomass to H2 CCS,2015,elect_td_ind,0.035866
+H2 central production,biomass,biomass to H2 CCS,2021,elect_td_ind,0.0346749
+H2 central production,biomass,biomass to H2 CCS,2025,elect_td_ind,0.0339664
+H2 central production,biomass,biomass to H2 CCS,2030,elect_td_ind,0.0331619
+H2 central production,biomass,biomass to H2 CCS,2035,elect_td_ind,0.0324347
+H2 central production,biomass,biomass to H2 CCS,2040,elect_td_ind,0.0317736
+H2 central production,biomass,biomass to H2 CCS,2045,elect_td_ind,0.0311695
+H2 central production,biomass,biomass to H2 CCS,2050,elect_td_ind,0.0306145
+H2 central production,biomass,biomass to H2 CCS,2055,elect_td_ind,0.0301021
+H2 central production,biomass,biomass to H2 CCS,2060,elect_td_ind,0.0296271
+H2 central production,biomass,biomass to H2 CCS,2065,elect_td_ind,0.0291846
+H2 central production,biomass,biomass to H2 CCS,2070,elect_td_ind,0.0287709
+H2 central production,biomass,biomass to H2 CCS,2075,elect_td_ind,0.0283824
+H2 central production,biomass,biomass to H2 CCS,2080,elect_td_ind,0.0280164
+H2 central production,biomass,biomass to H2 CCS,2085,elect_td_ind,0.0276702
+H2 central production,biomass,biomass to H2 CCS,2090,elect_td_ind,0.0273417
+H2 central production,biomass,biomass to H2 CCS,2095,elect_td_ind,0.027029
+H2 central production,biomass,biomass to H2 CCS,2100,elect_td_ind,0.0267304
+H2 central production,biomass,biomass to H2 CCS,1975,regional biomass,2.6796871
+H2 central production,biomass,biomass to H2 CCS,1990,regional biomass,2.6796871
+H2 central production,biomass,biomass to H2 CCS,2005,regional biomass,2.6796871
+H2 central production,biomass,biomass to H2 CCS,2010,regional biomass,2.6796871
+H2 central production,biomass,biomass to H2 CCS,2015,regional biomass,2.6796871
+H2 central production,biomass,biomass to H2 CCS,2021,regional biomass,2.5927181
+H2 central production,biomass,biomass to H2 CCS,2025,regional biomass,2.5410122
+H2 central production,biomass,biomass to H2 CCS,2030,regional biomass,2.4823324
+H2 central production,biomass,biomass to H2 CCS,2035,regional biomass,2.4293383
+H2 central production,biomass,biomass to H2 CCS,2040,regional biomass,2.3812071
+H2 central production,biomass,biomass to H2 CCS,2045,regional biomass,2.3372593
+H2 central production,biomass,biomass to H2 CCS,2050,regional biomass,2.2969295
+H2 central production,biomass,biomass to H2 CCS,2055,regional biomass,2.2597434
+H2 central production,biomass,biomass to H2 CCS,2060,regional biomass,2.2253008
+H2 central production,biomass,biomass to H2 CCS,2065,regional biomass,2.1932618
+H2 central production,biomass,biomass to H2 CCS,2070,regional biomass,2.1633362
+H2 central production,biomass,biomass to H2 CCS,2075,regional biomass,2.1352752
+H2 central production,biomass,biomass to H2 CCS,2080,regional biomass,2.1088642
+H2 central production,biomass,biomass to H2 CCS,2085,regional biomass,2.0839176
+H2 central production,biomass,biomass to H2 CCS,2090,regional biomass,2.0602742
+H2 central production,biomass,biomass to H2 CCS,2095,regional biomass,2.0377937
+H2 central production,biomass,biomass to H2 CCS,2100,regional biomass,2.0163533
+H2 central production,biomass,biomass to H2 CCS,1975,regional natural gas,0.0631973
+H2 central production,biomass,biomass to H2 CCS,1990,regional natural gas,0.0631973
+H2 central production,biomass,biomass to H2 CCS,2005,regional natural gas,0.0631973
+H2 central production,biomass,biomass to H2 CCS,2010,regional natural gas,0.0631973
+H2 central production,biomass,biomass to H2 CCS,2015,regional natural gas,0.0631973
+H2 central production,biomass,biomass to H2 CCS,2021,regional natural gas,0.050787
+H2 central production,biomass,biomass to H2 CCS,2025,regional natural gas,0.0442653
+H2 central production,biomass,biomass to H2 CCS,2030,regional natural gas,0.0375366
+H2 central production,biomass,biomass to H2 CCS,2035,regional natural gas,0.0320191
+H2 central production,biomass,biomass to H2 CCS,2040,regional natural gas,0.0274357
+H2 central production,biomass,biomass to H2 CCS,2045,regional natural gas,0.0259224
+H2 central production,biomass,biomass to H2 CCS,2050,regional natural gas,0.0258035
+H2 central production,biomass,biomass to H2 CCS,2055,regional natural gas,0.0256961
+H2 central production,biomass,biomass to H2 CCS,2060,regional natural gas,0.0255989
+H2 central production,biomass,biomass to H2 CCS,2065,regional natural gas,0.025511
+H2 central production,biomass,biomass to H2 CCS,2070,regional natural gas,0.0254313
+H2 central production,biomass,biomass to H2 CCS,2075,regional natural gas,0.0253592
+H2 central production,biomass,biomass to H2 CCS,2080,regional natural gas,0.0252938
+H2 central production,biomass,biomass to H2 CCS,2085,regional natural gas,0.0252345
+H2 central production,biomass,biomass to H2 CCS,2090,regional natural gas,0.0251806
+H2 central production,biomass,biomass to H2 CCS,2095,regional natural gas,0.0251318
+H2 central production,biomass,biomass to H2 CCS,2100,regional natural gas,0.0250874
+H2 central production,biomass,biomass to H2 CCS,1975,water_td_ind_C,0.1030951
+H2 central production,biomass,biomass to H2 CCS,1990,water_td_ind_C,0.1030951
+H2 central production,biomass,biomass to H2 CCS,2005,water_td_ind_C,0.1030951
+H2 central production,biomass,biomass to H2 CCS,2010,water_td_ind_C,0.1030951
+H2 central production,biomass,biomass to H2 CCS,2015,water_td_ind_C,0.1030951
+H2 central production,biomass,biomass to H2 CCS,2021,water_td_ind_C,0.1024378
+H2 central production,biomass,biomass to H2 CCS,2025,water_td_ind_C,0.1020019
+H2 central production,biomass,biomass to H2 CCS,2030,water_td_ind_C,0.1014597
+H2 central production,biomass,biomass to H2 CCS,2035,water_td_ind_C,0.1009204
+H2 central production,biomass,biomass to H2 CCS,2040,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2 CCS,2045,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2 CCS,2050,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2 CCS,2055,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2 CCS,2060,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2 CCS,2065,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2 CCS,2070,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2 CCS,2075,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2 CCS,2080,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2 CCS,2085,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2 CCS,2090,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2 CCS,2095,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2 CCS,2100,water_td_ind_C,0.1003839
+H2 central production,biomass,biomass to H2 CCS,1975,water_td_ind_W,0.1061212
+H2 central production,biomass,biomass to H2 CCS,1990,water_td_ind_W,0.1061212
+H2 central production,biomass,biomass to H2 CCS,2005,water_td_ind_W,0.1061212
+H2 central production,biomass,biomass to H2 CCS,2010,water_td_ind_W,0.1061212
+H2 central production,biomass,biomass to H2 CCS,2015,water_td_ind_W,0.1061212
+H2 central production,biomass,biomass to H2 CCS,2021,water_td_ind_W,0.105434
+H2 central production,biomass,biomass to H2 CCS,2025,water_td_ind_W,0.1049784
+H2 central production,biomass,biomass to H2 CCS,2030,water_td_ind_W,0.1044116
+H2 central production,biomass,biomass to H2 CCS,2035,water_td_ind_W,0.1038478
+H2 central production,biomass,biomass to H2 CCS,2040,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2 CCS,2045,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2 CCS,2050,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2 CCS,2055,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2 CCS,2060,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2 CCS,2065,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2 CCS,2070,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2 CCS,2075,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2 CCS,2080,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2 CCS,2085,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2 CCS,2090,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2 CCS,2095,water_td_ind_W,0.1032871
+H2 central production,biomass,biomass to H2 CCS,2100,water_td_ind_W,0.1032871
+H2 central production,coal,coal chemical,1975,elect_td_ind,0.0363864
+H2 central production,coal,coal chemical,1990,elect_td_ind,0.0363864
+H2 central production,coal,coal chemical,2005,elect_td_ind,0.0363864
+H2 central production,coal,coal chemical,2010,elect_td_ind,0.0363864
+H2 central production,coal,coal chemical,2015,elect_td_ind,0.0363864
+H2 central production,coal,coal chemical,2021,elect_td_ind,0.0360602
+H2 central production,coal,coal chemical,2025,elect_td_ind,0.0358443
+H2 central production,coal,coal chemical,2030,elect_td_ind,0.0355763
+H2 central production,coal,coal chemical,2035,elect_td_ind,0.0353104
+H2 central production,coal,coal chemical,2040,elect_td_ind,0.0350464
+H2 central production,coal,coal chemical,2045,elect_td_ind,0.0347843
+H2 central production,coal,coal chemical,2050,elect_td_ind,0.0345243
+H2 central production,coal,coal chemical,2055,elect_td_ind,0.0342662
+H2 central production,coal,coal chemical,2060,elect_td_ind,0.03401
+H2 central production,coal,coal chemical,2065,elect_td_ind,0.0338478
+H2 central production,coal,coal chemical,2070,elect_td_ind,0.0338478
+H2 central production,coal,coal chemical,2075,elect_td_ind,0.0338478
+H2 central production,coal,coal chemical,2080,elect_td_ind,0.0338478
+H2 central production,coal,coal chemical,2085,elect_td_ind,0.0338478
+H2 central production,coal,coal chemical,2090,elect_td_ind,0.0338478
+H2 central production,coal,coal chemical,2095,elect_td_ind,0.0338478
+H2 central production,coal,coal chemical,2100,elect_td_ind,0.0338478
+H2 central production,coal,coal chemical,1975,regional coal,1.5050165
+H2 central production,coal,coal chemical,1990,regional coal,1.5050165
+H2 central production,coal,coal chemical,2005,regional coal,1.5050165
+H2 central production,coal,coal chemical,2010,regional coal,1.5050165
+H2 central production,coal,coal chemical,2015,regional coal,1.5050165
+H2 central production,coal,coal chemical,2021,regional coal,1.4924994
+H2 central production,coal,coal chemical,2025,regional coal,1.4842125
+H2 central production,coal,coal chemical,2030,regional coal,1.4739186
+H2 central production,coal,coal chemical,2035,regional coal,1.463696
+H2 central production,coal,coal chemical,2040,regional coal,1.4535444
+H2 central production,coal,coal chemical,2045,regional coal,1.4434632
+H2 central production,coal,coal chemical,2050,regional coal,1.4334519
+H2 central production,coal,coal chemical,2055,regional coal,1.42351
+H2 central production,coal,coal chemical,2060,regional coal,1.4136371
+H2 central production,coal,coal chemical,2065,regional coal,1.4038327
+H2 central production,coal,coal chemical,2070,regional coal,1.4000154
+H2 central production,coal,coal chemical,2075,regional coal,1.4000154
+H2 central production,coal,coal chemical,2080,regional coal,1.4000154
+H2 central production,coal,coal chemical,2085,regional coal,1.4000154
+H2 central production,coal,coal chemical,2090,regional coal,1.4000154
+H2 central production,coal,coal chemical,2095,regional coal,1.4000154
+H2 central production,coal,coal chemical,2100,regional coal,1.4000154
+H2 central production,coal,coal chemical,1975,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,1990,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2005,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2010,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2015,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2021,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2025,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2030,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2035,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2040,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2045,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2050,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2055,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2060,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2065,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2070,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2075,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2080,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2085,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2090,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2095,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,2100,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical,1975,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,1990,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2005,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2010,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2015,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2021,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2025,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2030,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2035,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2040,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2045,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2050,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2055,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2060,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2065,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2070,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2075,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2080,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2085,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2090,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2095,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical,2100,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,1975,elect_td_ind,0.0443391
+H2 central production,coal,coal chemical CCS,1990,elect_td_ind,0.0443391
+H2 central production,coal,coal chemical CCS,2005,elect_td_ind,0.0443391
+H2 central production,coal,coal chemical CCS,2010,elect_td_ind,0.0443391
+H2 central production,coal,coal chemical CCS,2015,elect_td_ind,0.0443391
+H2 central production,coal,coal chemical CCS,2021,elect_td_ind,0.0427498
+H2 central production,coal,coal chemical CCS,2025,elect_td_ind,0.0418193
+H2 central production,coal,coal chemical CCS,2030,elect_td_ind,0.040776
+H2 central production,coal,coal chemical CCS,2035,elect_td_ind,0.0398452
+H2 central production,coal,coal chemical CCS,2040,elect_td_ind,0.0390088
+H2 central production,coal,coal chemical CCS,2045,elect_td_ind,0.0382523
+H2 central production,coal,coal chemical CCS,2050,elect_td_ind,0.0375638
+H2 central production,coal,coal chemical CCS,2055,elect_td_ind,0.0369334
+H2 central production,coal,coal chemical CCS,2060,elect_td_ind,0.0363531
+H2 central production,coal,coal chemical CCS,2065,elect_td_ind,0.0359198
+H2 central production,coal,coal chemical CCS,2070,elect_td_ind,0.0356996
+H2 central production,coal,coal chemical CCS,2075,elect_td_ind,0.0355039
+H2 central production,coal,coal chemical CCS,2080,elect_td_ind,0.0353297
+H2 central production,coal,coal chemical CCS,2085,elect_td_ind,0.0351745
+H2 central production,coal,coal chemical CCS,2090,elect_td_ind,0.0350361
+H2 central production,coal,coal chemical CCS,2095,elect_td_ind,0.0349126
+H2 central production,coal,coal chemical CCS,2100,elect_td_ind,0.0348023
+H2 central production,coal,coal chemical CCS,1975,regional coal,1.8339572
+H2 central production,coal,coal chemical CCS,1990,regional coal,1.8339572
+H2 central production,coal,coal chemical CCS,2005,regional coal,1.8339572
+H2 central production,coal,coal chemical CCS,2010,regional coal,1.8339572
+H2 central production,coal,coal chemical CCS,2015,regional coal,1.8339572
+H2 central production,coal,coal chemical CCS,2021,regional coal,1.7695907
+H2 central production,coal,coal chemical CCS,2025,regional coal,1.7319333
+H2 central production,coal,coal chemical CCS,2030,regional coal,1.6897446
+H2 central production,coal,coal chemical CCS,2035,regional coal,1.6521394
+H2 central production,coal,coal chemical CCS,2040,regional coal,1.6183864
+H2 central production,coal,coal chemical CCS,2045,regional coal,1.5878935
+H2 central production,coal,coal chemical CCS,2050,regional coal,1.5601769
+H2 central production,coal,coal chemical CCS,2055,regional coal,1.5348375
+H2 central production,coal,coal chemical CCS,2060,regional coal,1.5115437
+H2 central production,coal,coal chemical CCS,2065,regional coal,1.4900182
+H2 central production,coal,coal chemical CCS,2070,regional coal,1.4766103
+H2 central production,coal,coal chemical CCS,2075,regional coal,1.4685147
+H2 central production,coal,coal chemical CCS,2080,regional coal,1.4613103
+H2 central production,coal,coal chemical CCS,2085,regional coal,1.4548919
+H2 central production,coal,coal chemical CCS,2090,regional coal,1.4491683
+H2 central production,coal,coal chemical CCS,2095,regional coal,1.4440596
+H2 central production,coal,coal chemical CCS,2100,regional coal,1.4394964
+H2 central production,coal,coal chemical CCS,1975,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,1990,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2005,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2010,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2015,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2021,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2025,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2030,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2035,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2040,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2045,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2050,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2055,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2060,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2065,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2070,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2075,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2080,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2085,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2090,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2095,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,2100,water_td_ind_C,0.3167924
+H2 central production,coal,coal chemical CCS,1975,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,1990,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2005,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2010,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2015,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2021,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2025,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2030,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2035,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2040,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2045,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2050,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2055,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2060,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2065,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2070,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2075,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2080,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2085,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2090,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2095,water_td_ind_W,0.3167924
+H2 central production,coal,coal chemical CCS,2100,water_td_ind_W,0.3167924
+H2 central production,electricity,electrolysis,1975,elect_td_ind,1.626122
+H2 central production,electricity,electrolysis,1990,elect_td_ind,1.626122
+H2 central production,electricity,electrolysis,2005,elect_td_ind,1.626122
+H2 central production,electricity,electrolysis,2010,elect_td_ind,1.626122
+H2 central production,electricity,electrolysis,2015,elect_td_ind,1.626122
+H2 central production,electricity,electrolysis,2021,elect_td_ind,1.5957725
+H2 central production,electricity,electrolysis,2025,elect_td_ind,1.5758547999999999
+H2 central production,electricity,electrolysis,2030,elect_td_ind,1.551307
+H2 central production,electricity,electrolysis,2035,elect_td_ind,1.5271415
+H2 central production,electricity,electrolysis,2040,elect_td_ind,1.5033525
+H2 central production,electricity,electrolysis,2045,elect_td_ind,1.479934
+H2 central production,electricity,electrolysis,2050,elect_td_ind,1.4568804
+H2 central production,electricity,electrolysis,2055,elect_td_ind,1.4341858
+H2 central production,electricity,electrolysis,2060,elect_td_ind,1.4118448
+H2 central production,electricity,electrolysis,2065,elect_td_ind,1.3898518
+H2 central production,electricity,electrolysis,2070,elect_td_ind,1.3780695
+H2 central production,electricity,electrolysis,2075,elect_td_ind,1.3780695
+H2 central production,electricity,electrolysis,2080,elect_td_ind,1.3780695
+H2 central production,electricity,electrolysis,2085,elect_td_ind,1.3780695
+H2 central production,electricity,electrolysis,2090,elect_td_ind,1.3780695
+H2 central production,electricity,electrolysis,2095,elect_td_ind,1.3780695
+H2 central production,electricity,electrolysis,2100,elect_td_ind,1.3780695
+H2 central production,electricity,electrolysis,1975,water_td_ind_C,0.1498923
+H2 central production,electricity,electrolysis,1990,water_td_ind_C,0.1498923
+H2 central production,electricity,electrolysis,2005,water_td_ind_C,0.1498923
+H2 central production,electricity,electrolysis,2010,water_td_ind_C,0.1498923
+H2 central production,electricity,electrolysis,2015,water_td_ind_C,0.1498923
+H2 central production,electricity,electrolysis,2021,water_td_ind_C,0.1435904
+H2 central production,electricity,electrolysis,2025,water_td_ind_C,0.1395371
+H2 central production,electricity,electrolysis,2030,water_td_ind_C,0.134631
+H2 central production,electricity,electrolysis,2035,water_td_ind_C,0.1298973
+H2 central production,electricity,electrolysis,2040,water_td_ind_C,0.1253301
+H2 central production,electricity,electrolysis,2045,water_td_ind_C,0.1253301
+H2 central production,electricity,electrolysis,2050,water_td_ind_C,0.1253301
+H2 central production,electricity,electrolysis,2055,water_td_ind_C,0.1253301
+H2 central production,electricity,electrolysis,2060,water_td_ind_C,0.1253301
+H2 central production,electricity,electrolysis,2065,water_td_ind_C,0.1253301
+H2 central production,electricity,electrolysis,2070,water_td_ind_C,0.1253301
+H2 central production,electricity,electrolysis,2075,water_td_ind_C,0.1253301
+H2 central production,electricity,electrolysis,2080,water_td_ind_C,0.1253301
+H2 central production,electricity,electrolysis,2085,water_td_ind_C,0.1253301
+H2 central production,electricity,electrolysis,2090,water_td_ind_C,0.1253301
+H2 central production,electricity,electrolysis,2095,water_td_ind_C,0.1253301
+H2 central production,electricity,electrolysis,2100,water_td_ind_C,0.1253301
+H2 central production,electricity,electrolysis,1975,water_td_ind_W,0.1498923
+H2 central production,electricity,electrolysis,1990,water_td_ind_W,0.1498923
+H2 central production,electricity,electrolysis,2005,water_td_ind_W,0.1498923
+H2 central production,electricity,electrolysis,2010,water_td_ind_W,0.1498923
+H2 central production,electricity,electrolysis,2015,water_td_ind_W,0.1498923
+H2 central production,electricity,electrolysis,2021,water_td_ind_W,0.1435904
+H2 central production,electricity,electrolysis,2025,water_td_ind_W,0.1395371
+H2 central production,electricity,electrolysis,2030,water_td_ind_W,0.134631
+H2 central production,electricity,electrolysis,2035,water_td_ind_W,0.1298973
+H2 central production,electricity,electrolysis,2040,water_td_ind_W,0.1253301
+H2 central production,electricity,electrolysis,2045,water_td_ind_W,0.1253301
+H2 central production,electricity,electrolysis,2050,water_td_ind_W,0.1253301
+H2 central production,electricity,electrolysis,2055,water_td_ind_W,0.1253301
+H2 central production,electricity,electrolysis,2060,water_td_ind_W,0.1253301
+H2 central production,electricity,electrolysis,2065,water_td_ind_W,0.1253301
+H2 central production,electricity,electrolysis,2070,water_td_ind_W,0.1253301
+H2 central production,electricity,electrolysis,2075,water_td_ind_W,0.1253301
+H2 central production,electricity,electrolysis,2080,water_td_ind_W,0.1253301
+H2 central production,electricity,electrolysis,2085,water_td_ind_W,0.1253301
+H2 central production,electricity,electrolysis,2090,water_td_ind_W,0.1253301
+H2 central production,electricity,electrolysis,2095,water_td_ind_W,0.1253301
+H2 central production,electricity,electrolysis,2100,water_td_ind_W,0.1253301
+H2 central production,gas,gas ATR CCS,1975,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,1990,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2005,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2010,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2015,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2021,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2025,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2030,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2035,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2040,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2045,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2050,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2055,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2060,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2065,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2070,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2075,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2080,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2085,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2090,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2095,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,2100,elect_td_ind,0.1046641
+H2 central production,gas,gas ATR CCS,1975,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,1990,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2005,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2010,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2015,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2021,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2025,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2030,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2035,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2040,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2045,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2050,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2055,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2060,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2065,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2070,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2075,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2080,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2085,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2090,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2095,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,2100,regional natural gas,1.3838498
+H2 central production,gas,gas ATR CCS,1975,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,1990,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2005,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2010,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2015,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2021,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2025,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2030,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2035,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2040,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2045,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2050,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2055,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2060,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2065,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2070,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2075,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2080,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2085,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2090,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2095,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,2100,water_td_ind_C,0.2556986
+H2 central production,gas,gas ATR CCS,1975,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,1990,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2005,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2010,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2015,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2021,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2025,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2030,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2035,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2040,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2045,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2050,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2055,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2060,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2065,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2070,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2075,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2080,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2085,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2090,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2095,water_td_ind_W,0.2556986
+H2 central production,gas,gas ATR CCS,2100,water_td_ind_W,0.2556986
+H2 central production,gas,natural gas steam reforming,1975,elect_td_ind,0.0170535
+H2 central production,gas,natural gas steam reforming,1990,elect_td_ind,0.0170535
+H2 central production,gas,natural gas steam reforming,2005,elect_td_ind,0.0170535
+H2 central production,gas,natural gas steam reforming,2010,elect_td_ind,0.0170535
+H2 central production,gas,natural gas steam reforming,2015,elect_td_ind,0.0170535
+H2 central production,gas,natural gas steam reforming,2021,elect_td_ind,0.0172688
+H2 central production,gas,natural gas steam reforming,2025,elect_td_ind,0.0174138
+H2 central production,gas,natural gas steam reforming,2030,elect_td_ind,0.0175968
+H2 central production,gas,natural gas steam reforming,2035,elect_td_ind,0.0177817
+H2 central production,gas,natural gas steam reforming,2040,elect_td_ind,0.0179686
+H2 central production,gas,natural gas steam reforming,2045,elect_td_ind,0.0179686
+H2 central production,gas,natural gas steam reforming,2050,elect_td_ind,0.0179686
+H2 central production,gas,natural gas steam reforming,2055,elect_td_ind,0.0179686
+H2 central production,gas,natural gas steam reforming,2060,elect_td_ind,0.0179686
+H2 central production,gas,natural gas steam reforming,2065,elect_td_ind,0.0179686
+H2 central production,gas,natural gas steam reforming,2070,elect_td_ind,0.0179686
+H2 central production,gas,natural gas steam reforming,2075,elect_td_ind,0.0179686
+H2 central production,gas,natural gas steam reforming,2080,elect_td_ind,0.0179686
+H2 central production,gas,natural gas steam reforming,2085,elect_td_ind,0.0179686
+H2 central production,gas,natural gas steam reforming,2090,elect_td_ind,0.0179686
+H2 central production,gas,natural gas steam reforming,2095,elect_td_ind,0.0179686
+H2 central production,gas,natural gas steam reforming,2100,elect_td_ind,0.0179686
+H2 central production,gas,natural gas steam reforming,1975,regional natural gas,1.3712669
+H2 central production,gas,natural gas steam reforming,1990,regional natural gas,1.3712669
+H2 central production,gas,natural gas steam reforming,2005,regional natural gas,1.3712669
+H2 central production,gas,natural gas steam reforming,2010,regional natural gas,1.3712669
+H2 central production,gas,natural gas steam reforming,2015,regional natural gas,1.3712669
+H2 central production,gas,natural gas steam reforming,2021,regional natural gas,1.3707475
+H2 central production,gas,natural gas steam reforming,2025,regional natural gas,1.3704014
+H2 central production,gas,natural gas steam reforming,2030,regional natural gas,1.3699688
+H2 central production,gas,natural gas steam reforming,2035,regional natural gas,1.3695364
+H2 central production,gas,natural gas steam reforming,2040,regional natural gas,1.3691041
+H2 central production,gas,natural gas steam reforming,2045,regional natural gas,1.3686719
+H2 central production,gas,natural gas steam reforming,2050,regional natural gas,1.3682399
+H2 central production,gas,natural gas steam reforming,2055,regional natural gas,1.367808
+H2 central production,gas,natural gas steam reforming,2060,regional natural gas,1.3673762
+H2 central production,gas,natural gas steam reforming,2065,regional natural gas,1.3669446
+H2 central production,gas,natural gas steam reforming,2070,regional natural gas,1.3665131
+H2 central production,gas,natural gas steam reforming,2075,regional natural gas,1.3660818
+H2 central production,gas,natural gas steam reforming,2080,regional natural gas,1.3656506
+H2 central production,gas,natural gas steam reforming,2085,regional natural gas,1.3652195
+H2 central production,gas,natural gas steam reforming,2090,regional natural gas,1.3647885
+H2 central production,gas,natural gas steam reforming,2095,regional natural gas,1.3643577
+H2 central production,gas,natural gas steam reforming,2100,regional natural gas,1.3639271
+H2 central production,gas,natural gas steam reforming,1975,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,1990,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2005,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2010,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2015,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2021,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2025,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2030,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2035,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2040,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2045,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2050,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2055,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2060,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2065,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2070,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2075,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2080,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2085,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2090,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2095,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,2100,water_td_ind_C,0.135285
+H2 central production,gas,natural gas steam reforming,1975,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,1990,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2005,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2010,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2015,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2021,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2025,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2030,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2035,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2040,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2045,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2050,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2055,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2060,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2065,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2070,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2075,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2080,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2085,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2090,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2095,water_td_ind_W,0.1527264
+H2 central production,gas,natural gas steam reforming,2100,water_td_ind_W,0.1527264
+H2 central production,nuclear,electrolysis,1975,nuclearFuelGenIII,3.7970219
+H2 central production,nuclear,electrolysis,1990,nuclearFuelGenIII,3.7970219
+H2 central production,nuclear,electrolysis,2005,nuclearFuelGenIII,3.7970219
+H2 central production,nuclear,electrolysis,2010,nuclearFuelGenIII,3.7970219
+H2 central production,nuclear,electrolysis,2015,nuclearFuelGenIII,3.7970219
+H2 central production,nuclear,electrolysis,2021,nuclearFuelGenIII,3.73723
+H2 central production,nuclear,electrolysis,2025,nuclearFuelGenIII,3.6981777
+H2 central production,nuclear,electrolysis,2030,nuclearFuelGenIII,3.6502452
+H2 central production,nuclear,electrolysis,2035,nuclearFuelGenIII,3.6032663
+H2 central production,nuclear,electrolysis,2040,nuclearFuelGenIII,3.557213
+H2 central production,nuclear,electrolysis,2045,nuclearFuelGenIII,3.5120578
+H2 central production,nuclear,electrolysis,2050,nuclearFuelGenIII,3.4677746
+H2 central production,nuclear,electrolysis,2055,nuclearFuelGenIII,3.4370737
+H2 central production,nuclear,electrolysis,2060,nuclearFuelGenIII,3.4082152
+H2 central production,nuclear,electrolysis,2065,nuclearFuelGenIII,3.3796283
+H2 central production,nuclear,electrolysis,2070,nuclearFuelGenIII,3.3513106
+H2 central production,nuclear,electrolysis,2075,nuclearFuelGenIII,3.3232595
+H2 central production,nuclear,electrolysis,2080,nuclearFuelGenIII,3.2954725
+H2 central production,nuclear,electrolysis,2085,nuclearFuelGenIII,3.2679471
+H2 central production,nuclear,electrolysis,2090,nuclearFuelGenIII,3.2467929
+H2 central production,nuclear,electrolysis,2095,nuclearFuelGenIII,3.2467929
+H2 central production,nuclear,electrolysis,2100,nuclearFuelGenIII,3.2467929
+H2 central production,nuclear,electrolysis,1975,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,1990,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2005,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2010,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2015,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2021,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2025,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2030,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2035,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2040,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2045,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2050,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2055,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2060,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2065,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2070,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2075,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2080,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2085,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2090,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2095,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,2100,water_td_ind_C,0.0743447
+H2 central production,nuclear,electrolysis,1975,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,1990,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2005,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2010,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2015,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2021,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2025,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2030,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2035,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2040,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2045,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2050,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2055,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2060,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2065,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2070,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2075,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2080,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2085,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2090,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2095,water_td_ind_W,0.0743447
+H2 central production,nuclear,electrolysis,2100,water_td_ind_W,0.0743447
+H2 central production,solar,electrolysis,1975,global solar resource,1.626122
+H2 central production,solar,electrolysis,1990,global solar resource,1.626122
+H2 central production,solar,electrolysis,2005,global solar resource,1.626122
+H2 central production,solar,electrolysis,2010,global solar resource,1.626122
+H2 central production,solar,electrolysis,2015,global solar resource,1.626122
+H2 central production,solar,electrolysis,2021,global solar resource,1.5957725
+H2 central production,solar,electrolysis,2025,global solar resource,1.5758547999999999
+H2 central production,solar,electrolysis,2030,global solar resource,1.551307
+H2 central production,solar,electrolysis,2035,global solar resource,1.5271415
+H2 central production,solar,electrolysis,2040,global solar resource,1.5033525
+H2 central production,solar,electrolysis,2045,global solar resource,1.479934
+H2 central production,solar,electrolysis,2050,global solar resource,1.4568804
+H2 central production,solar,electrolysis,2055,global solar resource,1.4341858
+H2 central production,solar,electrolysis,2060,global solar resource,1.4118448
+H2 central production,solar,electrolysis,2065,global solar resource,1.3898518
+H2 central production,solar,electrolysis,2070,global solar resource,1.3780695
+H2 central production,solar,electrolysis,2075,global solar resource,1.3780695
+H2 central production,solar,electrolysis,2080,global solar resource,1.3780695
+H2 central production,solar,electrolysis,2085,global solar resource,1.3780695
+H2 central production,solar,electrolysis,2090,global solar resource,1.3780695
+H2 central production,solar,electrolysis,2095,global solar resource,1.3780695
+H2 central production,solar,electrolysis,2100,global solar resource,1.3780695
+H2 central production,solar,electrolysis,1975,water_td_ind_C,0.1498923
+H2 central production,solar,electrolysis,1990,water_td_ind_C,0.1498923
+H2 central production,solar,electrolysis,2005,water_td_ind_C,0.1498923
+H2 central production,solar,electrolysis,2010,water_td_ind_C,0.1498923
+H2 central production,solar,electrolysis,2015,water_td_ind_C,0.1498923
+H2 central production,solar,electrolysis,2021,water_td_ind_C,0.1435904
+H2 central production,solar,electrolysis,2025,water_td_ind_C,0.1395371
+H2 central production,solar,electrolysis,2030,water_td_ind_C,0.134631
+H2 central production,solar,electrolysis,2035,water_td_ind_C,0.1298973
+H2 central production,solar,electrolysis,2040,water_td_ind_C,0.1253301
+H2 central production,solar,electrolysis,2045,water_td_ind_C,0.1253301
+H2 central production,solar,electrolysis,2050,water_td_ind_C,0.1253301
+H2 central production,solar,electrolysis,2055,water_td_ind_C,0.1253301
+H2 central production,solar,electrolysis,2060,water_td_ind_C,0.1253301
+H2 central production,solar,electrolysis,2065,water_td_ind_C,0.1253301
+H2 central production,solar,electrolysis,2070,water_td_ind_C,0.1253301
+H2 central production,solar,electrolysis,2075,water_td_ind_C,0.1253301
+H2 central production,solar,electrolysis,2080,water_td_ind_C,0.1253301
+H2 central production,solar,electrolysis,2085,water_td_ind_C,0.1253301
+H2 central production,solar,electrolysis,2090,water_td_ind_C,0.1253301
+H2 central production,solar,electrolysis,2095,water_td_ind_C,0.1253301
+H2 central production,solar,electrolysis,2100,water_td_ind_C,0.1253301
+H2 central production,solar,electrolysis,1975,water_td_ind_W,0.1498923
+H2 central production,solar,electrolysis,1990,water_td_ind_W,0.1498923
+H2 central production,solar,electrolysis,2005,water_td_ind_W,0.1498923
+H2 central production,solar,electrolysis,2010,water_td_ind_W,0.1498923
+H2 central production,solar,electrolysis,2015,water_td_ind_W,0.1498923
+H2 central production,solar,electrolysis,2021,water_td_ind_W,0.1435904
+H2 central production,solar,electrolysis,2025,water_td_ind_W,0.1395371
+H2 central production,solar,electrolysis,2030,water_td_ind_W,0.134631
+H2 central production,solar,electrolysis,2035,water_td_ind_W,0.1298973
+H2 central production,solar,electrolysis,2040,water_td_ind_W,0.1253301
+H2 central production,solar,electrolysis,2045,water_td_ind_W,0.1253301
+H2 central production,solar,electrolysis,2050,water_td_ind_W,0.1253301
+H2 central production,solar,electrolysis,2055,water_td_ind_W,0.1253301
+H2 central production,solar,electrolysis,2060,water_td_ind_W,0.1253301
+H2 central production,solar,electrolysis,2065,water_td_ind_W,0.1253301
+H2 central production,solar,electrolysis,2070,water_td_ind_W,0.1253301
+H2 central production,solar,electrolysis,2075,water_td_ind_W,0.1253301
+H2 central production,solar,electrolysis,2080,water_td_ind_W,0.1253301
+H2 central production,solar,electrolysis,2085,water_td_ind_W,0.1253301
+H2 central production,solar,electrolysis,2090,water_td_ind_W,0.1253301
+H2 central production,solar,electrolysis,2095,water_td_ind_W,0.1253301
+H2 central production,solar,electrolysis,2100,water_td_ind_W,0.1253301
+H2 central production,wind,electrolysis,1975,onshore wind resource,1.626122
+H2 central production,wind,electrolysis,1990,onshore wind resource,1.626122
+H2 central production,wind,electrolysis,2005,onshore wind resource,1.626122
+H2 central production,wind,electrolysis,2010,onshore wind resource,1.626122
+H2 central production,wind,electrolysis,2015,onshore wind resource,1.626122
+H2 central production,wind,electrolysis,2021,onshore wind resource,1.5957725
+H2 central production,wind,electrolysis,2025,onshore wind resource,1.5758547999999999
+H2 central production,wind,electrolysis,2030,onshore wind resource,1.551307
+H2 central production,wind,electrolysis,2035,onshore wind resource,1.5271415
+H2 central production,wind,electrolysis,2040,onshore wind resource,1.5033525
+H2 central production,wind,electrolysis,2045,onshore wind resource,1.479934
+H2 central production,wind,electrolysis,2050,onshore wind resource,1.4568804
+H2 central production,wind,electrolysis,2055,onshore wind resource,1.4341858
+H2 central production,wind,electrolysis,2060,onshore wind resource,1.4118448
+H2 central production,wind,electrolysis,2065,onshore wind resource,1.3898518
+H2 central production,wind,electrolysis,2070,onshore wind resource,1.3780695
+H2 central production,wind,electrolysis,2075,onshore wind resource,1.3780695
+H2 central production,wind,electrolysis,2080,onshore wind resource,1.3780695
+H2 central production,wind,electrolysis,2085,onshore wind resource,1.3780695
+H2 central production,wind,electrolysis,2090,onshore wind resource,1.3780695
+H2 central production,wind,electrolysis,2095,onshore wind resource,1.3780695
+H2 central production,wind,electrolysis,2100,onshore wind resource,1.3780695
+H2 central production,wind,electrolysis,1975,water_td_ind_C,0.1498923
+H2 central production,wind,electrolysis,1990,water_td_ind_C,0.1498923
+H2 central production,wind,electrolysis,2005,water_td_ind_C,0.1498923
+H2 central production,wind,electrolysis,2010,water_td_ind_C,0.1498923
+H2 central production,wind,electrolysis,2015,water_td_ind_C,0.1498923
+H2 central production,wind,electrolysis,2021,water_td_ind_C,0.1435904
+H2 central production,wind,electrolysis,2025,water_td_ind_C,0.1395371
+H2 central production,wind,electrolysis,2030,water_td_ind_C,0.134631
+H2 central production,wind,electrolysis,2035,water_td_ind_C,0.1298973
+H2 central production,wind,electrolysis,2040,water_td_ind_C,0.1253301
+H2 central production,wind,electrolysis,2045,water_td_ind_C,0.1253301
+H2 central production,wind,electrolysis,2050,water_td_ind_C,0.1253301
+H2 central production,wind,electrolysis,2055,water_td_ind_C,0.1253301
+H2 central production,wind,electrolysis,2060,water_td_ind_C,0.1253301
+H2 central production,wind,electrolysis,2065,water_td_ind_C,0.1253301
+H2 central production,wind,electrolysis,2070,water_td_ind_C,0.1253301
+H2 central production,wind,electrolysis,2075,water_td_ind_C,0.1253301
+H2 central production,wind,electrolysis,2080,water_td_ind_C,0.1253301
+H2 central production,wind,electrolysis,2085,water_td_ind_C,0.1253301
+H2 central production,wind,electrolysis,2090,water_td_ind_C,0.1253301
+H2 central production,wind,electrolysis,2095,water_td_ind_C,0.1253301
+H2 central production,wind,electrolysis,2100,water_td_ind_C,0.1253301
+H2 central production,wind,electrolysis,1975,water_td_ind_W,0.1498923
+H2 central production,wind,electrolysis,1990,water_td_ind_W,0.1498923
+H2 central production,wind,electrolysis,2005,water_td_ind_W,0.1498923
+H2 central production,wind,electrolysis,2010,water_td_ind_W,0.1498923
+H2 central production,wind,electrolysis,2015,water_td_ind_W,0.1498923
+H2 central production,wind,electrolysis,2021,water_td_ind_W,0.1435904
+H2 central production,wind,electrolysis,2025,water_td_ind_W,0.1395371
+H2 central production,wind,electrolysis,2030,water_td_ind_W,0.134631
+H2 central production,wind,electrolysis,2035,water_td_ind_W,0.1298973
+H2 central production,wind,electrolysis,2040,water_td_ind_W,0.1253301
+H2 central production,wind,electrolysis,2045,water_td_ind_W,0.1253301
+H2 central production,wind,electrolysis,2050,water_td_ind_W,0.1253301
+H2 central production,wind,electrolysis,2055,water_td_ind_W,0.1253301
+H2 central production,wind,electrolysis,2060,water_td_ind_W,0.1253301
+H2 central production,wind,electrolysis,2065,water_td_ind_W,0.1253301
+H2 central production,wind,electrolysis,2070,water_td_ind_W,0.1253301
+H2 central production,wind,electrolysis,2075,water_td_ind_W,0.1253301
+H2 central production,wind,electrolysis,2080,water_td_ind_W,0.1253301
+H2 central production,wind,electrolysis,2085,water_td_ind_W,0.1253301
+H2 central production,wind,electrolysis,2090,water_td_ind_W,0.1253301
+H2 central production,wind,electrolysis,2095,water_td_ind_W,0.1253301
+H2 central production,wind,electrolysis,2100,water_td_ind_W,0.1253301
+H2 industrial,H2 delivery,H2 delivery,1975,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,1990,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2005,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2010,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2015,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2021,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2025,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2030,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2035,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2040,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2045,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2050,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2055,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2060,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2065,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2070,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2075,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2080,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2085,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2090,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2095,H2 wholesale delivery,1
+H2 industrial,H2 delivery,H2 delivery,2100,H2 wholesale delivery,1
+H2 industrial,onsite production,electrolysis,1975,elect_td_ind,1.6351091
+H2 industrial,onsite production,electrolysis,1990,elect_td_ind,1.6351091
+H2 industrial,onsite production,electrolysis,2005,elect_td_ind,1.6351091
+H2 industrial,onsite production,electrolysis,2010,elect_td_ind,1.6351091
+H2 industrial,onsite production,electrolysis,2015,elect_td_ind,1.6351091
+H2 industrial,onsite production,electrolysis,2021,elect_td_ind,1.6032349
+H2 industrial,onsite production,electrolysis,2025,elect_td_ind,1.5823314
+H2 industrial,onsite production,electrolysis,2030,elect_td_ind,1.5565848
+H2 industrial,onsite production,electrolysis,2035,elect_td_ind,1.5312572
+H2 industrial,onsite production,electrolysis,2040,elect_td_ind,1.5063417
+H2 industrial,onsite production,electrolysis,2045,elect_td_ind,1.4818316
+H2 industrial,onsite production,electrolysis,2050,elect_td_ind,1.4577203
+H2 industrial,onsite production,electrolysis,2055,elect_td_ind,1.4340014
+H2 industrial,onsite production,electrolysis,2060,elect_td_ind,1.4106683
+H2 industrial,onsite production,electrolysis,2065,elect_td_ind,1.3975291
+H2 industrial,onsite production,electrolysis,2070,elect_td_ind,1.3975291
+H2 industrial,onsite production,electrolysis,2075,elect_td_ind,1.3975291
+H2 industrial,onsite production,electrolysis,2080,elect_td_ind,1.3975291
+H2 industrial,onsite production,electrolysis,2085,elect_td_ind,1.3975291
+H2 industrial,onsite production,electrolysis,2090,elect_td_ind,1.3975291
+H2 industrial,onsite production,electrolysis,2095,elect_td_ind,1.3975291
+H2 industrial,onsite production,electrolysis,2100,elect_td_ind,1.3975291
+H2 industrial,onsite production,electrolysis,1975,water_td_ind_C,0.1498923
+H2 industrial,onsite production,electrolysis,1990,water_td_ind_C,0.1498923
+H2 industrial,onsite production,electrolysis,2005,water_td_ind_C,0.1498923
+H2 industrial,onsite production,electrolysis,2010,water_td_ind_C,0.1498923
+H2 industrial,onsite production,electrolysis,2015,water_td_ind_C,0.1498923
+H2 industrial,onsite production,electrolysis,2021,water_td_ind_C,0.1435904
+H2 industrial,onsite production,electrolysis,2025,water_td_ind_C,0.1395371
+H2 industrial,onsite production,electrolysis,2030,water_td_ind_C,0.134631
+H2 industrial,onsite production,electrolysis,2035,water_td_ind_C,0.1298973
+H2 industrial,onsite production,electrolysis,2040,water_td_ind_C,0.1253301
+H2 industrial,onsite production,electrolysis,2045,water_td_ind_C,0.1253301
+H2 industrial,onsite production,electrolysis,2050,water_td_ind_C,0.1253301
+H2 industrial,onsite production,electrolysis,2055,water_td_ind_C,0.1253301
+H2 industrial,onsite production,electrolysis,2060,water_td_ind_C,0.1253301
+H2 industrial,onsite production,electrolysis,2065,water_td_ind_C,0.1253301
+H2 industrial,onsite production,electrolysis,2070,water_td_ind_C,0.1253301
+H2 industrial,onsite production,electrolysis,2075,water_td_ind_C,0.1253301
+H2 industrial,onsite production,electrolysis,2080,water_td_ind_C,0.1253301
+H2 industrial,onsite production,electrolysis,2085,water_td_ind_C,0.1253301
+H2 industrial,onsite production,electrolysis,2090,water_td_ind_C,0.1253301
+H2 industrial,onsite production,electrolysis,2095,water_td_ind_C,0.1253301
+H2 industrial,onsite production,electrolysis,2100,water_td_ind_C,0.1253301
+H2 industrial,onsite production,electrolysis,1975,water_td_ind_W,0.1498923
+H2 industrial,onsite production,electrolysis,1990,water_td_ind_W,0.1498923
+H2 industrial,onsite production,electrolysis,2005,water_td_ind_W,0.1498923
+H2 industrial,onsite production,electrolysis,2010,water_td_ind_W,0.1498923
+H2 industrial,onsite production,electrolysis,2015,water_td_ind_W,0.1498923
+H2 industrial,onsite production,electrolysis,2021,water_td_ind_W,0.1435904
+H2 industrial,onsite production,electrolysis,2025,water_td_ind_W,0.1395371
+H2 industrial,onsite production,electrolysis,2030,water_td_ind_W,0.134631
+H2 industrial,onsite production,electrolysis,2035,water_td_ind_W,0.1298973
+H2 industrial,onsite production,electrolysis,2040,water_td_ind_W,0.1253301
+H2 industrial,onsite production,electrolysis,2045,water_td_ind_W,0.1253301
+H2 industrial,onsite production,electrolysis,2050,water_td_ind_W,0.1253301
+H2 industrial,onsite production,electrolysis,2055,water_td_ind_W,0.1253301
+H2 industrial,onsite production,electrolysis,2060,water_td_ind_W,0.1253301
+H2 industrial,onsite production,electrolysis,2065,water_td_ind_W,0.1253301
+H2 industrial,onsite production,electrolysis,2070,water_td_ind_W,0.1253301
+H2 industrial,onsite production,electrolysis,2075,water_td_ind_W,0.1253301
+H2 industrial,onsite production,electrolysis,2080,water_td_ind_W,0.1253301
+H2 industrial,onsite production,electrolysis,2085,water_td_ind_W,0.1253301
+H2 industrial,onsite production,electrolysis,2090,water_td_ind_W,0.1253301
+H2 industrial,onsite production,electrolysis,2095,water_td_ind_W,0.1253301
+H2 industrial,onsite production,electrolysis,2100,water_td_ind_W,0.1253301
+H2 liquid truck,H2 liquid truck,H2 liquid truck,1975,H2 central production,1.05
+H2 liquid truck,H2 liquid truck,H2 liquid truck,1990,H2 central production,1.05
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2005,H2 central production,1.05
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2010,H2 central production,1.05
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2015,H2 central production,1.05
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2021,H2 central production,1.05
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2025,H2 central production,1.05
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2030,H2 central production,1.048
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2035,H2 central production,1.046
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2040,H2 central production,1.044
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2045,H2 central production,1.042
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2050,H2 central production,1.04
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2055,H2 central production,1.038
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2060,H2 central production,1.036
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2065,H2 central production,1.034
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2070,H2 central production,1.032
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2075,H2 central production,1.03
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2080,H2 central production,1.028
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2085,H2 central production,1.026
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2090,H2 central production,1.024
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2095,H2 central production,1.022
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2100,H2 central production,1.02
+H2 liquid truck,H2 liquid truck,H2 liquid truck,1975,elect_td_ind,0.2766
+H2 liquid truck,H2 liquid truck,H2 liquid truck,1990,elect_td_ind,0.2766
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2005,elect_td_ind,0.2766
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2010,elect_td_ind,0.2766
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2015,elect_td_ind,0.2766
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2021,elect_td_ind,0.2766
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2025,elect_td_ind,0.2766
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2030,elect_td_ind,0.27219333333333334
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2035,elect_td_ind,0.2677866666666667
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2040,elect_td_ind,0.26338
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2045,elect_td_ind,0.25897333333333333
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2050,elect_td_ind,0.25456666666666666
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2055,elect_td_ind,0.25016
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2060,elect_td_ind,0.24575333333333335
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2065,elect_td_ind,0.24134666666666668
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2070,elect_td_ind,0.23694
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2075,elect_td_ind,0.23253333333333337
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2080,elect_td_ind,0.2281266666666667
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2085,elect_td_ind,0.22372000000000003
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2090,elect_td_ind,0.21931333333333336
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2095,elect_td_ind,0.2149066666666667
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2100,elect_td_ind,0.21050000000000002
+H2 liquid truck,H2 liquid truck,H2 liquid truck,1975,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,1990,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2005,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2010,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2015,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2021,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2025,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2030,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2035,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2040,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2045,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2050,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2055,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2060,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2065,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2070,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2075,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2080,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2085,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2090,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2095,trn_freight_road,1327
+H2 liquid truck,H2 liquid truck,H2 liquid truck,2100,trn_freight_road,1327
+H2 pipeline,H2 pipeline,H2 pipeline,1975,H2 central production,1.02
+H2 pipeline,H2 pipeline,H2 pipeline,1990,H2 central production,1.02
+H2 pipeline,H2 pipeline,H2 pipeline,2005,H2 central production,1.02
+H2 pipeline,H2 pipeline,H2 pipeline,2010,H2 central production,1.02
+H2 pipeline,H2 pipeline,H2 pipeline,2015,H2 central production,1.02
+H2 pipeline,H2 pipeline,H2 pipeline,2021,H2 central production,1.02
+H2 pipeline,H2 pipeline,H2 pipeline,2025,H2 central production,1.02
+H2 pipeline,H2 pipeline,H2 pipeline,2030,H2 central production,1.018
+H2 pipeline,H2 pipeline,H2 pipeline,2035,H2 central production,1.016
+H2 pipeline,H2 pipeline,H2 pipeline,2040,H2 central production,1.014
+H2 pipeline,H2 pipeline,H2 pipeline,2045,H2 central production,1.012
+H2 pipeline,H2 pipeline,H2 pipeline,2050,H2 central production,1.01
+H2 pipeline,H2 pipeline,H2 pipeline,2055,H2 central production,1.0097
+H2 pipeline,H2 pipeline,H2 pipeline,2060,H2 central production,1.0094
+H2 pipeline,H2 pipeline,H2 pipeline,2065,H2 central production,1.0091
+H2 pipeline,H2 pipeline,H2 pipeline,2070,H2 central production,1.0088
+H2 pipeline,H2 pipeline,H2 pipeline,2075,H2 central production,1.0085
+H2 pipeline,H2 pipeline,H2 pipeline,2080,H2 central production,1.0082
+H2 pipeline,H2 pipeline,H2 pipeline,2085,H2 central production,1.0079
+H2 pipeline,H2 pipeline,H2 pipeline,2090,H2 central production,1.0076
+H2 pipeline,H2 pipeline,H2 pipeline,2095,H2 central production,1.0073
+H2 pipeline,H2 pipeline,H2 pipeline,2100,H2 central production,1.007
+H2 pipeline,H2 pipeline,H2 pipeline,1975,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,1990,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2005,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2010,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2015,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2021,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2025,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2030,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2035,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2040,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2045,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2050,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2055,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2060,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2065,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2070,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2075,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2080,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2085,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2090,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2095,elect_td_ind,0.01729
+H2 pipeline,H2 pipeline,H2 pipeline,2100,elect_td_ind,0.01729
+H2 retail delivery,H2 retail delivery,H2 retail delivery,1975,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,1990,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2005,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2010,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2015,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2021,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2025,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2030,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2035,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2040,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2045,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2050,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2055,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2060,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2065,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2070,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2075,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2080,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2085,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2090,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2095,H2 wholesale delivery,1
+H2 retail delivery,H2 retail delivery,H2 retail delivery,2100,H2 wholesale delivery,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,1975,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,1990,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2005,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2010,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2015,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2021,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2025,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2030,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2035,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2040,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2045,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2050,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2055,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2060,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2065,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2070,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2075,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2080,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2085,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2090,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2095,H2 wholesale dispensing,1
+H2 retail dispensing,H2 retail dispensing,H2 retail dispensing,2100,H2 wholesale dispensing,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,1975,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,1990,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2005,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2010,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2015,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2021,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2025,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2030,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2035,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2040,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2045,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2050,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2055,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2060,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2065,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2070,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2075,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2080,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2085,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2090,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2095,H2 liquid truck,1
+H2 wholesale delivery,H2 liquid truck,H2 liquid truck,2100,H2 liquid truck,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,1975,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,1990,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2005,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2010,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2015,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2021,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2025,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2030,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2035,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2040,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2045,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2050,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2055,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2060,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2065,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2070,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2075,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2080,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2085,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2090,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2095,H2 pipeline,1
+H2 wholesale delivery,H2 pipeline,H2 pipeline,2100,H2 pipeline,1
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,1975,H2 liquid truck,1.05
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,1990,H2 liquid truck,1.05
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2005,H2 liquid truck,1.05
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2010,H2 liquid truck,1.05
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2015,H2 liquid truck,1.05
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2021,H2 liquid truck,1.05
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2025,H2 liquid truck,1.05
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2030,H2 liquid truck,1.048
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2035,H2 liquid truck,1.046
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2040,H2 liquid truck,1.044
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2045,H2 liquid truck,1.042
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2050,H2 liquid truck,1.04
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2055,H2 liquid truck,1.038
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2060,H2 liquid truck,1.036
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2065,H2 liquid truck,1.034
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2070,H2 liquid truck,1.032
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2075,H2 liquid truck,1.03
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2080,H2 liquid truck,1.028
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2085,H2 liquid truck,1.026
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2090,H2 liquid truck,1.024
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2095,H2 liquid truck,1.022
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2100,H2 liquid truck,1.02
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,1975,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,1990,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2005,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2010,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2015,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2021,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2025,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2030,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2035,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2040,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2045,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2050,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2055,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2060,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2065,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2070,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2075,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2080,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2085,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2090,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2095,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 liquid truck,2100,elect_td_trn,0.0161
+H2 wholesale dispensing,H2 delivery,H2 pipeline,1975,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,1990,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2005,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2010,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2015,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2021,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2025,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2030,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2035,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2040,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2045,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2050,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2055,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2060,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2065,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2070,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2075,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2080,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2085,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2090,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2095,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2100,H2 pipeline,1.02
+H2 wholesale dispensing,H2 delivery,H2 pipeline,1975,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,1990,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2005,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2010,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2015,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2021,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2025,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2030,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2035,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2040,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2045,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2050,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2055,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2060,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2065,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2070,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2075,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2080,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2085,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2090,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2095,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,H2 delivery,H2 pipeline,2100,elect_td_trn,0.14900000000000002
+H2 wholesale dispensing,forecourt production,electrolysis,1975,elect_td_trn,1.7841091
+H2 wholesale dispensing,forecourt production,electrolysis,1990,elect_td_trn,1.7841091
+H2 wholesale dispensing,forecourt production,electrolysis,2005,elect_td_trn,1.7841091
+H2 wholesale dispensing,forecourt production,electrolysis,2010,elect_td_trn,1.7841091
+H2 wholesale dispensing,forecourt production,electrolysis,2015,elect_td_trn,1.7841091
+H2 wholesale dispensing,forecourt production,electrolysis,2021,elect_td_trn,1.7522349
+H2 wholesale dispensing,forecourt production,electrolysis,2025,elect_td_trn,1.7313314
+H2 wholesale dispensing,forecourt production,electrolysis,2030,elect_td_trn,1.7055848
+H2 wholesale dispensing,forecourt production,electrolysis,2035,elect_td_trn,1.6802572
+H2 wholesale dispensing,forecourt production,electrolysis,2040,elect_td_trn,1.6553417
+H2 wholesale dispensing,forecourt production,electrolysis,2045,elect_td_trn,1.6308316
+H2 wholesale dispensing,forecourt production,electrolysis,2050,elect_td_trn,1.6067203
+H2 wholesale dispensing,forecourt production,electrolysis,2055,elect_td_trn,1.5830014000000001
+H2 wholesale dispensing,forecourt production,electrolysis,2060,elect_td_trn,1.5596683
+H2 wholesale dispensing,forecourt production,electrolysis,2065,elect_td_trn,1.5465291
+H2 wholesale dispensing,forecourt production,electrolysis,2070,elect_td_trn,1.5465291
+H2 wholesale dispensing,forecourt production,electrolysis,2075,elect_td_trn,1.5465291
+H2 wholesale dispensing,forecourt production,electrolysis,2080,elect_td_trn,1.5465291
+H2 wholesale dispensing,forecourt production,electrolysis,2085,elect_td_trn,1.5465291
+H2 wholesale dispensing,forecourt production,electrolysis,2090,elect_td_trn,1.5465291
+H2 wholesale dispensing,forecourt production,electrolysis,2095,elect_td_trn,1.5465291
+H2 wholesale dispensing,forecourt production,electrolysis,2100,elect_td_trn,1.5465291
+H2 wholesale dispensing,forecourt production,electrolysis,1975,water_td_ind_C,0.1498923
+H2 wholesale dispensing,forecourt production,electrolysis,1990,water_td_ind_C,0.1498923
+H2 wholesale dispensing,forecourt production,electrolysis,2005,water_td_ind_C,0.1498923
+H2 wholesale dispensing,forecourt production,electrolysis,2010,water_td_ind_C,0.1498923
+H2 wholesale dispensing,forecourt production,electrolysis,2015,water_td_ind_C,0.1498923
+H2 wholesale dispensing,forecourt production,electrolysis,2021,water_td_ind_C,0.1435904
+H2 wholesale dispensing,forecourt production,electrolysis,2025,water_td_ind_C,0.1395371
+H2 wholesale dispensing,forecourt production,electrolysis,2030,water_td_ind_C,0.134631
+H2 wholesale dispensing,forecourt production,electrolysis,2035,water_td_ind_C,0.1298973
+H2 wholesale dispensing,forecourt production,electrolysis,2040,water_td_ind_C,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2045,water_td_ind_C,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2050,water_td_ind_C,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2055,water_td_ind_C,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2060,water_td_ind_C,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2065,water_td_ind_C,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2070,water_td_ind_C,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2075,water_td_ind_C,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2080,water_td_ind_C,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2085,water_td_ind_C,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2090,water_td_ind_C,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2095,water_td_ind_C,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2100,water_td_ind_C,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,1975,water_td_ind_W,0.1498923
+H2 wholesale dispensing,forecourt production,electrolysis,1990,water_td_ind_W,0.1498923
+H2 wholesale dispensing,forecourt production,electrolysis,2005,water_td_ind_W,0.1498923
+H2 wholesale dispensing,forecourt production,electrolysis,2010,water_td_ind_W,0.1498923
+H2 wholesale dispensing,forecourt production,electrolysis,2015,water_td_ind_W,0.1498923
+H2 wholesale dispensing,forecourt production,electrolysis,2021,water_td_ind_W,0.1435904
+H2 wholesale dispensing,forecourt production,electrolysis,2025,water_td_ind_W,0.1395371
+H2 wholesale dispensing,forecourt production,electrolysis,2030,water_td_ind_W,0.134631
+H2 wholesale dispensing,forecourt production,electrolysis,2035,water_td_ind_W,0.1298973
+H2 wholesale dispensing,forecourt production,electrolysis,2040,water_td_ind_W,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2045,water_td_ind_W,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2050,water_td_ind_W,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2055,water_td_ind_W,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2060,water_td_ind_W,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2065,water_td_ind_W,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2070,water_td_ind_W,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2075,water_td_ind_W,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2080,water_td_ind_W,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2085,water_td_ind_W,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2090,water_td_ind_W,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2095,water_td_ind_W,0.1253301
+H2 wholesale dispensing,forecourt production,electrolysis,2100,water_td_ind_W,0.1253301
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,1975,delivered gas,1.3673571
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,1990,delivered gas,1.3673571
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2005,delivered gas,1.3673571
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2010,delivered gas,1.3673571
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2015,delivered gas,1.3673571
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2021,delivered gas,1.34576
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2025,delivered gas,1.3315518
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2030,delivered gas,1.3140023
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2035,delivered gas,1.296684
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2040,delivered gas,1.279594
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2045,delivered gas,1.2627293
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2050,delivered gas,1.2460868
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2055,delivered gas,1.2296637
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2060,delivered gas,1.2134571
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2065,delivered gas,1.197464
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2070,delivered gas,1.1816817
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2075,delivered gas,1.1686813
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2080,delivered gas,1.1686813
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2085,delivered gas,1.1686813
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2090,delivered gas,1.1686813
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2095,delivered gas,1.1686813
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2100,delivered gas,1.1686813
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,1975,elect_td_trn,0.18227510000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,1990,elect_td_trn,0.18227510000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2005,elect_td_trn,0.18227510000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2010,elect_td_trn,0.18227510000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2015,elect_td_trn,0.18227510000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2021,elect_td_trn,0.1884849
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2025,elect_td_trn,0.19325590000000004
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2030,elect_td_trn,0.2000385
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2035,elect_td_trn,0.20786040000000003
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2040,elect_td_trn,0.21688120000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2045,elect_td_trn,0.21688120000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2050,elect_td_trn,0.21688120000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2055,elect_td_trn,0.21688120000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2060,elect_td_trn,0.21688120000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2065,elect_td_trn,0.21688120000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2070,elect_td_trn,0.21688120000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2075,elect_td_trn,0.21688120000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2080,elect_td_trn,0.21688120000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2085,elect_td_trn,0.21688120000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2090,elect_td_trn,0.21688120000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2095,elect_td_trn,0.21688120000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2100,elect_td_trn,0.21688120000000002
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,1975,water_td_ind_C,0.1816972
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,1990,water_td_ind_C,0.1816972
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2005,water_td_ind_C,0.1816972
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2010,water_td_ind_C,0.1816972
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2015,water_td_ind_C,0.1816972
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2021,water_td_ind_C,0.1700669
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2025,water_td_ind_C,0.1627299
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2030,water_td_ind_C,0.1540023
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2035,water_td_ind_C,0.1457427
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2040,water_td_ind_C,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2045,water_td_ind_C,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2050,water_td_ind_C,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2055,water_td_ind_C,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2060,water_td_ind_C,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2065,water_td_ind_C,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2070,water_td_ind_C,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2075,water_td_ind_C,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2080,water_td_ind_C,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2085,water_td_ind_C,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2090,water_td_ind_C,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2095,water_td_ind_C,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2100,water_td_ind_C,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,1975,water_td_ind_W,0.1816972
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,1990,water_td_ind_W,0.1816972
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2005,water_td_ind_W,0.1816972
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2010,water_td_ind_W,0.1816972
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2015,water_td_ind_W,0.1816972
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2021,water_td_ind_W,0.1700669
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2025,water_td_ind_W,0.1627299
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2030,water_td_ind_W,0.1540023
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2035,water_td_ind_W,0.1457427
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2040,water_td_ind_W,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2045,water_td_ind_W,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2050,water_td_ind_W,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2055,water_td_ind_W,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2060,water_td_ind_W,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2065,water_td_ind_W,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2070,water_td_ind_W,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2075,water_td_ind_W,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2080,water_td_ind_W,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2085,water_td_ind_W,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2090,water_td_ind_W,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2095,water_td_ind_W,0.1379261
+H2 wholesale dispensing,forecourt production,natural gas steam reforming,2100,water_td_ind_W,0.1379261

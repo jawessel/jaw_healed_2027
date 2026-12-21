@@ -1,0 +1,23 @@
+### how to run ###
+
+note: 2_emissions_downscaling must be run first to generate the inputs and the config tomls.
+
+To run InMAP default Global version, we need to download two datasets:
+
+Evaluation data for "Global, high-resolution, reduced-complexity air quality modeling using InMAP (Intervention Model for Air Pollution)": https://zenodo.org/records/4641948
+
+Global InMAP CEDS - OSM - WorldPop data and configuration: https://zenodo.org/records/4655289
+
+Commands to download these datasets are part of the "build_inmap" script.
+
+Other build instructions adapted from: https://inmap.run/docs/install/
+
+For updated 2021 baseline emissions, unzip the emissions data in GlobalInMAPEmissions/
+
+For default runs, use Job_inmap_Default_2016CEDS and Job_inmap_2021CEDS job scripts
+
+For downscaled data from GCAM runs, use run.sh and run_mtfr.sh
+
+run.sh takes a scenario as input, then runs an array for all model years (2020-2100 every five years).
+
+for single scenarios or years, use the run_single_scenario_year.sh or "run_specified_scenarios_for_all_years" scripts.

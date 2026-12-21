@@ -1,0 +1,574 @@
+# Historical and future values interpolated from coefficients in A22.globaltech_coef
+sector.name,subsector.name,technology,year,minicam.energy.input,coefficient
+gas processing,biomass gasification,biomass gasification,1975,regional biomass,1.343
+gas processing,coal gasification,coal gasification,1975,regional coal,1.326
+gas processing,natural gas,natural gas,1975,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,1990,regional biomass,1.343
+gas processing,coal gasification,coal gasification,1990,regional coal,1.326
+gas processing,natural gas,natural gas,1990,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2005,regional biomass,1.343
+gas processing,coal gasification,coal gasification,2005,regional coal,1.326
+gas processing,natural gas,natural gas,2005,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2010,regional biomass,1.343
+gas processing,coal gasification,coal gasification,2010,regional coal,1.326
+gas processing,natural gas,natural gas,2010,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2015,regional biomass,1.343
+gas processing,coal gasification,coal gasification,2015,regional coal,1.326
+gas processing,natural gas,natural gas,2015,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2021,regional biomass,1.343
+gas processing,coal gasification,coal gasification,2021,regional coal,1.326
+gas processing,natural gas,natural gas,2021,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2025,regional biomass,1.343
+gas processing,coal gasification,coal gasification,2025,regional coal,1.326
+gas processing,natural gas,natural gas,2025,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2030,regional biomass,1.3352667
+gas processing,coal gasification,coal gasification,2030,regional coal,1.3183333
+gas processing,natural gas,natural gas,2030,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2035,regional biomass,1.3275333
+gas processing,coal gasification,coal gasification,2035,regional coal,1.3106667
+gas processing,natural gas,natural gas,2035,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2040,regional biomass,1.3198
+gas processing,coal gasification,coal gasification,2040,regional coal,1.303
+gas processing,natural gas,natural gas,2040,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2045,regional biomass,1.3120667
+gas processing,coal gasification,coal gasification,2045,regional coal,1.2953333
+gas processing,natural gas,natural gas,2045,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2050,regional biomass,1.3043333
+gas processing,coal gasification,coal gasification,2050,regional coal,1.2876667
+gas processing,natural gas,natural gas,2050,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2055,regional biomass,1.2966
+gas processing,coal gasification,coal gasification,2055,regional coal,1.28
+gas processing,natural gas,natural gas,2055,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2060,regional biomass,1.2888667
+gas processing,coal gasification,coal gasification,2060,regional coal,1.2723333
+gas processing,natural gas,natural gas,2060,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2065,regional biomass,1.2811333
+gas processing,coal gasification,coal gasification,2065,regional coal,1.2646667
+gas processing,natural gas,natural gas,2065,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2070,regional biomass,1.2734
+gas processing,coal gasification,coal gasification,2070,regional coal,1.257
+gas processing,natural gas,natural gas,2070,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2075,regional biomass,1.2656667
+gas processing,coal gasification,coal gasification,2075,regional coal,1.2493333
+gas processing,natural gas,natural gas,2075,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2080,regional biomass,1.2579333
+gas processing,coal gasification,coal gasification,2080,regional coal,1.2416667
+gas processing,natural gas,natural gas,2080,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2085,regional biomass,1.2502
+gas processing,coal gasification,coal gasification,2085,regional coal,1.234
+gas processing,natural gas,natural gas,2085,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2090,regional biomass,1.2424667
+gas processing,coal gasification,coal gasification,2090,regional coal,1.2263333
+gas processing,natural gas,natural gas,2090,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2095,regional biomass,1.2347333
+gas processing,coal gasification,coal gasification,2095,regional coal,1.2186667
+gas processing,natural gas,natural gas,2095,regional natural gas,1
+gas processing,biomass gasification,biomass gasification,2100,regional biomass,1.227
+gas processing,coal gasification,coal gasification,2100,regional coal,1.211
+gas processing,natural gas,natural gas,2100,regional natural gas,1
+nuclearFuelGenII,enrichedUranium,enrichedUranium,1975,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,1990,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2005,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2010,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2015,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2021,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2025,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2030,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2035,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2040,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2045,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2050,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2055,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2060,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2065,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2070,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2075,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2080,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2085,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2090,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2095,uranium,0.0023732
+nuclearFuelGenII,enrichedUranium,enrichedUranium,2100,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,1975,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,1990,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2005,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2010,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2015,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2021,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2025,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2030,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2035,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2040,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2045,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2050,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2055,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2060,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2065,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2070,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2075,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2080,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2085,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2090,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2095,uranium,0.0023732
+nuclearFuelGenIII,enrichedUranium,enrichedUranium,2100,uranium,0.0023732
+refining,biomass liquids,biodiesel,1975,regional biomassOil,1.0309
+refining,biomass liquids,biodiesel,1975,wholesale gas,0.05767
+refining,biomass liquids,BTL with hydrogen,1975,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,1975,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,1975,regional biomass,2.057
+refining,biomass liquids,cellulosic ethanol CCS level 1,1975,regional biomass,2.139
+refining,biomass liquids,cellulosic ethanol CCS level 2,1975,regional biomass,2.263
+refining,biomass liquids,corn ethanol,1975,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,1975,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,1975,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,1975,regional biomass,1.961
+refining,biomass liquids,FT biofuels CCS level 1,1975,regional biomass,2.039
+refining,biomass liquids,FT biofuels CCS level 2,1975,regional biomass,2.157
+refining,biomass liquids,sugar cane ethanol,1975,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,1975,regional coal,2.112
+refining,coal to liquids,coal to liquids CCS level 1,1975,regional coal,2.196
+refining,coal to liquids,coal to liquids CCS level 2,1975,regional coal,2.323
+refining,gas to liquids,gas to liquids,1975,regional natural gas,1.654
+refining,oil refining,oil refining,1975,elect_td_ind,0.005
+refining,oil refining,oil refining,1975,regional oil,1.055
+refining,oil refining,oil refining,1975,wholesale gas,0.018
+refining,biomass liquids,biodiesel,1990,regional biomassOil,1.0309
+refining,biomass liquids,biodiesel,1990,wholesale gas,0.05767
+refining,biomass liquids,BTL with hydrogen,1990,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,1990,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,1990,regional biomass,2.057
+refining,biomass liquids,cellulosic ethanol CCS level 1,1990,regional biomass,2.139
+refining,biomass liquids,cellulosic ethanol CCS level 2,1990,regional biomass,2.263
+refining,biomass liquids,corn ethanol,1990,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,1990,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,1990,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,1990,regional biomass,1.961
+refining,biomass liquids,FT biofuels CCS level 1,1990,regional biomass,2.039
+refining,biomass liquids,FT biofuels CCS level 2,1990,regional biomass,2.157
+refining,biomass liquids,sugar cane ethanol,1990,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,1990,regional coal,2.112
+refining,coal to liquids,coal to liquids CCS level 1,1990,regional coal,2.196
+refining,coal to liquids,coal to liquids CCS level 2,1990,regional coal,2.323
+refining,gas to liquids,gas to liquids,1990,regional natural gas,1.654
+refining,oil refining,oil refining,1990,elect_td_ind,0.005
+refining,oil refining,oil refining,1990,regional oil,1.055
+refining,oil refining,oil refining,1990,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2005,regional biomassOil,1.0309
+refining,biomass liquids,biodiesel,2005,wholesale gas,0.05767
+refining,biomass liquids,BTL with hydrogen,2005,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2005,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2005,regional biomass,2.057
+refining,biomass liquids,cellulosic ethanol CCS level 1,2005,regional biomass,2.139
+refining,biomass liquids,cellulosic ethanol CCS level 2,2005,regional biomass,2.263
+refining,biomass liquids,corn ethanol,2005,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2005,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2005,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2005,regional biomass,1.961
+refining,biomass liquids,FT biofuels CCS level 1,2005,regional biomass,2.039
+refining,biomass liquids,FT biofuels CCS level 2,2005,regional biomass,2.157
+refining,biomass liquids,sugar cane ethanol,2005,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2005,regional coal,2.112
+refining,coal to liquids,coal to liquids CCS level 1,2005,regional coal,2.196
+refining,coal to liquids,coal to liquids CCS level 2,2005,regional coal,2.323
+refining,gas to liquids,gas to liquids,2005,regional natural gas,1.654
+refining,oil refining,oil refining,2005,elect_td_ind,0.005
+refining,oil refining,oil refining,2005,regional oil,1.055
+refining,oil refining,oil refining,2005,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2010,regional biomassOil,1.0309
+refining,biomass liquids,biodiesel,2010,wholesale gas,0.05767
+refining,biomass liquids,BTL with hydrogen,2010,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2010,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2010,regional biomass,2.057
+refining,biomass liquids,cellulosic ethanol CCS level 1,2010,regional biomass,2.139
+refining,biomass liquids,cellulosic ethanol CCS level 2,2010,regional biomass,2.263
+refining,biomass liquids,corn ethanol,2010,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2010,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2010,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2010,regional biomass,1.961
+refining,biomass liquids,FT biofuels CCS level 1,2010,regional biomass,2.039
+refining,biomass liquids,FT biofuels CCS level 2,2010,regional biomass,2.157
+refining,biomass liquids,sugar cane ethanol,2010,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2010,regional coal,2.112
+refining,coal to liquids,coal to liquids CCS level 1,2010,regional coal,2.196
+refining,coal to liquids,coal to liquids CCS level 2,2010,regional coal,2.323
+refining,gas to liquids,gas to liquids,2010,regional natural gas,1.654
+refining,oil refining,oil refining,2010,elect_td_ind,0.005
+refining,oil refining,oil refining,2010,regional oil,1.055
+refining,oil refining,oil refining,2010,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2015,regional biomassOil,1.0309
+refining,biomass liquids,biodiesel,2015,wholesale gas,0.05767
+refining,biomass liquids,BTL with hydrogen,2015,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2015,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2015,regional biomass,2.057
+refining,biomass liquids,cellulosic ethanol CCS level 1,2015,regional biomass,2.139
+refining,biomass liquids,cellulosic ethanol CCS level 2,2015,regional biomass,2.263
+refining,biomass liquids,corn ethanol,2015,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2015,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2015,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2015,regional biomass,1.961
+refining,biomass liquids,FT biofuels CCS level 1,2015,regional biomass,2.039
+refining,biomass liquids,FT biofuels CCS level 2,2015,regional biomass,2.157
+refining,biomass liquids,sugar cane ethanol,2015,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2015,regional coal,2.112
+refining,coal to liquids,coal to liquids CCS level 1,2015,regional coal,2.196
+refining,coal to liquids,coal to liquids CCS level 2,2015,regional coal,2.323
+refining,gas to liquids,gas to liquids,2015,regional natural gas,1.654
+refining,oil refining,oil refining,2015,elect_td_ind,0.005
+refining,oil refining,oil refining,2015,regional oil,1.055
+refining,oil refining,oil refining,2015,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2021,regional biomassOil,1.0309
+refining,biomass liquids,biodiesel,2021,wholesale gas,0.05767
+refining,biomass liquids,BTL with hydrogen,2021,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2021,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2021,regional biomass,2.057
+refining,biomass liquids,cellulosic ethanol CCS level 1,2021,regional biomass,2.139
+refining,biomass liquids,cellulosic ethanol CCS level 2,2021,regional biomass,2.263
+refining,biomass liquids,corn ethanol,2021,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2021,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2021,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2021,regional biomass,1.961
+refining,biomass liquids,FT biofuels CCS level 1,2021,regional biomass,2.039
+refining,biomass liquids,FT biofuels CCS level 2,2021,regional biomass,2.157
+refining,biomass liquids,sugar cane ethanol,2021,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2021,regional coal,2.112
+refining,coal to liquids,coal to liquids CCS level 1,2021,regional coal,2.196
+refining,coal to liquids,coal to liquids CCS level 2,2021,regional coal,2.323
+refining,gas to liquids,gas to liquids,2021,regional natural gas,1.654
+refining,oil refining,oil refining,2021,elect_td_ind,0.005
+refining,oil refining,oil refining,2021,regional oil,1.055
+refining,oil refining,oil refining,2021,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2025,regional biomassOil,1.0309
+refining,biomass liquids,biodiesel,2025,wholesale gas,0.05767
+refining,biomass liquids,BTL with hydrogen,2025,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2025,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2025,regional biomass,2.057
+refining,biomass liquids,cellulosic ethanol CCS level 1,2025,regional biomass,2.139
+refining,biomass liquids,cellulosic ethanol CCS level 2,2025,regional biomass,2.263
+refining,biomass liquids,corn ethanol,2025,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2025,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2025,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2025,regional biomass,1.961
+refining,biomass liquids,FT biofuels CCS level 1,2025,regional biomass,2.039
+refining,biomass liquids,FT biofuels CCS level 2,2025,regional biomass,2.157
+refining,biomass liquids,sugar cane ethanol,2025,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2025,regional coal,2.112
+refining,coal to liquids,coal to liquids CCS level 1,2025,regional coal,2.196
+refining,coal to liquids,coal to liquids CCS level 2,2025,regional coal,2.323
+refining,gas to liquids,gas to liquids,2025,regional natural gas,1.654
+refining,oil refining,oil refining,2025,elect_td_ind,0.005
+refining,oil refining,oil refining,2025,regional oil,1.055
+refining,oil refining,oil refining,2025,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2030,regional biomassOil,1.03084
+refining,biomass liquids,biodiesel,2030,wholesale gas,0.0578253
+refining,biomass liquids,BTL with hydrogen,2030,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2030,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2030,regional biomass,2.0379333
+refining,biomass liquids,cellulosic ethanol CCS level 1,2030,regional biomass,2.1192
+refining,biomass liquids,cellulosic ethanol CCS level 2,2030,regional biomass,2.242
+refining,biomass liquids,corn ethanol,2030,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2030,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2030,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2030,regional biomass,1.9462
+refining,biomass liquids,FT biofuels CCS level 1,2030,regional biomass,2.0236667
+refining,biomass liquids,FT biofuels CCS level 2,2030,regional biomass,2.1407333
+refining,biomass liquids,sugar cane ethanol,2030,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2030,regional coal,2.1018
+refining,coal to liquids,coal to liquids CCS level 1,2030,regional coal,2.1854
+refining,coal to liquids,coal to liquids CCS level 2,2030,regional coal,2.3118
+refining,gas to liquids,gas to liquids,2030,regional natural gas,1.646
+refining,oil refining,oil refining,2030,elect_td_ind,0.005
+refining,oil refining,oil refining,2030,regional oil,1.0526667
+refining,oil refining,oil refining,2030,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2035,regional biomassOil,1.03078
+refining,biomass liquids,biodiesel,2035,wholesale gas,0.0579807
+refining,biomass liquids,BTL with hydrogen,2035,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2035,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2035,regional biomass,2.0188667
+refining,biomass liquids,cellulosic ethanol CCS level 1,2035,regional biomass,2.0994
+refining,biomass liquids,cellulosic ethanol CCS level 2,2035,regional biomass,2.221
+refining,biomass liquids,corn ethanol,2035,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2035,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2035,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2035,regional biomass,1.9314
+refining,biomass liquids,FT biofuels CCS level 1,2035,regional biomass,2.0083333
+refining,biomass liquids,FT biofuels CCS level 2,2035,regional biomass,2.1244667
+refining,biomass liquids,sugar cane ethanol,2035,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2035,regional coal,2.0916
+refining,coal to liquids,coal to liquids CCS level 1,2035,regional coal,2.1748
+refining,coal to liquids,coal to liquids CCS level 2,2035,regional coal,2.3006
+refining,gas to liquids,gas to liquids,2035,regional natural gas,1.638
+refining,oil refining,oil refining,2035,elect_td_ind,0.005
+refining,oil refining,oil refining,2035,regional oil,1.0503333
+refining,oil refining,oil refining,2035,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2040,regional biomassOil,1.03072
+refining,biomass liquids,biodiesel,2040,wholesale gas,0.058136
+refining,biomass liquids,BTL with hydrogen,2040,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2040,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2040,regional biomass,1.9998
+refining,biomass liquids,cellulosic ethanol CCS level 1,2040,regional biomass,2.0796
+refining,biomass liquids,cellulosic ethanol CCS level 2,2040,regional biomass,2.2
+refining,biomass liquids,corn ethanol,2040,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2040,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2040,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2040,regional biomass,1.9166
+refining,biomass liquids,FT biofuels CCS level 1,2040,regional biomass,1.993
+refining,biomass liquids,FT biofuels CCS level 2,2040,regional biomass,2.1082
+refining,biomass liquids,sugar cane ethanol,2040,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2040,regional coal,2.0814
+refining,coal to liquids,coal to liquids CCS level 1,2040,regional coal,2.1642
+refining,coal to liquids,coal to liquids CCS level 2,2040,regional coal,2.2894
+refining,gas to liquids,gas to liquids,2040,regional natural gas,1.63
+refining,oil refining,oil refining,2040,elect_td_ind,0.005
+refining,oil refining,oil refining,2040,regional oil,1.048
+refining,oil refining,oil refining,2040,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2045,regional biomassOil,1.03066
+refining,biomass liquids,biodiesel,2045,wholesale gas,0.0582913
+refining,biomass liquids,BTL with hydrogen,2045,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2045,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2045,regional biomass,1.9807333
+refining,biomass liquids,cellulosic ethanol CCS level 1,2045,regional biomass,2.0598
+refining,biomass liquids,cellulosic ethanol CCS level 2,2045,regional biomass,2.179
+refining,biomass liquids,corn ethanol,2045,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2045,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2045,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2045,regional biomass,1.9018
+refining,biomass liquids,FT biofuels CCS level 1,2045,regional biomass,1.9776667000000001
+refining,biomass liquids,FT biofuels CCS level 2,2045,regional biomass,2.0919333
+refining,biomass liquids,sugar cane ethanol,2045,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2045,regional coal,2.0712
+refining,coal to liquids,coal to liquids CCS level 1,2045,regional coal,2.1536
+refining,coal to liquids,coal to liquids CCS level 2,2045,regional coal,2.2782
+refining,gas to liquids,gas to liquids,2045,regional natural gas,1.622
+refining,oil refining,oil refining,2045,elect_td_ind,0.005
+refining,oil refining,oil refining,2045,regional oil,1.0456667
+refining,oil refining,oil refining,2045,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2050,regional biomassOil,1.0306
+refining,biomass liquids,biodiesel,2050,wholesale gas,0.0584467
+refining,biomass liquids,BTL with hydrogen,2050,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2050,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2050,regional biomass,1.9616667
+refining,biomass liquids,cellulosic ethanol CCS level 1,2050,regional biomass,2.04
+refining,biomass liquids,cellulosic ethanol CCS level 2,2050,regional biomass,2.158
+refining,biomass liquids,corn ethanol,2050,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2050,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2050,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2050,regional biomass,1.887
+refining,biomass liquids,FT biofuels CCS level 1,2050,regional biomass,1.9623333
+refining,biomass liquids,FT biofuels CCS level 2,2050,regional biomass,2.0756667
+refining,biomass liquids,sugar cane ethanol,2050,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2050,regional coal,2.061
+refining,coal to liquids,coal to liquids CCS level 1,2050,regional coal,2.143
+refining,coal to liquids,coal to liquids CCS level 2,2050,regional coal,2.267
+refining,gas to liquids,gas to liquids,2050,regional natural gas,1.614
+refining,oil refining,oil refining,2050,elect_td_ind,0.005
+refining,oil refining,oil refining,2050,regional oil,1.0433333
+refining,oil refining,oil refining,2050,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2055,regional biomassOil,1.03054
+refining,biomass liquids,biodiesel,2055,wholesale gas,0.058602
+refining,biomass liquids,BTL with hydrogen,2055,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2055,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2055,regional biomass,1.9426
+refining,biomass liquids,cellulosic ethanol CCS level 1,2055,regional biomass,2.0202
+refining,biomass liquids,cellulosic ethanol CCS level 2,2055,regional biomass,2.137
+refining,biomass liquids,corn ethanol,2055,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2055,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2055,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2055,regional biomass,1.8722
+refining,biomass liquids,FT biofuels CCS level 1,2055,regional biomass,1.947
+refining,biomass liquids,FT biofuels CCS level 2,2055,regional biomass,2.0594
+refining,biomass liquids,sugar cane ethanol,2055,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2055,regional coal,2.0508
+refining,coal to liquids,coal to liquids CCS level 1,2055,regional coal,2.1324
+refining,coal to liquids,coal to liquids CCS level 2,2055,regional coal,2.2558
+refining,gas to liquids,gas to liquids,2055,regional natural gas,1.606
+refining,oil refining,oil refining,2055,elect_td_ind,0.005
+refining,oil refining,oil refining,2055,regional oil,1.041
+refining,oil refining,oil refining,2055,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2060,regional biomassOil,1.03048
+refining,biomass liquids,biodiesel,2060,wholesale gas,0.0587573
+refining,biomass liquids,BTL with hydrogen,2060,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2060,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2060,regional biomass,1.9235333
+refining,biomass liquids,cellulosic ethanol CCS level 1,2060,regional biomass,2.0004
+refining,biomass liquids,cellulosic ethanol CCS level 2,2060,regional biomass,2.116
+refining,biomass liquids,corn ethanol,2060,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2060,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2060,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2060,regional biomass,1.8574
+refining,biomass liquids,FT biofuels CCS level 1,2060,regional biomass,1.9316667
+refining,biomass liquids,FT biofuels CCS level 2,2060,regional biomass,2.0431333
+refining,biomass liquids,sugar cane ethanol,2060,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2060,regional coal,2.0406
+refining,coal to liquids,coal to liquids CCS level 1,2060,regional coal,2.1218
+refining,coal to liquids,coal to liquids CCS level 2,2060,regional coal,2.2446
+refining,gas to liquids,gas to liquids,2060,regional natural gas,1.598
+refining,oil refining,oil refining,2060,elect_td_ind,0.005
+refining,oil refining,oil refining,2060,regional oil,1.0386667
+refining,oil refining,oil refining,2060,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2065,regional biomassOil,1.03042
+refining,biomass liquids,biodiesel,2065,wholesale gas,0.0589127
+refining,biomass liquids,BTL with hydrogen,2065,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2065,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2065,regional biomass,1.9044667
+refining,biomass liquids,cellulosic ethanol CCS level 1,2065,regional biomass,1.9806
+refining,biomass liquids,cellulosic ethanol CCS level 2,2065,regional biomass,2.095
+refining,biomass liquids,corn ethanol,2065,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2065,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2065,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2065,regional biomass,1.8426
+refining,biomass liquids,FT biofuels CCS level 1,2065,regional biomass,1.9163333
+refining,biomass liquids,FT biofuels CCS level 2,2065,regional biomass,2.0268667
+refining,biomass liquids,sugar cane ethanol,2065,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2065,regional coal,2.0304
+refining,coal to liquids,coal to liquids CCS level 1,2065,regional coal,2.1112
+refining,coal to liquids,coal to liquids CCS level 2,2065,regional coal,2.2334
+refining,gas to liquids,gas to liquids,2065,regional natural gas,1.59
+refining,oil refining,oil refining,2065,elect_td_ind,0.005
+refining,oil refining,oil refining,2065,regional oil,1.0363333
+refining,oil refining,oil refining,2065,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2070,regional biomassOil,1.03036
+refining,biomass liquids,biodiesel,2070,wholesale gas,0.059068
+refining,biomass liquids,BTL with hydrogen,2070,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2070,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2070,regional biomass,1.8854
+refining,biomass liquids,cellulosic ethanol CCS level 1,2070,regional biomass,1.9608
+refining,biomass liquids,cellulosic ethanol CCS level 2,2070,regional biomass,2.074
+refining,biomass liquids,corn ethanol,2070,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2070,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2070,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2070,regional biomass,1.8278
+refining,biomass liquids,FT biofuels CCS level 1,2070,regional biomass,1.901
+refining,biomass liquids,FT biofuels CCS level 2,2070,regional biomass,2.0106
+refining,biomass liquids,sugar cane ethanol,2070,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2070,regional coal,2.0202
+refining,coal to liquids,coal to liquids CCS level 1,2070,regional coal,2.1006
+refining,coal to liquids,coal to liquids CCS level 2,2070,regional coal,2.2222
+refining,gas to liquids,gas to liquids,2070,regional natural gas,1.582
+refining,oil refining,oil refining,2070,elect_td_ind,0.005
+refining,oil refining,oil refining,2070,regional oil,1.034
+refining,oil refining,oil refining,2070,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2075,regional biomassOil,1.0303
+refining,biomass liquids,biodiesel,2075,wholesale gas,0.0592233
+refining,biomass liquids,BTL with hydrogen,2075,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2075,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2075,regional biomass,1.8663333
+refining,biomass liquids,cellulosic ethanol CCS level 1,2075,regional biomass,1.941
+refining,biomass liquids,cellulosic ethanol CCS level 2,2075,regional biomass,2.053
+refining,biomass liquids,corn ethanol,2075,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2075,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2075,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2075,regional biomass,1.813
+refining,biomass liquids,FT biofuels CCS level 1,2075,regional biomass,1.8856667
+refining,biomass liquids,FT biofuels CCS level 2,2075,regional biomass,1.9943333
+refining,biomass liquids,sugar cane ethanol,2075,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2075,regional coal,2.01
+refining,coal to liquids,coal to liquids CCS level 1,2075,regional coal,2.09
+refining,coal to liquids,coal to liquids CCS level 2,2075,regional coal,2.211
+refining,gas to liquids,gas to liquids,2075,regional natural gas,1.574
+refining,oil refining,oil refining,2075,elect_td_ind,0.005
+refining,oil refining,oil refining,2075,regional oil,1.0316667
+refining,oil refining,oil refining,2075,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2080,regional biomassOil,1.03024
+refining,biomass liquids,biodiesel,2080,wholesale gas,0.0593787
+refining,biomass liquids,BTL with hydrogen,2080,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2080,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2080,regional biomass,1.8472667
+refining,biomass liquids,cellulosic ethanol CCS level 1,2080,regional biomass,1.9212
+refining,biomass liquids,cellulosic ethanol CCS level 2,2080,regional biomass,2.032
+refining,biomass liquids,corn ethanol,2080,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2080,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2080,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2080,regional biomass,1.7982
+refining,biomass liquids,FT biofuels CCS level 1,2080,regional biomass,1.8703333
+refining,biomass liquids,FT biofuels CCS level 2,2080,regional biomass,1.9780667
+refining,biomass liquids,sugar cane ethanol,2080,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2080,regional coal,1.9998
+refining,coal to liquids,coal to liquids CCS level 1,2080,regional coal,2.0794
+refining,coal to liquids,coal to liquids CCS level 2,2080,regional coal,2.1998
+refining,gas to liquids,gas to liquids,2080,regional natural gas,1.566
+refining,oil refining,oil refining,2080,elect_td_ind,0.005
+refining,oil refining,oil refining,2080,regional oil,1.0293333
+refining,oil refining,oil refining,2080,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2085,regional biomassOil,1.03018
+refining,biomass liquids,biodiesel,2085,wholesale gas,0.059534
+refining,biomass liquids,BTL with hydrogen,2085,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2085,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2085,regional biomass,1.8282
+refining,biomass liquids,cellulosic ethanol CCS level 1,2085,regional biomass,1.9014
+refining,biomass liquids,cellulosic ethanol CCS level 2,2085,regional biomass,2.011
+refining,biomass liquids,corn ethanol,2085,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2085,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2085,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2085,regional biomass,1.7834
+refining,biomass liquids,FT biofuels CCS level 1,2085,regional biomass,1.855
+refining,biomass liquids,FT biofuels CCS level 2,2085,regional biomass,1.9618
+refining,biomass liquids,sugar cane ethanol,2085,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2085,regional coal,1.9896
+refining,coal to liquids,coal to liquids CCS level 1,2085,regional coal,2.0688
+refining,coal to liquids,coal to liquids CCS level 2,2085,regional coal,2.1886
+refining,gas to liquids,gas to liquids,2085,regional natural gas,1.558
+refining,oil refining,oil refining,2085,elect_td_ind,0.005
+refining,oil refining,oil refining,2085,regional oil,1.027
+refining,oil refining,oil refining,2085,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2090,regional biomassOil,1.03012
+refining,biomass liquids,biodiesel,2090,wholesale gas,0.0596893
+refining,biomass liquids,BTL with hydrogen,2090,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2090,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2090,regional biomass,1.8091333
+refining,biomass liquids,cellulosic ethanol CCS level 1,2090,regional biomass,1.8816
+refining,biomass liquids,cellulosic ethanol CCS level 2,2090,regional biomass,1.99
+refining,biomass liquids,corn ethanol,2090,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2090,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2090,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2090,regional biomass,1.7686
+refining,biomass liquids,FT biofuels CCS level 1,2090,regional biomass,1.8396667
+refining,biomass liquids,FT biofuels CCS level 2,2090,regional biomass,1.9455333
+refining,biomass liquids,sugar cane ethanol,2090,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2090,regional coal,1.9794
+refining,coal to liquids,coal to liquids CCS level 1,2090,regional coal,2.0582
+refining,coal to liquids,coal to liquids CCS level 2,2090,regional coal,2.1774
+refining,gas to liquids,gas to liquids,2090,regional natural gas,1.55
+refining,oil refining,oil refining,2090,elect_td_ind,0.005
+refining,oil refining,oil refining,2090,regional oil,1.0246667
+refining,oil refining,oil refining,2090,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2095,regional biomassOil,1.03006
+refining,biomass liquids,biodiesel,2095,wholesale gas,0.0598447
+refining,biomass liquids,BTL with hydrogen,2095,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2095,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2095,regional biomass,1.7900667
+refining,biomass liquids,cellulosic ethanol CCS level 1,2095,regional biomass,1.8618
+refining,biomass liquids,cellulosic ethanol CCS level 2,2095,regional biomass,1.969
+refining,biomass liquids,corn ethanol,2095,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2095,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2095,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2095,regional biomass,1.7538
+refining,biomass liquids,FT biofuels CCS level 1,2095,regional biomass,1.8243333
+refining,biomass liquids,FT biofuels CCS level 2,2095,regional biomass,1.9292667
+refining,biomass liquids,sugar cane ethanol,2095,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2095,regional coal,1.9692
+refining,coal to liquids,coal to liquids CCS level 1,2095,regional coal,2.0476
+refining,coal to liquids,coal to liquids CCS level 2,2095,regional coal,2.1662
+refining,gas to liquids,gas to liquids,2095,regional natural gas,1.542
+refining,oil refining,oil refining,2095,elect_td_ind,0.005
+refining,oil refining,oil refining,2095,regional oil,1.0223333
+refining,oil refining,oil refining,2095,wholesale gas,0.018
+refining,biomass liquids,biodiesel,2100,regional biomassOil,1.03
+refining,biomass liquids,biodiesel,2100,wholesale gas,0.06
+refining,biomass liquids,BTL with hydrogen,2100,H2 industrial,0.8162281
+refining,biomass liquids,BTL with hydrogen,2100,regional biomass,1.0319149
+refining,biomass liquids,cellulosic ethanol,2100,regional biomass,1.771
+refining,biomass liquids,cellulosic ethanol CCS level 1,2100,regional biomass,1.842
+refining,biomass liquids,cellulosic ethanol CCS level 2,2100,regional biomass,1.948
+refining,biomass liquids,corn ethanol,2100,elect_td_ind,0.026
+refining,biomass liquids,corn ethanol,2100,regional corn for ethanol,1
+refining,biomass liquids,corn ethanol,2100,wholesale gas,0.318
+refining,biomass liquids,FT biofuels,2100,regional biomass,1.739
+refining,biomass liquids,FT biofuels CCS level 1,2100,regional biomass,1.809
+refining,biomass liquids,FT biofuels CCS level 2,2100,regional biomass,1.913
+refining,biomass liquids,sugar cane ethanol,2100,regional sugar for ethanol,1
+refining,coal to liquids,coal to liquids,2100,regional coal,1.959
+refining,coal to liquids,coal to liquids CCS level 1,2100,regional coal,2.037
+refining,coal to liquids,coal to liquids CCS level 2,2100,regional coal,2.155
+refining,gas to liquids,gas to liquids,2100,regional natural gas,1.534
+refining,oil refining,oil refining,2100,elect_td_ind,0.005
+refining,oil refining,oil refining,2100,regional oil,1.02
+refining,oil refining,oil refining,2100,wholesale gas,0.018

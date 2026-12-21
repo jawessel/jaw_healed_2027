@@ -1,0 +1,37 @@
+# build InMAP - 8/11/2025
+
+# assumes the following modules are available on compute cluster
+module load anaconda3/2024.10
+module load gcc-toolset/14
+
+# run commands from 3_global_InMAP directory
+inmapdir=$(pwd)
+
+# install GO (https://go.dev/doc/install)
+mkdir -p $inmapdir/libs
+cd $inmapdir/libs
+wget https://go.dev/dl/go1.24.6.linux-amd64.tar.gz
+tar -C $inmapdir/libs -xzf go1.24.6.linux-amd64.tar.gz
+export PATH=$PATH:$inmapdir/libs/go/bin
+rm go1.24.6.linux-amd64.tar.gz
+
+# install InMAP (https://inmap.run/docs/install/) (latest was version v1.10.0-beta.1 when pulled on 8/11/25)
+cd $inmapdir
+git clone https://github.com/spatialmodel/inmap.git --branch v1.9.6
+cd inmap
+go build ./cmd/inmap
+
+
+# download default 2016 data
+cd $inmapdir
+wget https://zenodo.org/records/4641948/files/EvaluationData_v1.0.0.zip
+unzip EvaluationData_v1.0.0.zip
+rm EvaluationData_v1.0.0.zip
+mv EvaluationData_v1.0.0 Default_Data/EvaluationData_v1.0.0
+
+wget https://zenodo.org/records/4655289/files/global_inmap_data.zip
+unzip global_inmap_data.zip
+rm global_inmap_data.zip
+mv global_inmap_data Default_Data/global_inmap_data
+
+# 2021 CEDS data already available, just unzip the folders.

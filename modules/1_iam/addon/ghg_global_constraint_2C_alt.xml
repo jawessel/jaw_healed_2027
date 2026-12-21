@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="USA">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Africa_Eastern">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Africa_Northern">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Africa_Southern">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Africa_Western">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Australia_NZ">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Brazil">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Canada">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Central America and Caribbean">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Central Asia">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="China">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="EU-12">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="EU-15">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Ukraine">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Europe_Non_EU">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="European Free Trade Association">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="India">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Indonesia">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Japan">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Mexico">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Middle East">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Pakistan">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Russia">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="South Africa">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="South America_Northern">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="South America_Southern">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="South Asia">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="South Korea">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Southeast Asia">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Taiwan">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Argentina">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Colombia">
+            <ghgpolicy name="GHG">
+                <market>global</market>
+                <constraint year="2025">63000</constraint>
+                <constraint year="2030">62000</constraint>
+                <constraint year="2035">58000</constraint>
+                <constraint year="2040">52000</constraint>
+                <constraint year="2045">46000</constraint>
+                <constraint year="2050">40000</constraint>
+                <constraint year="2055">35000</constraint>
+                <constraint year="2060">31000</constraint>
+                <constraint year="2065">27000</constraint>
+                <constraint year="2070">23000</constraint>
+                <constraint year="2075">20000</constraint>
+                <constraint year="2080">17500</constraint>
+                <constraint year="2085">15150</constraint>
+                <constraint year="2090">14000</constraint>
+                <constraint year="2095">13000</constraint>
+                <constraint year="2100">12000</constraint>
+            </ghgpolicy>
+        </region>
+    </world>
+</scenario>

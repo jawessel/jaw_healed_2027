@@ -1,0 +1,18 @@
+# build data system - 8/7/2025
+
+# run commands from 1_iam directory
+gcamdir=$(pwd)
+
+cd $gcamdir/gcam-core/input/gcamdata
+
+# assumes the following modules are available on compute cluster
+module load R/4.4.2
+module load gcc-toolset/14
+module load java/11
+
+R
+install.packages("devtools", repos = "https://cloud.r-project.org")
+# if asked about creating personal library for install, type yes and yes
+devtools::install() 
+library(gcamdata)
+driver()

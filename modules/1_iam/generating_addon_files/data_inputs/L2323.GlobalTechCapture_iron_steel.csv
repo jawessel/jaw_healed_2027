@@ -1,0 +1,50 @@
+# For iron and steel sector, the remove fractions from A323.globaltech_co2capture are interpolated into all model years
+sector.name,subsector.name,technology,year,remove.fraction,storage.market
+iron and steel,BLASTFUR,BLASTFUR CCS,2025,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2030,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2035,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2040,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2045,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2050,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2055,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2060,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2065,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2070,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2075,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2080,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2085,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2090,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2095,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS,2100,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2025,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2030,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2035,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2040,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2045,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2050,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2055,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2060,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2065,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2070,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2075,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2080,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2085,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2090,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2095,0.9,carbon-storage
+iron and steel,BLASTFUR,BLASTFUR CCS with hydrogen,2100,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2025,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2030,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2035,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2040,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2045,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2050,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2055,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2060,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2065,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2070,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2075,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2080,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2085,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2090,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2095,0.9,carbon-storage
+iron and steel,EAF with DRI,EAF with DRI CCS,2100,0.9,carbon-storage

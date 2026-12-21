@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<queries>
+	<aQuery>
+		<ClimateQuery title="global mean air temperature native">
+			<axis1 name="temperature">none</axis1>
+			<axis2 name="Year">global-mean-air-temperature-native[@year]</axis2>
+			<xPath buildList="true" dataName="global-mean-temperature" group="false" sumAll="false">climate-model/global-mean-air-temperature-native/text()</xPath>
+			<comments>Returns global mean air temp anomaly relative to the 1850-1900 mean.
+				Also available is global mean surface temperature; in both climate model native or relative to 1850-1900 mean.
+				A user can adjust the query to search for any of:
+				  * global-mean-surface-temperature
+				  * global-mean-air-temperature
+				  * global-mean-surface-temperature-native
+				  * global-mean-air-temperature-native
+			</comments>
+		</ClimateQuery>
+	</aQuery>
+
+	<aQuery>
+		<ClimateQuery title="global mean surface temperature native">
+			<axis1 name="temperature">none</axis1>
+			<axis2 name="Year">global-mean-surface-temperature-native[@year]</axis2>
+			<xPath buildList="true" dataName="global-mean-temperature" group="false" sumAll="false">climate-model/global-mean-surface-temperature-native/text()</xPath>
+			<comments>Returns global mean surface temp anomaly relative to the 1850-1900 mean.
+				Also available is global mean air temperature; in both climate model native or relative to 1850-1900 mean.
+				A user can adjust the query to search for any of:
+				  * global-mean-surface-temperature
+				  * global-mean-air-temperature
+				  * global-mean-surface-temperature-native
+				  * global-mean-air-temperature-native
+			</comments>
+		</ClimateQuery>
+	</aQuery>
+</queries>

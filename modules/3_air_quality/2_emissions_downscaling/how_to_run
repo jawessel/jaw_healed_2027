@@ -1,0 +1,57 @@
+# this submodule takes the results from 0_GCAM_to_IAMC_Aggregation and 1_GAINS_mtfr and downscales them, to prep global InMAP runs.
+
+# https://github.com/iiasa/emissions_downscaling/wiki/Running-the-system
+# R Package Dependencies
+# libs <- c( "ggplot2", "lubridate", "plyr", "dplyr", "stringr", "readxl", "zoo", "tidyr", "ncdf4", "sp", "geosphere" )
+# new.packages <- libs[!(libs %in% installed.packages()[,"Package"])]
+# if(length(new.packages)) install.packages(new.packages)
+#
+# Data requirements
+# Make sure to place the IAM emissions data in the input/IAM_emissions/ directory,
+# and the CEDS historical emissions in input/reference_emissions/CEDS_CMIP6_to_2015.
+# For the gridding to work, you will also need to add mask and proxy files to the appropriate folders.
+# The gridding masks and data for the 2015 starting point that are needed to run the system,
+# as well as a sample model input emissions data set can be found on Zenodo. https://doi.org/10.5281/zenodo.2538194
+# It is recommended to have at least 32-64 GB of RAM available before running the system. (Aircraft takes up to 128GB)
+#
+# Running from the command line
+# The downscaling and gridding module can be run using the script launch_downscaling_gridding.R
+# stored in emissions_downscaling/exe/launchpad folder.
+# You can invoke this script through the command line, provided you supply several required options.
+# (Note that the script requires that your current working directory is either the root directory or the input/ directory.)
+#
+# In general, your command should follow this format:
+# Rscript --nosave --no-restore exe/launchpad/launch_downscaling_gridding.R <model_name> <harmonization_type> <path/to/input_file_name.xlsx> <module-B_output> <module-C_output> <gridding_flag> <run_species> 
+# All paths should be relative to the input/ directory
+
+# the conda environment "r_dnscl" was used to install the necessary dependencies. (run the install_deps.R script)
+conda activate r_dnscl
+
+# running individual pollutants (GCAM paths and final-output paths are not updated here):
+#Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R GCAM82 Harmonized-DB IAM_emissions/GCAM/GCAM_output_reference.xlsx ../final-output/module-B/Sulfur/ ../final-output/module-C/Sulfur/ gridding Sulfur  
+#Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R GCAM82 Harmonized-DB IAM_emissions/GCAM/GCAM_output_reference.xlsx ../final-output/module-B/BC/ ../final-output/module-C/BC/ gridding BC
+#Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R GCAM82 Harmonized-DB IAM_emissions/GCAM/GCAM_output_reference.xlsx ../final-output/module-B/OC/ ../final-output/module-C/OC/ gridding OC
+#Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R GCAM82 Harmonized-DB IAM_emissions/GCAM/GCAM_output_reference.xlsx ../final-output/module-B/NMVOC/ ../final-output/module-C/NMVOC/ gridding NMVOC
+#Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R GCAM82 Harmonized-DB IAM_emissions/GCAM/GCAM_output_reference.xlsx ../final-output/module-B/NH3/ ../final-output/module-C/NH3/ gridding NH3
+#Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R GCAM82 Harmonized-DB IAM_emissions/GCAM/GCAM_output_reference.xlsx ../final-output/module-B/NOx/ ../final-output/module-C/NOx/ gridding NOx
+#Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R GCAM82 Harmonized-DB IAM_emissions/GCAM/GCAM_output_reference.xlsx ../final-output/module-B/CO/ ../final-output/module-C/CO/ gridding CO
+#Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R GCAM82 Harmonized-DB IAM_emissions/GCAM/GCAM_output_reference.xlsx ../final-output/module-B/CH4/ ../final-output/module-C/CH4/ gridding CH4
+
+# running all:
+#Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R GCAM82 Harmonized-DB IAM_emissions/GCAM/GCAM_output_reference.xlsx ../final-output/module-B/all/ ../final-output/module-C/all/ gridding
+
+# running the slurm script: sbatch run_all_basic.sh <scenario_name> *OR* sbatch run_mtfr.sh <scenario_name> 
+sbatch run_all_basic.sh reference
+sbatch run_all_basic.sh ghg_constr_incLUC
+sbatch run_all_basic.sh ghg_constr_incLUC_limCCS_strong
+sbatch run_all_basic.sh ghg_constr_incLUC_limCCS_strong_15C
+sbatch run_all_basic.sh ghg_constr_incLUC_os0
+sbatch run_all_basic.sh ghg_constr_incLUC_os1
+sbatch run_all_basic.sh ghg_constr_incLUC_os2
+sbatch run_all_basic.sh ghg_constr_incLUC_os3
+
+# formatting outputs into InMAP COARDSFiles
+python format_em_dnscl_to_inmap.py <scenario_name>
+
+# generating InMAP config files for each year by editing the default template file included
+python generate_inmap_toml.py <scenario_name>

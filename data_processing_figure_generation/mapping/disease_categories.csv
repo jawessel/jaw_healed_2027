@@ -1,0 +1,7 @@
+﻿Abbrev,ParentAbbrev,Name,ParentName
+COPD,Resp,Chronic obstructive pulmonary disease,Chronic respiratory diseases
+DB,Diabetes,Diabetes mellitus type 2,Diabetes mellitus
+IHD,CardioVas,Ischemic heart disease,Cardiovascular diseases
+LRI,RespInfec,Lower respiratory infections,Respiratory infections and tuberculosis
+Stroke,CardioVas,Stroke,Cardiovascular diseases
+LC,MaligNeo,"Tracheal, bronchus, and lung cancer",Neoplasms

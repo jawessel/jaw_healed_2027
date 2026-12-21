@@ -1,0 +1,676 @@
+<?xml version="1.0" encoding="UTF-8"?><scenario>
+    <world>
+        <region name="USA">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Africa_Eastern">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Africa_Northern">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Africa_Southern">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Africa_Western">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Australia_NZ">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Brazil">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Canada">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Central America and Caribbean">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Central Asia">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="China">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="EU-12">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="EU-15">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Ukraine">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Europe_Non_EU">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="European Free Trade Association">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="India">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Indonesia">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Japan">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Mexico">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Middle East">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Pakistan">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Russia">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="South Africa">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="South America_Northern">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="South America_Southern">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="South Asia">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="South Korea">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Southeast Asia">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Taiwan">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Argentina">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+        <region name="Colombia">
+            <ghgpolicy name="CCS_ceiling">
+                <market>global</market>
+                <constraint year="2025">2500</constraint>
+                <constraint year="2030">3100</constraint>
+                <constraint year="2035">3900</constraint>
+                <constraint year="2040">4900</constraint>
+                <constraint year="2045">6100</constraint>
+                <constraint year="2050">7500</constraint>
+                <constraint year="2055">9100</constraint>
+                <constraint year="2060">10500</constraint>
+                <constraint year="2065">11600</constraint>
+                <constraint year="2070">12400</constraint>
+                <constraint year="2075">13000</constraint>
+                <constraint year="2080">13500</constraint>
+                <constraint year="2085">13900</constraint>
+                <constraint year="2090">14300</constraint>
+                <constraint year="2095">14600</constraint>
+                <constraint year="2100">14800</constraint>
+            </ghgpolicy>
+        </region>
+    </world>
+</scenario>

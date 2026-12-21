@@ -1,0 +1,25 @@
+name: r_dnscl
+channels:
+  - defaults
+dependencies:
+  - r-geosphere
+  - r-lubridate
+  - r-dplyr
+  - r-plyr
+  - r-ggplot2
+  - r-readxl
+  - r-zoo
+  - r-sp
+  - r-stringr
+  - r-tidyr
+  - openssl=3.6.3
+  - r-xlsx
+  - r-openxlsx
+  - r-ncdf4
+  - r-readr
+  - r-digest
+  - r-foreach
+  - r-sf
+  - r-doparallel
+  - r-foreign
+  - r-data.table

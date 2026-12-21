@@ -1,0 +1,9 @@
+# can run this file with "./wget_commands_for_satellite_data" after making it executable with "chmod +x wget_commands_for_satellite_data"
+
+wget -c https://satpmdata.s3.us-east-1.amazonaws.com/archive/V6GL0204/CNNPM25/Annual/GL/V6GL02.04.CNNPM25.GL.201901-201912.nc
+wget -c https://satpmdata.s3.us-east-1.amazonaws.com/archive/V6GL0204/CNNPM25/Annual/GL/V6GL02.04.CNNPM25.GL.202001-202012.nc
+wget -c https://satpmdata.s3.us-east-1.amazonaws.com/archive/V6GL0204/CNNPM25/Annual/GL/V6GL02.04.CNNPM25.GL.202101-202112.nc
+wget -c https://satpmdata.s3.us-east-1.amazonaws.com/archive/V6GL0204/CNNPM25/Annual/GL/V6GL02.04.CNNPM25.GL.202201-202212.nc
+wget -c https://satpmdata.s3.us-east-1.amazonaws.com/archive/V6GL0204/CNNPM25/Annual/GL/V6GL02.04.CNNPM25.GL.202301-202312.nc
+
+

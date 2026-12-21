@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<queries>
+	<aQuery>
+		<ClimateQuery title="global mean air temperature">
+			<axis1 name="temperature">none</axis1>
+			<axis2 name="Year">global-mean-air-temperature[@year]</axis2>
+			<xPath buildList="true" dataName="global-mean-temperature" group="false" sumAll="false">climate-model/global-mean-air-temperature/text()</xPath>
+			<comments>Returns global mean air temp anomaly relative to the 1850-1900 mean.
+				Also available is global mean surface temperature; in both climate model native or relative to 1850-1900 mean.
+				A user can adjust the query to search for any of:
+				  * global-mean-surface-temperature
+				  * global-mean-air-temperature
+				  * global-mean-surface-temperature-native
+				  * global-mean-air-temperature-native
+			</comments>
+		</ClimateQuery>
+	</aQuery>
+
+	<aQuery>
+		<ClimateQuery title="global mean surface temperature">
+			<axis1 name="temperature">none</axis1>
+			<axis2 name="Year">global-mean-surface-temperature[@year]</axis2>
+			<xPath buildList="true" dataName="global-mean-temperature" group="false" sumAll="false">climate-model/global-mean-surface-temperature/text()</xPath>
+			<comments>Returns global mean surface temp anomaly relative to the 1850-1900 mean.
+				Also available is global mean air temperature; in both climate model native or relative to 1850-1900 mean.
+				A user can adjust the query to search for any of:
+				  * global-mean-surface-temperature
+				  * global-mean-air-temperature
+				  * global-mean-surface-temperature-native
+				  * global-mean-air-temperature-native
+			</comments>
+		</ClimateQuery>
+	</aQuery>
+
+	<aQuery>
+        	<ClimateQuery title="CO2 concentrations">
+            		<axis1 name="CO2-concentration">none</axis1>
+            		<axis2 name="Year">CO2-concentration[@year]</axis2>
+            		<xPath buildList="true" dataName="CO2-concentration" group="false" sumAll="false">climate-model/CO2-concentration/text()</xPath>
+            		<comments/>
+        	</ClimateQuery>
+	</aQuery>
+
+	<aQuery>
+        	<ClimateQuery title="total climate forcing">
+            		<axis1 name="forcing-total">none</axis1>
+            		<axis2 name="Year">forcing-total[@year]</axis2>
+            		<xPath buildList="true" dataName="forcing-total" group="false" sumAll="false">climate-model/forcing-total/text()</xPath>
+            		<comments/>
+        	</ClimateQuery>
+	</aQuery>
+
+	<aQuery>
+        	<ClimateQuery title="net terrestrial C uptake">
+            		<axis1 name="net-terrestrial-uptake">none</axis1>
+            		<axis2 name="Year">net-terrestrial-uptake[@year]</axis2>
+            		<xPath buildList="true" dataName="net-terrestrial-uptake" group="false" sumAll="false">climate-model/net-terrestrial-uptake/text()</xPath>
+            		<comments/>
+        	</ClimateQuery>
+	</aQuery>
+
+</queries>

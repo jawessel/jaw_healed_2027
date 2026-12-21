@@ -1,0 +1,16 @@
+variable,experiment,units,frequency,ensemble,model,year,value
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2015,286.47957991040477
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2016,286.5211520701677
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2017,286.6422693940835
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2018,286.648195141528
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2019,286.44772264641114
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2020,286.54721034807466
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2021,286.544713456808
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2022,286.7748939201462
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2023,286.72939536698715
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2024,286.6968062220946
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2025,286.65784498352014
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2026,286.6624828915429
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2027,286.7802364912307
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2028,286.9735278999199
+tas,historical,K,mon,r24i1p1f1,NorCPM1,2029,286.8435536226206

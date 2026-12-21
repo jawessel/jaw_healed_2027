@@ -1,0 +1,66 @@
+# For dac sector, the remove fractions from A62.globaltech_co2capture are interpolated into all model years
+sector.name,subsector.name,technology,year,remove.fraction,storage.market
+CO2 removal,dac,hightemp DAC NG,2025,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2030,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2035,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2040,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2045,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2050,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2055,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2060,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2065,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2070,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2075,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2080,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2085,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2090,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2095,1,carbon-storage
+CO2 removal,dac,hightemp DAC NG,2100,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2025,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2030,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2035,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2040,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2045,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2050,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2055,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2060,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2065,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2070,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2075,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2080,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2085,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2090,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2095,1,carbon-storage
+CO2 removal,dac,hightemp DAC elec,2100,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2025,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2030,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2035,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2040,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2045,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2050,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2055,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2060,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2065,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2070,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2075,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2080,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2085,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2090,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2095,1,carbon-storage
+CO2 removal,dac,lowtemp DAC heatpump,2100,1,carbon-storage
+process heat dac,gas CCS,gas CCS,2025,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2030,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2035,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2040,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2045,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2050,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2055,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2060,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2065,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2070,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2075,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2080,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2085,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2090,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2095,0.95,carbon-storage
+process heat dac,gas CCS,gas CCS,2100,0.95,carbon-storage

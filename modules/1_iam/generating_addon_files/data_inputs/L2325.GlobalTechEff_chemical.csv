@@ -1,0 +1,420 @@
+# For chemical sector, the efficiency values from A325.globaltech_eff are interpolated into all base years and future years
+sector.name,subsector.name,technology,year,minicam.energy.input,efficiency
+chemical energy use,biomass,biomass,1975,delivered biomass,0.751
+chemical energy use,biomass,biomass,1990,delivered biomass,0.766
+chemical energy use,biomass,biomass,2005,delivered biomass,0.782
+chemical energy use,biomass,biomass,2010,delivered biomass,0.787
+chemical energy use,biomass,biomass,2015,delivered biomass,0.793
+chemical energy use,biomass,biomass,2021,delivered biomass,0.799
+chemical energy use,biomass,biomass,2025,delivered biomass,0.797
+chemical energy use,biomass,biomass,2030,delivered biomass,0.8
+chemical energy use,biomass,biomass,2035,delivered biomass,0.804
+chemical energy use,biomass,biomass,2040,delivered biomass,0.806
+chemical energy use,biomass,biomass,2045,delivered biomass,0.808
+chemical energy use,biomass,biomass,2050,delivered biomass,0.81
+chemical energy use,biomass,biomass,2055,delivered biomass,0.812
+chemical energy use,biomass,biomass,2060,delivered biomass,0.814
+chemical energy use,biomass,biomass,2065,delivered biomass,0.816
+chemical energy use,biomass,biomass,2070,delivered biomass,0.818
+chemical energy use,biomass,biomass,2075,delivered biomass,0.821
+chemical energy use,biomass,biomass,2080,delivered biomass,0.823
+chemical energy use,biomass,biomass,2085,delivered biomass,0.825
+chemical energy use,biomass,biomass,2090,delivered biomass,0.826
+chemical energy use,biomass,biomass,2095,delivered biomass,0.828
+chemical energy use,biomass,biomass,2100,delivered biomass,0.828
+chemical energy use,biomass,biomass CCS,1975,delivered biomass,0.751
+chemical energy use,biomass,biomass CCS,1990,delivered biomass,0.766
+chemical energy use,biomass,biomass CCS,2005,delivered biomass,0.782
+chemical energy use,biomass,biomass CCS,2010,delivered biomass,0.787
+chemical energy use,biomass,biomass CCS,2015,delivered biomass,0.793
+chemical energy use,biomass,biomass CCS,2021,delivered biomass,0.799
+chemical energy use,biomass,biomass CCS,2025,delivered biomass,0.797
+chemical energy use,biomass,biomass CCS,2030,delivered biomass,0.8
+chemical energy use,biomass,biomass CCS,2035,delivered biomass,0.804
+chemical energy use,biomass,biomass CCS,2040,delivered biomass,0.806
+chemical energy use,biomass,biomass CCS,2045,delivered biomass,0.808
+chemical energy use,biomass,biomass CCS,2050,delivered biomass,0.81
+chemical energy use,biomass,biomass CCS,2055,delivered biomass,0.812
+chemical energy use,biomass,biomass CCS,2060,delivered biomass,0.814
+chemical energy use,biomass,biomass CCS,2065,delivered biomass,0.816
+chemical energy use,biomass,biomass CCS,2070,delivered biomass,0.818
+chemical energy use,biomass,biomass CCS,2075,delivered biomass,0.821
+chemical energy use,biomass,biomass CCS,2080,delivered biomass,0.823
+chemical energy use,biomass,biomass CCS,2085,delivered biomass,0.825
+chemical energy use,biomass,biomass CCS,2090,delivered biomass,0.826
+chemical energy use,biomass,biomass CCS,2095,delivered biomass,0.828
+chemical energy use,biomass,biomass CCS,2100,delivered biomass,0.828
+chemical energy use,biomass,biomass cogen,1975,delivered biomass,0.519
+chemical energy use,biomass,biomass cogen,1990,delivered biomass,0.529
+chemical energy use,biomass,biomass cogen,2005,delivered biomass,0.54
+chemical energy use,biomass,biomass cogen,2010,delivered biomass,0.544
+chemical energy use,biomass,biomass cogen,2015,delivered biomass,0.548
+chemical energy use,biomass,biomass cogen,2021,delivered biomass,0.552
+chemical energy use,biomass,biomass cogen,2025,delivered biomass,0.56
+chemical energy use,biomass,biomass cogen,2030,delivered biomass,0.564
+chemical energy use,biomass,biomass cogen,2035,delivered biomass,0.568
+chemical energy use,biomass,biomass cogen,2040,delivered biomass,0.571
+chemical energy use,biomass,biomass cogen,2045,delivered biomass,0.574
+chemical energy use,biomass,biomass cogen,2050,delivered biomass,0.577
+chemical energy use,biomass,biomass cogen,2055,delivered biomass,0.58
+chemical energy use,biomass,biomass cogen,2060,delivered biomass,0.583
+chemical energy use,biomass,biomass cogen,2065,delivered biomass,0.586
+chemical energy use,biomass,biomass cogen,2070,delivered biomass,0.589
+chemical energy use,biomass,biomass cogen,2075,delivered biomass,0.592
+chemical energy use,biomass,biomass cogen,2080,delivered biomass,0.595
+chemical energy use,biomass,biomass cogen,2085,delivered biomass,0.598
+chemical energy use,biomass,biomass cogen,2090,delivered biomass,0.601
+chemical energy use,biomass,biomass cogen,2095,delivered biomass,0.604
+chemical energy use,biomass,biomass cogen,2100,delivered biomass,0.604
+chemical energy use,coal,coal,1975,delivered coal,0.813
+chemical energy use,coal,coal,1990,delivered coal,0.83
+chemical energy use,coal,coal,2005,delivered coal,0.847
+chemical energy use,coal,coal,2010,delivered coal,0.852
+chemical energy use,coal,coal,2015,delivered coal,0.858
+chemical energy use,coal,coal,2021,delivered coal,0.865
+chemical energy use,coal,coal,2025,delivered coal,0.891
+chemical energy use,coal,coal,2030,delivered coal,0.896
+chemical energy use,coal,coal,2035,delivered coal,0.901
+chemical energy use,coal,coal,2040,delivered coal,0.904
+chemical energy use,coal,coal,2045,delivered coal,0.906
+chemical energy use,coal,coal,2050,delivered coal,0.909
+chemical energy use,coal,coal,2055,delivered coal,0.912
+chemical energy use,coal,coal,2060,delivered coal,0.914
+chemical energy use,coal,coal,2065,delivered coal,0.917
+chemical energy use,coal,coal,2070,delivered coal,0.92
+chemical energy use,coal,coal,2075,delivered coal,0.923
+chemical energy use,coal,coal,2080,delivered coal,0.926
+chemical energy use,coal,coal,2085,delivered coal,0.929
+chemical energy use,coal,coal,2090,delivered coal,0.933
+chemical energy use,coal,coal,2095,delivered coal,0.936
+chemical energy use,coal,coal,2100,delivered coal,0.936
+chemical energy use,coal,coal CCS,1975,delivered coal,0.813
+chemical energy use,coal,coal CCS,1990,delivered coal,0.83
+chemical energy use,coal,coal CCS,2005,delivered coal,0.847
+chemical energy use,coal,coal CCS,2010,delivered coal,0.852
+chemical energy use,coal,coal CCS,2015,delivered coal,0.858
+chemical energy use,coal,coal CCS,2021,delivered coal,0.865
+chemical energy use,coal,coal CCS,2025,delivered coal,0.891
+chemical energy use,coal,coal CCS,2030,delivered coal,0.896
+chemical energy use,coal,coal CCS,2035,delivered coal,0.901
+chemical energy use,coal,coal CCS,2040,delivered coal,0.904
+chemical energy use,coal,coal CCS,2045,delivered coal,0.906
+chemical energy use,coal,coal CCS,2050,delivered coal,0.909
+chemical energy use,coal,coal CCS,2055,delivered coal,0.912
+chemical energy use,coal,coal CCS,2060,delivered coal,0.914
+chemical energy use,coal,coal CCS,2065,delivered coal,0.917
+chemical energy use,coal,coal CCS,2070,delivered coal,0.92
+chemical energy use,coal,coal CCS,2075,delivered coal,0.923
+chemical energy use,coal,coal CCS,2080,delivered coal,0.926
+chemical energy use,coal,coal CCS,2085,delivered coal,0.929
+chemical energy use,coal,coal CCS,2090,delivered coal,0.933
+chemical energy use,coal,coal CCS,2095,delivered coal,0.936
+chemical energy use,coal,coal CCS,2100,delivered coal,0.936
+chemical energy use,coal,coal cogen,1975,delivered coal,0.585
+chemical energy use,coal,coal cogen,1990,delivered coal,0.598
+chemical energy use,coal,coal cogen,2005,delivered coal,0.61
+chemical energy use,coal,coal cogen,2010,delivered coal,0.614
+chemical energy use,coal,coal cogen,2015,delivered coal,0.618
+chemical energy use,coal,coal cogen,2021,delivered coal,0.623
+chemical energy use,coal,coal cogen,2025,delivered coal,0.629
+chemical energy use,coal,coal cogen,2030,delivered coal,0.633
+chemical energy use,coal,coal cogen,2035,delivered coal,0.636
+chemical energy use,coal,coal cogen,2040,delivered coal,0.639
+chemical energy use,coal,coal cogen,2045,delivered coal,0.641
+chemical energy use,coal,coal cogen,2050,delivered coal,0.644
+chemical energy use,coal,coal cogen,2055,delivered coal,0.647
+chemical energy use,coal,coal cogen,2060,delivered coal,0.649
+chemical energy use,coal,coal cogen,2065,delivered coal,0.652
+chemical energy use,coal,coal cogen,2070,delivered coal,0.655
+chemical energy use,coal,coal cogen,2075,delivered coal,0.658
+chemical energy use,coal,coal cogen,2080,delivered coal,0.661
+chemical energy use,coal,coal cogen,2085,delivered coal,0.664
+chemical energy use,coal,coal cogen,2090,delivered coal,0.667
+chemical energy use,coal,coal cogen,2095,delivered coal,0.67
+chemical energy use,coal,coal cogen,2100,delivered coal,0.67
+chemical energy use,electricity,electricity,1975,elect_td_ind,0.939
+chemical energy use,electricity,electricity,1990,elect_td_ind,0.959
+chemical energy use,electricity,electricity,2005,elect_td_ind,0.979
+chemical energy use,electricity,electricity,2010,elect_td_ind,0.986
+chemical energy use,electricity,electricity,2015,elect_td_ind,0.992
+chemical energy use,electricity,electricity,2021,elect_td_ind,1
+chemical energy use,electricity,electricity,2025,elect_td_ind,1.015
+chemical energy use,electricity,electricity,2030,elect_td_ind,1.022
+chemical energy use,electricity,electricity,2035,elect_td_ind,1.03
+chemical energy use,electricity,electricity,2040,elect_td_ind,1.035
+chemical energy use,electricity,electricity,2045,elect_td_ind,1.041
+chemical energy use,electricity,electricity,2050,elect_td_ind,1.046
+chemical energy use,electricity,electricity,2055,elect_td_ind,1.051
+chemical energy use,electricity,electricity,2060,elect_td_ind,1.057
+chemical energy use,electricity,electricity,2065,elect_td_ind,1.062
+chemical energy use,electricity,electricity,2070,elect_td_ind,1.067
+chemical energy use,electricity,electricity,2075,elect_td_ind,1.073
+chemical energy use,electricity,electricity,2080,elect_td_ind,1.078
+chemical energy use,electricity,electricity,2085,elect_td_ind,1.083
+chemical energy use,electricity,electricity,2090,elect_td_ind,1.089
+chemical energy use,electricity,electricity,2095,elect_td_ind,1.094
+chemical energy use,electricity,electricity,2100,elect_td_ind,1.094
+chemical energy use,gas,gas,1975,wholesale gas,0.83
+chemical energy use,gas,gas,1990,wholesale gas,0.848
+chemical energy use,gas,gas,2005,wholesale gas,0.865
+chemical energy use,gas,gas,2010,wholesale gas,0.871
+chemical energy use,gas,gas,2015,wholesale gas,0.877
+chemical energy use,gas,gas,2021,wholesale gas,0.884
+chemical energy use,gas,gas,2025,wholesale gas,0.898
+chemical energy use,gas,gas,2030,wholesale gas,0.905
+chemical energy use,gas,gas,2035,wholesale gas,0.913
+chemical energy use,gas,gas,2040,wholesale gas,0.917
+chemical energy use,gas,gas,2045,wholesale gas,0.922
+chemical energy use,gas,gas,2050,wholesale gas,0.926
+chemical energy use,gas,gas,2055,wholesale gas,0.931
+chemical energy use,gas,gas,2060,wholesale gas,0.936
+chemical energy use,gas,gas,2065,wholesale gas,0.941
+chemical energy use,gas,gas,2070,wholesale gas,0.946
+chemical energy use,gas,gas,2075,wholesale gas,0.95
+chemical energy use,gas,gas,2080,wholesale gas,0.955
+chemical energy use,gas,gas,2085,wholesale gas,0.96
+chemical energy use,gas,gas,2090,wholesale gas,0.964
+chemical energy use,gas,gas,2095,wholesale gas,0.969
+chemical energy use,gas,gas,2100,wholesale gas,0.969
+chemical energy use,gas,gas CCS,1975,wholesale gas,0.83
+chemical energy use,gas,gas CCS,1990,wholesale gas,0.848
+chemical energy use,gas,gas CCS,2005,wholesale gas,0.865
+chemical energy use,gas,gas CCS,2010,wholesale gas,0.871
+chemical energy use,gas,gas CCS,2015,wholesale gas,0.877
+chemical energy use,gas,gas CCS,2021,wholesale gas,0.884
+chemical energy use,gas,gas CCS,2025,wholesale gas,0.898
+chemical energy use,gas,gas CCS,2030,wholesale gas,0.905
+chemical energy use,gas,gas CCS,2035,wholesale gas,0.913
+chemical energy use,gas,gas CCS,2040,wholesale gas,0.917
+chemical energy use,gas,gas CCS,2045,wholesale gas,0.922
+chemical energy use,gas,gas CCS,2050,wholesale gas,0.926
+chemical energy use,gas,gas CCS,2055,wholesale gas,0.931
+chemical energy use,gas,gas CCS,2060,wholesale gas,0.936
+chemical energy use,gas,gas CCS,2065,wholesale gas,0.941
+chemical energy use,gas,gas CCS,2070,wholesale gas,0.946
+chemical energy use,gas,gas CCS,2075,wholesale gas,0.95
+chemical energy use,gas,gas CCS,2080,wholesale gas,0.955
+chemical energy use,gas,gas CCS,2085,wholesale gas,0.96
+chemical energy use,gas,gas CCS,2090,wholesale gas,0.964
+chemical energy use,gas,gas CCS,2095,wholesale gas,0.969
+chemical energy use,gas,gas CCS,2100,wholesale gas,0.969
+chemical energy use,gas,gas cogen,1975,wholesale gas,0.566
+chemical energy use,gas,gas cogen,1990,wholesale gas,0.578
+chemical energy use,gas,gas cogen,2005,wholesale gas,0.59
+chemical energy use,gas,gas cogen,2010,wholesale gas,0.594
+chemical energy use,gas,gas cogen,2015,wholesale gas,0.598
+chemical energy use,gas,gas cogen,2021,wholesale gas,0.603
+chemical energy use,gas,gas cogen,2025,wholesale gas,0.612
+chemical energy use,gas,gas cogen,2030,wholesale gas,0.617
+chemical energy use,gas,gas cogen,2035,wholesale gas,0.621
+chemical energy use,gas,gas cogen,2040,wholesale gas,0.624
+chemical energy use,gas,gas cogen,2045,wholesale gas,0.627
+chemical energy use,gas,gas cogen,2050,wholesale gas,0.63
+chemical energy use,gas,gas cogen,2055,wholesale gas,0.633
+chemical energy use,gas,gas cogen,2060,wholesale gas,0.637
+chemical energy use,gas,gas cogen,2065,wholesale gas,0.64
+chemical energy use,gas,gas cogen,2070,wholesale gas,0.643
+chemical energy use,gas,gas cogen,2075,wholesale gas,0.646
+chemical energy use,gas,gas cogen,2080,wholesale gas,0.649
+chemical energy use,gas,gas cogen,2085,wholesale gas,0.652
+chemical energy use,gas,gas cogen,2090,wholesale gas,0.656
+chemical energy use,gas,gas cogen,2095,wholesale gas,0.659
+chemical energy use,gas,gas cogen,2100,wholesale gas,0.659
+chemical energy use,heat,heat,1975,district heat,1
+chemical energy use,heat,heat,1990,district heat,1
+chemical energy use,heat,heat,2005,district heat,1
+chemical energy use,heat,heat,2010,district heat,1
+chemical energy use,heat,heat,2015,district heat,1
+chemical energy use,heat,heat,2021,district heat,1
+chemical energy use,heat,heat,2025,district heat,1
+chemical energy use,heat,heat,2030,district heat,1
+chemical energy use,heat,heat,2035,district heat,1
+chemical energy use,heat,heat,2040,district heat,1
+chemical energy use,heat,heat,2045,district heat,1
+chemical energy use,heat,heat,2050,district heat,1
+chemical energy use,heat,heat,2055,district heat,1
+chemical energy use,heat,heat,2060,district heat,1
+chemical energy use,heat,heat,2065,district heat,1
+chemical energy use,heat,heat,2070,district heat,1
+chemical energy use,heat,heat,2075,district heat,1
+chemical energy use,heat,heat,2080,district heat,1
+chemical energy use,heat,heat,2085,district heat,1
+chemical energy use,heat,heat,2090,district heat,1
+chemical energy use,heat,heat,2095,district heat,1
+chemical energy use,heat,heat,2100,district heat,1
+chemical energy use,hydrogen,hydrogen,1975,H2 industrial,1
+chemical energy use,hydrogen,hydrogen,1990,H2 industrial,1
+chemical energy use,hydrogen,hydrogen,2005,H2 industrial,1
+chemical energy use,hydrogen,hydrogen,2010,H2 industrial,1
+chemical energy use,hydrogen,hydrogen,2015,H2 industrial,1
+chemical energy use,hydrogen,hydrogen,2021,H2 industrial,1
+chemical energy use,hydrogen,hydrogen,2025,H2 industrial,1
+chemical energy use,hydrogen,hydrogen,2030,H2 industrial,1.007
+chemical energy use,hydrogen,hydrogen,2035,H2 industrial,1.015
+chemical energy use,hydrogen,hydrogen,2040,H2 industrial,1.02
+chemical energy use,hydrogen,hydrogen,2045,H2 industrial,1.025
+chemical energy use,hydrogen,hydrogen,2050,H2 industrial,1.03
+chemical energy use,hydrogen,hydrogen,2055,H2 industrial,1.035
+chemical energy use,hydrogen,hydrogen,2060,H2 industrial,1.041
+chemical energy use,hydrogen,hydrogen,2065,H2 industrial,1.046
+chemical energy use,hydrogen,hydrogen,2070,H2 industrial,1.051
+chemical energy use,hydrogen,hydrogen,2075,H2 industrial,1.057
+chemical energy use,hydrogen,hydrogen,2080,H2 industrial,1.062
+chemical energy use,hydrogen,hydrogen,2085,H2 industrial,1.067
+chemical energy use,hydrogen,hydrogen,2090,H2 industrial,1.073
+chemical energy use,hydrogen,hydrogen,2095,H2 industrial,1.078
+chemical energy use,hydrogen,hydrogen,2100,H2 industrial,1.078
+chemical energy use,hydrogen,hydrogen cogen,1975,H2 wholesale delivery,0.457
+chemical energy use,hydrogen,hydrogen cogen,1990,H2 wholesale delivery,0.457
+chemical energy use,hydrogen,hydrogen cogen,2005,H2 wholesale delivery,0.457
+chemical energy use,hydrogen,hydrogen cogen,2010,H2 wholesale delivery,0.457
+chemical energy use,hydrogen,hydrogen cogen,2015,H2 wholesale delivery,0.457
+chemical energy use,hydrogen,hydrogen cogen,2021,H2 wholesale delivery,0.457
+chemical energy use,hydrogen,hydrogen cogen,2025,H2 wholesale delivery,0.457
+chemical energy use,hydrogen,hydrogen cogen,2030,H2 wholesale delivery,0.46
+chemical energy use,hydrogen,hydrogen cogen,2035,H2 wholesale delivery,0.464
+chemical energy use,hydrogen,hydrogen cogen,2040,H2 wholesale delivery,0.466
+chemical energy use,hydrogen,hydrogen cogen,2045,H2 wholesale delivery,0.469
+chemical energy use,hydrogen,hydrogen cogen,2050,H2 wholesale delivery,0.471
+chemical energy use,hydrogen,hydrogen cogen,2055,H2 wholesale delivery,0.473
+chemical energy use,hydrogen,hydrogen cogen,2060,H2 wholesale delivery,0.476
+chemical energy use,hydrogen,hydrogen cogen,2065,H2 wholesale delivery,0.478
+chemical energy use,hydrogen,hydrogen cogen,2070,H2 wholesale delivery,0.48
+chemical energy use,hydrogen,hydrogen cogen,2075,H2 wholesale delivery,0.483
+chemical energy use,hydrogen,hydrogen cogen,2080,H2 wholesale delivery,0.485
+chemical energy use,hydrogen,hydrogen cogen,2085,H2 wholesale delivery,0.487
+chemical energy use,hydrogen,hydrogen cogen,2090,H2 wholesale delivery,0.49
+chemical energy use,hydrogen,hydrogen cogen,2095,H2 wholesale delivery,0.492
+chemical energy use,hydrogen,hydrogen cogen,2100,H2 wholesale delivery,0.492
+chemical energy use,refined liquids,refined liquids,1975,refined liquids industrial,0.923
+chemical energy use,refined liquids,refined liquids,1990,refined liquids industrial,0.942
+chemical energy use,refined liquids,refined liquids,2005,refined liquids industrial,0.961
+chemical energy use,refined liquids,refined liquids,2010,refined liquids industrial,0.968
+chemical energy use,refined liquids,refined liquids,2015,refined liquids industrial,0.974
+chemical energy use,refined liquids,refined liquids,2021,refined liquids industrial,0.982
+chemical energy use,refined liquids,refined liquids,2025,refined liquids industrial,1.001
+chemical energy use,refined liquids,refined liquids,2030,refined liquids industrial,1.01
+chemical energy use,refined liquids,refined liquids,2035,refined liquids industrial,1.018
+chemical energy use,refined liquids,refined liquids,2040,refined liquids industrial,1.023
+chemical energy use,refined liquids,refined liquids,2045,refined liquids industrial,1.028
+chemical energy use,refined liquids,refined liquids,2050,refined liquids industrial,1.033
+chemical energy use,refined liquids,refined liquids,2055,refined liquids industrial,1.038
+chemical energy use,refined liquids,refined liquids,2060,refined liquids industrial,1.042
+chemical energy use,refined liquids,refined liquids,2065,refined liquids industrial,1.047
+chemical energy use,refined liquids,refined liquids,2070,refined liquids industrial,1.052
+chemical energy use,refined liquids,refined liquids,2075,refined liquids industrial,1.057
+chemical energy use,refined liquids,refined liquids,2080,refined liquids industrial,1.062
+chemical energy use,refined liquids,refined liquids,2085,refined liquids industrial,1.067
+chemical energy use,refined liquids,refined liquids,2090,refined liquids industrial,1.072
+chemical energy use,refined liquids,refined liquids,2095,refined liquids industrial,1.077
+chemical energy use,refined liquids,refined liquids,2100,refined liquids industrial,1.077
+chemical energy use,refined liquids,refined liquids CCS,1975,refined liquids industrial,0.923
+chemical energy use,refined liquids,refined liquids CCS,1990,refined liquids industrial,0.942
+chemical energy use,refined liquids,refined liquids CCS,2005,refined liquids industrial,0.961
+chemical energy use,refined liquids,refined liquids CCS,2010,refined liquids industrial,0.968
+chemical energy use,refined liquids,refined liquids CCS,2015,refined liquids industrial,0.974
+chemical energy use,refined liquids,refined liquids CCS,2021,refined liquids industrial,0.982
+chemical energy use,refined liquids,refined liquids CCS,2025,refined liquids industrial,1.001
+chemical energy use,refined liquids,refined liquids CCS,2030,refined liquids industrial,1.01
+chemical energy use,refined liquids,refined liquids CCS,2035,refined liquids industrial,1.018
+chemical energy use,refined liquids,refined liquids CCS,2040,refined liquids industrial,1.023
+chemical energy use,refined liquids,refined liquids CCS,2045,refined liquids industrial,1.028
+chemical energy use,refined liquids,refined liquids CCS,2050,refined liquids industrial,1.033
+chemical energy use,refined liquids,refined liquids CCS,2055,refined liquids industrial,1.038
+chemical energy use,refined liquids,refined liquids CCS,2060,refined liquids industrial,1.042
+chemical energy use,refined liquids,refined liquids CCS,2065,refined liquids industrial,1.047
+chemical energy use,refined liquids,refined liquids CCS,2070,refined liquids industrial,1.052
+chemical energy use,refined liquids,refined liquids CCS,2075,refined liquids industrial,1.057
+chemical energy use,refined liquids,refined liquids CCS,2080,refined liquids industrial,1.062
+chemical energy use,refined liquids,refined liquids CCS,2085,refined liquids industrial,1.067
+chemical energy use,refined liquids,refined liquids CCS,2090,refined liquids industrial,1.072
+chemical energy use,refined liquids,refined liquids CCS,2095,refined liquids industrial,1.077
+chemical energy use,refined liquids,refined liquids CCS,2100,refined liquids industrial,1.077
+chemical energy use,refined liquids,refined liquids cogen,1975,refined liquids industrial,0.568
+chemical energy use,refined liquids,refined liquids cogen,1990,refined liquids industrial,0.58
+chemical energy use,refined liquids,refined liquids cogen,2005,refined liquids industrial,0.592
+chemical energy use,refined liquids,refined liquids cogen,2010,refined liquids industrial,0.596
+chemical energy use,refined liquids,refined liquids cogen,2015,refined liquids industrial,0.6
+chemical energy use,refined liquids,refined liquids cogen,2021,refined liquids industrial,0.605
+chemical energy use,refined liquids,refined liquids cogen,2025,refined liquids industrial,0.614
+chemical energy use,refined liquids,refined liquids cogen,2030,refined liquids industrial,0.619
+chemical energy use,refined liquids,refined liquids cogen,2035,refined liquids industrial,0.623
+chemical energy use,refined liquids,refined liquids cogen,2040,refined liquids industrial,0.626
+chemical energy use,refined liquids,refined liquids cogen,2045,refined liquids industrial,0.629
+chemical energy use,refined liquids,refined liquids cogen,2050,refined liquids industrial,0.632
+chemical energy use,refined liquids,refined liquids cogen,2055,refined liquids industrial,0.635
+chemical energy use,refined liquids,refined liquids cogen,2060,refined liquids industrial,0.639
+chemical energy use,refined liquids,refined liquids cogen,2065,refined liquids industrial,0.642
+chemical energy use,refined liquids,refined liquids cogen,2070,refined liquids industrial,0.645
+chemical energy use,refined liquids,refined liquids cogen,2075,refined liquids industrial,0.649
+chemical energy use,refined liquids,refined liquids cogen,2080,refined liquids industrial,0.652
+chemical energy use,refined liquids,refined liquids cogen,2085,refined liquids industrial,0.655
+chemical energy use,refined liquids,refined liquids cogen,2090,refined liquids industrial,0.659
+chemical energy use,refined liquids,refined liquids cogen,2095,refined liquids industrial,0.662
+chemical energy use,refined liquids,refined liquids cogen,2100,refined liquids industrial,0.662
+chemical feedstocks,coal,coal,1975,delivered coal,1
+chemical feedstocks,coal,coal,1990,delivered coal,1
+chemical feedstocks,coal,coal,2005,delivered coal,1
+chemical feedstocks,coal,coal,2010,delivered coal,1
+chemical feedstocks,coal,coal,2015,delivered coal,1
+chemical feedstocks,coal,coal,2021,delivered coal,1
+chemical feedstocks,coal,coal,2025,delivered coal,1
+chemical feedstocks,coal,coal,2030,delivered coal,1
+chemical feedstocks,coal,coal,2035,delivered coal,1
+chemical feedstocks,coal,coal,2040,delivered coal,1
+chemical feedstocks,coal,coal,2045,delivered coal,1
+chemical feedstocks,coal,coal,2050,delivered coal,1
+chemical feedstocks,coal,coal,2055,delivered coal,1
+chemical feedstocks,coal,coal,2060,delivered coal,1
+chemical feedstocks,coal,coal,2065,delivered coal,1
+chemical feedstocks,coal,coal,2070,delivered coal,1
+chemical feedstocks,coal,coal,2075,delivered coal,1
+chemical feedstocks,coal,coal,2080,delivered coal,1
+chemical feedstocks,coal,coal,2085,delivered coal,1
+chemical feedstocks,coal,coal,2090,delivered coal,1
+chemical feedstocks,coal,coal,2095,delivered coal,1
+chemical feedstocks,coal,coal,2100,delivered coal,1
+chemical feedstocks,gas,gas,1975,wholesale gas,1
+chemical feedstocks,gas,gas,1990,wholesale gas,1
+chemical feedstocks,gas,gas,2005,wholesale gas,1
+chemical feedstocks,gas,gas,2010,wholesale gas,1
+chemical feedstocks,gas,gas,2015,wholesale gas,1
+chemical feedstocks,gas,gas,2021,wholesale gas,1
+chemical feedstocks,gas,gas,2025,wholesale gas,1
+chemical feedstocks,gas,gas,2030,wholesale gas,1
+chemical feedstocks,gas,gas,2035,wholesale gas,1
+chemical feedstocks,gas,gas,2040,wholesale gas,1
+chemical feedstocks,gas,gas,2045,wholesale gas,1
+chemical feedstocks,gas,gas,2050,wholesale gas,1
+chemical feedstocks,gas,gas,2055,wholesale gas,1
+chemical feedstocks,gas,gas,2060,wholesale gas,1
+chemical feedstocks,gas,gas,2065,wholesale gas,1
+chemical feedstocks,gas,gas,2070,wholesale gas,1
+chemical feedstocks,gas,gas,2075,wholesale gas,1
+chemical feedstocks,gas,gas,2080,wholesale gas,1
+chemical feedstocks,gas,gas,2085,wholesale gas,1
+chemical feedstocks,gas,gas,2090,wholesale gas,1
+chemical feedstocks,gas,gas,2095,wholesale gas,1
+chemical feedstocks,gas,gas,2100,wholesale gas,1
+chemical feedstocks,refined liquids,refined liquids,1975,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,1990,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2005,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2010,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2015,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2021,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2025,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2030,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2035,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2040,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2045,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2050,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2055,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2060,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2065,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2070,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2075,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2080,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2085,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2090,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2095,refined liquids industrial,1
+chemical feedstocks,refined liquids,refined liquids,2100,refined liquids industrial,1

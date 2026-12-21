@@ -1,0 +1,15 @@
+# run with "./wget_script" after making executable with "chmod +x wget_script"
+
+curl -s "https://zenodo.org/api/records/14748815" | \
+jq -r '.files[] | .key' | \
+while read -r filename; do
+    wget -c -O "$filename" "https://zenodo.org/api/records/14748815/files/${filename}/content"
+done
+
+### ZENODO RECORD ###
+# https://zenodo.org/records/14748815
+# International Institute for Applied Systems Analysis
+# Published January 2025 | Version V2.1
+# Global gridded anthropogenic emissions of air pollutants and methane for the period 1990-2050
+# Klimont et al.
+# example of file URL: https://zenodo.org/records/14748815/files/LRTAP_Baseline_v5_BC_monthly.nc?download=1

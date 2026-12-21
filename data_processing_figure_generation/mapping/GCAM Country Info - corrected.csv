@@ -1,0 +1,170 @@
+GCAMRegion,Country,Country Code,Country Income Classification,Country Income Classification.2
+Africa_Eastern,Burundi,BDI,Low,Low
+Africa_Eastern,Ethiopia,ETH,Low,Low
+Africa_Eastern,Madagascar,MDG,Low,Low
+Africa_Eastern,Rwanda,RWA,Low,Low
+Africa_Eastern,Somalia,SOM,Low,Low
+Africa_Eastern,Sudan,SDN,Low,Low
+Africa_Eastern,Uganda,UGA,Low,Low
+Africa_Eastern,Comoros,COM,Lower_Middle,Middle
+Africa_Eastern,Djibouti,DJI,Lower_Middle,Middle
+Africa_Eastern,Kenya,KEN,Lower_Middle,Middle
+Africa_Eastern,Mauritius,MUS,Upper_Middle,Middle
+Africa_Northern,Egypt,EGY,Lower_Middle,Middle
+Africa_Northern,Morocco,MAR,Lower_Middle,Middle
+Africa_Northern,Tunisia,TUN,Lower_Middle,Middle
+Africa_Northern,Algeria,DZA,Upper_Middle,Middle
+Africa_Northern,Libya,LBY,Upper_Middle,Middle
+Africa_Southern,Malawi,MWI,Low,Low
+Africa_Southern,Mozambique,MOZ,Low,Low
+Africa_Southern,Angola,AGO,Lower_Middle,Middle
+Africa_Southern,Lesotho,LSO,Lower_Middle,Middle
+Africa_Southern,Tanzania,TZA,Lower_Middle,Middle
+Africa_Southern,Zambia,ZMB,Lower_Middle,Middle
+Africa_Southern,Zimbabwe,ZWE,Lower_Middle,Middle
+Africa_Southern,Botswana,BWA,Upper_Middle,Middle
+Africa_Western,Burkina Faso,BFA,Low,Low
+Africa_Western,Central African Republic,CAF,Low,Low
+Africa_Western,Chad,TCD,Low,Low
+Africa_Western,Democratic Republic of the Congo,COD,Low,Low
+Africa_Western,Gambia,GMB,Low,Low
+Africa_Western,Guinea-Bissau,GNB,Low,Low
+Africa_Western,Liberia,LBR,Low,Low
+Africa_Western,Mali,MLI,Low,Low
+Africa_Western,Niger,NER,Low,Low
+Africa_Western,Sierra Leone,SLE,Low,Low
+Africa_Western,Benin,BEN,Lower_Middle,Middle
+Africa_Western,Cameroon,CMR,Lower_Middle,Middle
+Africa_Western,Congo,COG,Lower_Middle,Middle
+Africa_Western,Cote d���,CIV,Lower_Middle,Middle
+Africa_Western,Ghana,GHA,Lower_Middle,Middle
+Africa_Western,Guinea,GIN,Lower_Middle,Middle
+Africa_Western,Mauritania,MRT,Lower_Middle,Middle
+Africa_Western,Nigeria,NGA,Lower_Middle,Middle
+Africa_Western,Sao Tome and Principe,STP,Lower_Middle,Middle
+Africa_Western,Senegal,SEN,Lower_Middle,Middle
+Africa_Western,Equatorial Guinea,GNQ,Upper_Middle,Middle
+Africa_Western,Gabon,GAB,Upper_Middle,Middle
+Argentina,Argentina,ARG,Upper_Middle,Middle
+Australia_NZ,Australia,AUS,High,High
+Australia_NZ,New Zealand,NZL,High,High
+Brazil,Brazil,BRA,Upper_Middle,Middle
+Canada,Canada,CAN,High,High
+Central America and Caribbean,Bahamas,BHS,High,High
+Central America and Caribbean,Barbados,BRB,High,High
+Central America and Caribbean,Panama,PAN,High,High
+Central America and Caribbean,Trinidad and Tobago,TTO,High,High
+Central America and Caribbean,Haiti,HTI,Lower_Middle,Middle
+Central America and Caribbean,Honduras,HND,Lower_Middle,Middle
+Central America and Caribbean,Nicaragua,NIC,Lower_Middle,Middle
+Central America and Caribbean,Belize,BLZ,Upper_Middle,Middle
+Central America and Caribbean,Costa Rica,CRI,Upper_Middle,Middle
+Central America and Caribbean,El Salvador,SLV,Upper_Middle,Middle
+Central America and Caribbean,Grenada,GRD,Upper_Middle,Middle
+Central America and Caribbean,Guatemala,GTM,Upper_Middle,Middle
+Central America and Caribbean,Jamaica,JAM,Upper_Middle,Middle
+Central America and Caribbean,Saint Lucia,LCA,Upper_Middle,Middle
+Central America and Caribbean,Saint Vincent and the Grenadines,VCT,Upper_Middle,Middle
+Central Asia,Kyrgyzstan,KGZ,Lower_Middle,Middle
+Central Asia,Tajikistan,TJK,Lower_Middle,Middle
+Central Asia,Uzbekistan,UZB,Lower_Middle,Middle
+Central Asia,Armenia,ARM,Upper_Middle,Middle
+Central Asia,Azerbaijan,AZE,Upper_Middle,Middle
+Central Asia,Georgia,GEO,Upper_Middle,Middle
+Central Asia,Kazakhstan,KAZ,Upper_Middle,Middle
+Central Asia,Mongolia,MNG,Upper_Middle,Middle
+Central Asia,Turkmenistan,TKM,Upper_Middle,Middle
+China,China,CHN,Upper_Middle,Middle
+Colombia,Colombia,COL,Upper_Middle,Middle
+EU-12,Bulgaria,BGR,High,High
+EU-12,Cyprus,CYP,High,High
+EU-12,Czech Republic,CZE,High,High
+EU-12,Estonia,EST,High,High
+EU-12,Hungary,HUN,High,High
+EU-12,Latvia,LVA,High,High
+EU-12,Lithuania,LTU,High,High
+EU-12,Malta,MLT,High,High
+EU-12,Poland,POL,High,High
+EU-12,Romania,ROU,High,High
+EU-12,Slovakia,SVK,High,High
+EU-12,Slovenia,SVN,High,High
+EU-15,Austria,AUT,High,High
+EU-15,Belgium,BEL,High,High
+EU-15,Denmark,DNK,High,High
+EU-15,Finland,FIN,High,High
+EU-15,France,FRA,High,High
+EU-15,Germany,DEU,High,High
+EU-15,Greece,GRC,High,High
+EU-15,Ireland,IRL,High,High
+EU-15,Italy,ITA,High,High
+EU-15,Luxembourg,LUX,High,High
+EU-15,Netherlands,NLD,High,High
+EU-15,Portugal,PRT,High,High
+EU-15,Spain,ESP,High,High
+EU-15,Sweden,SWE,High,High
+EU-15,United Kingdom,GBR,High,High
+Europe_Eastern,Belarus,BLR,Upper_Middle,Middle
+Europe_Eastern,Moldova,MDA,Upper_Middle,Middle
+Europe_Eastern,Ukraine,UKR,Upper_Middle,Middle
+Europe_Non_EU,Croatia,HRV,High,High
+Europe_Non_EU,Albania,ALB,Upper_Middle,Middle
+Europe_Non_EU,Bosnia and Herzegovina,BIH,Upper_Middle,Middle
+Europe_Non_EU,Macedonia,MKD,Upper_Middle,Middle
+Europe_Non_EU,Montenegro,MNE,Upper_Middle,Middle
+Europe_Non_EU,Serbia,SRB,Upper_Middle,Middle
+Europe_Non_EU,Turkey,TUR,Upper_Middle,Middle
+European Free Trade Association,Iceland,ISL,High,High
+European Free Trade Association,Norway,NOR,High,High
+European Free Trade Association,Switzerland,CHE,High,High
+India,India,IND,Lower_Middle,Middle
+Indonesia,Indonesia,IDN,Upper_Middle,Middle
+Japan,Japan,JPN,High,High
+Mexico,Mexico,MEX,Upper_Middle,Middle
+Middle East,Bahrain,BHR,High,High
+Middle East,Israel,ISR,High,High
+Middle East,Kuwait,KWT,High,High
+Middle East,Oman,OMN,High,High
+Middle East,Qatar,QAT,High,High
+Middle East,Saudi Arabia,SAU,High,High
+Middle East,United Arab Emirates,ARE,High,High
+Middle East,Jordan,JOR,Lower_Middle,Middle
+Middle East,Lebanon,LBN,Lower_Middle,Middle
+Middle East,Iran,IRN,Upper_Middle,Middle
+Middle East,Iraq,IRQ,Upper_Middle,Middle
+Pakistan,Pakistan,PAK,Lower_Middle,Middle
+Russia,Russia,RUS,High,High
+South Africa,South Africa,ZAF,Upper_Middle,Middle
+South America_Northern,Guyana,GUY,High,High
+South America_Northern,Suriname,SUR,Upper_Middle,Middle
+South America_Southern,Chile,CHL,High,High
+South America_Southern,Uruguay,URY,High,High
+South America_Southern,Bolivia,BOL,Lower_Middle,Middle
+South America_Southern,Ecuador,ECU,Upper_Middle,Middle
+South America_Southern,Paraguay,PRY,Upper_Middle,Middle
+South America_Southern,Peru,PER,Upper_Middle,Middle
+South Asia,Afghanistan,AFG,Low,Low
+South Asia,Bangladesh,BGD,Lower_Middle,Middle
+South Asia,Bhutan,BTN,Lower_Middle,Middle
+South Asia,Nepal,NPL,Lower_Middle,Middle
+South Asia,Sri Lanka,LKA,Lower_Middle,Middle
+South Asia,Maldives,MDV,Upper_Middle,Middle
+South Korea,South Korea,KOR,High,High
+Southeast Asia,Brunei Darussalam,BRN,High,High
+Southeast Asia,Singapore,SGP,High,High
+Southeast Asia,Democratic Peoples Republic of Korea,PRK,Low,Low
+Southeast Asia,Cambodia,KHM,Lower_Middle,Middle
+Southeast Asia,Federated States of Micronesia,FSM,Lower_Middle,Middle
+Southeast Asia,Lao Peoples Democratic Republic,LAO,Lower_Middle,Middle
+Southeast Asia,Myanmar,MMR,Lower_Middle,Middle
+Southeast Asia,Papua New Guinea,PNG,Lower_Middle,Middle
+Southeast Asia,Philippines,PHL,Lower_Middle,Middle
+Southeast Asia,Samoa,WSM,Lower_Middle,Middle
+Southeast Asia,Solomon Islands,SLB,Lower_Middle,Middle
+Southeast Asia,Timor Leste,TLS,Lower_Middle,Middle
+Southeast Asia,Vanuatu,VUT,Lower_Middle,Middle
+Southeast Asia,Viet Nam,VNM,Lower_Middle,Middle
+Southeast Asia,Fiji,FJI,Upper_Middle,Middle
+Southeast Asia,Malaysia,MYS,Upper_Middle,Middle
+Southeast Asia,Thailand,THA,Upper_Middle,Middle
+Southeast Asia,Tonga,TON,Upper_Middle,Middle
+USA,United States,USA,High,High

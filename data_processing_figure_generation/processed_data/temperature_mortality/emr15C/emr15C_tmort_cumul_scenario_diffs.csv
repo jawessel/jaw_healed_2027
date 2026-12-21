@@ -1,0 +1,3 @@
+year,scenario,tmortNA_diff,hotNA_temp_diff,coldNA_temp_diff,tmortCA_diff,hotCA_temp_diff,coldCA_temp_diff,tmortIA_diff,hotIA_temp_diff,coldIA_temp_diff,tmortFA_diff,hotFA_temp_diff,coldFA_temp_diff
+2100,Base case,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+2100,ghg_constr_incLUC_limCCS_strong_15C,-82.61937264648452,-122.46405440850197,39.84468176201733,-56.687904483873695,-103.24592227652857,46.55801779265488,-1.2805393674984202,-23.38076116248712,22.100221794988727,6.532225954954697,-21.05224950083965,27.584475455794063

@@ -1,0 +1,222 @@
+# For fertilizer sector, the energy use coefficients from A322.globaltech_coef are interpolated into all model years
+sector.name,subsector.name,technology,year,minicam.energy.input,coefficient
+N fertilizer,N fertilizer,N fertilizer,1975,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,1990,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2005,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2010,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2015,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2021,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2025,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2030,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2035,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2040,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2045,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2050,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2055,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2060,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2065,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2070,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2075,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2080,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2085,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2090,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2095,regional ammonia,1.2143
+N fertilizer,N fertilizer,N fertilizer,2100,regional ammonia,1.2143
+ammonia,coal,coal,1975,delivered coal,0.0445
+ammonia,coal,coal,1990,delivered coal,0.0445
+ammonia,coal,coal,2005,delivered coal,0.0445
+ammonia,coal,coal,2010,delivered coal,0.0445
+ammonia,coal,coal,2015,delivered coal,0.0434875
+ammonia,coal,coal,2021,delivered coal,0.0422725
+ammonia,coal,coal,2025,delivered coal,0.0414625
+ammonia,coal,coal,2030,delivered coal,0.04045
+ammonia,coal,coal,2035,delivered coal,0.0394375
+ammonia,coal,coal,2040,delivered coal,0.038425
+ammonia,coal,coal,2045,delivered coal,0.0374125
+ammonia,coal,coal,2050,delivered coal,0.0364
+ammonia,coal,coal,2055,delivered coal,0.03597
+ammonia,coal,coal,2060,delivered coal,0.03554
+ammonia,coal,coal,2065,delivered coal,0.03511
+ammonia,coal,coal,2070,delivered coal,0.03468
+ammonia,coal,coal,2075,delivered coal,0.03425
+ammonia,coal,coal,2080,delivered coal,0.03382
+ammonia,coal,coal,2085,delivered coal,0.03339
+ammonia,coal,coal,2090,delivered coal,0.03296
+ammonia,coal,coal,2095,delivered coal,0.03253
+ammonia,coal,coal,2100,delivered coal,0.0321
+ammonia,coal,coal CCS,1975,delivered coal,0.0494
+ammonia,coal,coal CCS,1990,delivered coal,0.0494
+ammonia,coal,coal CCS,2005,delivered coal,0.0494
+ammonia,coal,coal CCS,2010,delivered coal,0.0494
+ammonia,coal,coal CCS,2015,delivered coal,0.048275
+ammonia,coal,coal CCS,2021,delivered coal,0.046925
+ammonia,coal,coal CCS,2025,delivered coal,0.046025
+ammonia,coal,coal CCS,2030,delivered coal,0.0449
+ammonia,coal,coal CCS,2035,delivered coal,0.043775
+ammonia,coal,coal CCS,2040,delivered coal,0.04265
+ammonia,coal,coal CCS,2045,delivered coal,0.041525
+ammonia,coal,coal CCS,2050,delivered coal,0.0404
+ammonia,coal,coal CCS,2055,delivered coal,0.03993
+ammonia,coal,coal CCS,2060,delivered coal,0.03946
+ammonia,coal,coal CCS,2065,delivered coal,0.03899
+ammonia,coal,coal CCS,2070,delivered coal,0.03852
+ammonia,coal,coal CCS,2075,delivered coal,0.03805
+ammonia,coal,coal CCS,2080,delivered coal,0.03758
+ammonia,coal,coal CCS,2085,delivered coal,0.03711
+ammonia,coal,coal CCS,2090,delivered coal,0.03664
+ammonia,coal,coal CCS,2095,delivered coal,0.03617
+ammonia,coal,coal CCS,2100,delivered coal,0.0357
+ammonia,gas,gas,1975,wholesale gas,0.0396821
+ammonia,gas,gas,1990,wholesale gas,0.0384897
+ammonia,gas,gas,2005,wholesale gas,0.0372974
+ammonia,gas,gas,2010,wholesale gas,0.0369
+ammonia,gas,gas,2015,wholesale gas,0.0359125
+ammonia,gas,gas,2021,wholesale gas,0.0347275
+ammonia,gas,gas,2025,wholesale gas,0.0339375
+ammonia,gas,gas,2030,wholesale gas,0.03295
+ammonia,gas,gas,2035,wholesale gas,0.0319625
+ammonia,gas,gas,2040,wholesale gas,0.030975
+ammonia,gas,gas,2045,wholesale gas,0.0299875
+ammonia,gas,gas,2050,wholesale gas,0.029
+ammonia,gas,gas,2055,wholesale gas,0.029
+ammonia,gas,gas,2060,wholesale gas,0.029
+ammonia,gas,gas,2065,wholesale gas,0.029
+ammonia,gas,gas,2070,wholesale gas,0.029
+ammonia,gas,gas,2075,wholesale gas,0.029
+ammonia,gas,gas,2080,wholesale gas,0.029
+ammonia,gas,gas,2085,wholesale gas,0.029
+ammonia,gas,gas,2090,wholesale gas,0.029
+ammonia,gas,gas,2095,wholesale gas,0.029
+ammonia,gas,gas,2100,wholesale gas,0.029
+ammonia,gas,gas CCS,1975,wholesale gas,0.045341
+ammonia,gas,gas CCS,1990,wholesale gas,0.0439949
+ammonia,gas,gas CCS,2005,wholesale gas,0.0426487
+ammonia,gas,gas CCS,2010,wholesale gas,0.0422
+ammonia,gas,gas CCS,2015,wholesale gas,0.041075
+ammonia,gas,gas CCS,2021,wholesale gas,0.039725
+ammonia,gas,gas CCS,2025,wholesale gas,0.038825
+ammonia,gas,gas CCS,2030,wholesale gas,0.0377
+ammonia,gas,gas CCS,2035,wholesale gas,0.036575
+ammonia,gas,gas CCS,2040,wholesale gas,0.03545
+ammonia,gas,gas CCS,2045,wholesale gas,0.034325
+ammonia,gas,gas CCS,2050,wholesale gas,0.0332
+ammonia,gas,gas CCS,2055,wholesale gas,0.0332
+ammonia,gas,gas CCS,2060,wholesale gas,0.0332
+ammonia,gas,gas CCS,2065,wholesale gas,0.0332
+ammonia,gas,gas CCS,2070,wholesale gas,0.0332
+ammonia,gas,gas CCS,2075,wholesale gas,0.0332
+ammonia,gas,gas CCS,2080,wholesale gas,0.0332
+ammonia,gas,gas CCS,2085,wholesale gas,0.0332
+ammonia,gas,gas CCS,2090,wholesale gas,0.0332
+ammonia,gas,gas CCS,2095,wholesale gas,0.0332
+ammonia,gas,gas CCS,2100,wholesale gas,0.0332
+ammonia,hydrogen,hydrogen,1975,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,1990,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2005,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2010,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2015,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2021,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2025,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2030,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2035,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2040,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2045,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2050,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2055,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2060,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2065,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2070,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2075,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2080,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2085,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2090,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2095,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,2100,H2 industrial,0.0212
+ammonia,hydrogen,hydrogen,1975,wholesale gas,0.0106821
+ammonia,hydrogen,hydrogen,1990,wholesale gas,0.0094897
+ammonia,hydrogen,hydrogen,2005,wholesale gas,0.0082974
+ammonia,hydrogen,hydrogen,2010,wholesale gas,0.0079
+ammonia,hydrogen,hydrogen,2015,wholesale gas,0.0069125
+ammonia,hydrogen,hydrogen,2021,wholesale gas,0.0057275
+ammonia,hydrogen,hydrogen,2025,wholesale gas,0.0049375
+ammonia,hydrogen,hydrogen,2030,wholesale gas,0.00395
+ammonia,hydrogen,hydrogen,2035,wholesale gas,0.0029625
+ammonia,hydrogen,hydrogen,2040,wholesale gas,0.001975
+ammonia,hydrogen,hydrogen,2045,wholesale gas,9.875e-4
+ammonia,hydrogen,hydrogen,2050,wholesale gas,0
+ammonia,hydrogen,hydrogen,2055,wholesale gas,0
+ammonia,hydrogen,hydrogen,2060,wholesale gas,0
+ammonia,hydrogen,hydrogen,2065,wholesale gas,0
+ammonia,hydrogen,hydrogen,2070,wholesale gas,0
+ammonia,hydrogen,hydrogen,2075,wholesale gas,0
+ammonia,hydrogen,hydrogen,2080,wholesale gas,0
+ammonia,hydrogen,hydrogen,2085,wholesale gas,0
+ammonia,hydrogen,hydrogen,2090,wholesale gas,0
+ammonia,hydrogen,hydrogen,2095,wholesale gas,0
+ammonia,hydrogen,hydrogen,2100,wholesale gas,0
+ammonia,refined liquids,refined liquids,1975,refined liquids industrial,0.0407795
+ammonia,refined liquids,refined liquids,1990,refined liquids industrial,0.0392026
+ammonia,refined liquids,refined liquids,2005,refined liquids industrial,0.0376256
+ammonia,refined liquids,refined liquids,2010,refined liquids industrial,0.0371
+ammonia,refined liquids,refined liquids,2015,refined liquids industrial,0.03625
+ammonia,refined liquids,refined liquids,2021,refined liquids industrial,0.03523
+ammonia,refined liquids,refined liquids,2025,refined liquids industrial,0.03455
+ammonia,refined liquids,refined liquids,2030,refined liquids industrial,0.0337
+ammonia,refined liquids,refined liquids,2035,refined liquids industrial,0.03285
+ammonia,refined liquids,refined liquids,2040,refined liquids industrial,0.032
+ammonia,refined liquids,refined liquids,2045,refined liquids industrial,0.03115
+ammonia,refined liquids,refined liquids,2050,refined liquids industrial,0.0303
+ammonia,refined liquids,refined liquids,2055,refined liquids industrial,0.02995
+ammonia,refined liquids,refined liquids,2060,refined liquids industrial,0.0296
+ammonia,refined liquids,refined liquids,2065,refined liquids industrial,0.02925
+ammonia,refined liquids,refined liquids,2070,refined liquids industrial,0.0289
+ammonia,refined liquids,refined liquids,2075,refined liquids industrial,0.02855
+ammonia,refined liquids,refined liquids,2080,refined liquids industrial,0.0282
+ammonia,refined liquids,refined liquids,2085,refined liquids industrial,0.02785
+ammonia,refined liquids,refined liquids,2090,refined liquids industrial,0.0275
+ammonia,refined liquids,refined liquids,2095,refined liquids industrial,0.02715
+ammonia,refined liquids,refined liquids,2100,refined liquids industrial,0.0268
+regional ammonia,domestic ammonia,domestic ammonia,1975,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,1990,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2005,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2010,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2015,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2021,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2025,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2030,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2035,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2040,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2045,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2050,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2055,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2060,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2065,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2070,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2075,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2080,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2085,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2090,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2095,ammonia,1
+regional ammonia,domestic ammonia,domestic ammonia,2100,ammonia,1
+regional ammonia,imported ammonia,imported ammonia,1975,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,1990,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2005,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2010,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2015,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2021,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2025,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2030,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2035,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2040,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2045,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2050,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2055,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2060,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2065,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2070,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2075,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2080,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2085,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2090,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2095,traded ammonia,1
+regional ammonia,imported ammonia,imported ammonia,2100,traded ammonia,1

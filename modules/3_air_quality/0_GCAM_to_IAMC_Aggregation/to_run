@@ -1,0 +1,23 @@
+# Can just load R and use Rscript, doesn't use much memory.
+
+# a separate conda environment "r_dnscl" was created for this, but we only need the following libraries here: readr, tidyr, dplyr, openxlsx
+conda activate r_dnscl
+
+#Rscript GCAM_to_IAMC_emissions_aggregation.R scenario=<scenario_name>
+
+Rscript GCAM_to_IAMC_emissions_aggregation.R scenario=reference
+Rscript GCAM_to_IAMC_emissions_aggregation.R scenario=ghg_constr_incLUC_limCCS_strict
+Rscript GCAM_to_IAMC_emissions_aggregation.R scenario=ghg_constr_incLUC
+Rscript GCAM_to_IAMC_emissions_aggregation.R scenario=ghg_constr_incLUC_os0
+Rscript GCAM_to_IAMC_emissions_aggregation.R scenario=ghg_constr_incLUC_os1
+Rscript GCAM_to_IAMC_emissions_aggregation.R scenario=ghg_constr_incLUC_os2
+Rscript GCAM_to_IAMC_emissions_aggregation.R scenario=ghg_constr_incLUC_os3
+Rscript GCAM_to_IAMC_emissions_aggregation.R scenario=ghg_constr_incLUC_limCCS_strong_15C
+
+#note: you can also pass the SSP of the scenario by adding the argument ssp=<SSP1-5>. If not provided, it will default to "SSP2".
+
+#note: do not need to run SRM scenarios if they have the same emissions data as a corresponding base scenario.
+
+# you will get a warning saying "Warning: output emissions are not equal to input emissions" even if there is an emissions difference for a single pollutant on the order of 10^-19.
+
+# check diagnostic file for particularly bad discrepancies.

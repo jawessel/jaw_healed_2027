@@ -1,0 +1,50 @@
+# Interpolated orginal data into all model years
+sector.name,subsector.name,technology,year,remove.fraction,storage.market
+H2 central production,biomass,biomass to H2 CCS,2025,0.85,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2030,0.86,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2035,0.86,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2040,0.87,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2045,0.88,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2050,0.88,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2055,0.89,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2060,0.9,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2065,0.9,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2070,0.91,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2075,0.92,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2080,0.92,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2085,0.93,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2090,0.94,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2095,0.94,carbon-storage
+H2 central production,biomass,biomass to H2 CCS,2100,0.95,carbon-storage
+H2 central production,coal,coal chemical CCS,2025,0.85,carbon-storage
+H2 central production,coal,coal chemical CCS,2030,0.86,carbon-storage
+H2 central production,coal,coal chemical CCS,2035,0.86,carbon-storage
+H2 central production,coal,coal chemical CCS,2040,0.87,carbon-storage
+H2 central production,coal,coal chemical CCS,2045,0.88,carbon-storage
+H2 central production,coal,coal chemical CCS,2050,0.88,carbon-storage
+H2 central production,coal,coal chemical CCS,2055,0.89,carbon-storage
+H2 central production,coal,coal chemical CCS,2060,0.9,carbon-storage
+H2 central production,coal,coal chemical CCS,2065,0.9,carbon-storage
+H2 central production,coal,coal chemical CCS,2070,0.91,carbon-storage
+H2 central production,coal,coal chemical CCS,2075,0.92,carbon-storage
+H2 central production,coal,coal chemical CCS,2080,0.92,carbon-storage
+H2 central production,coal,coal chemical CCS,2085,0.93,carbon-storage
+H2 central production,coal,coal chemical CCS,2090,0.94,carbon-storage
+H2 central production,coal,coal chemical CCS,2095,0.94,carbon-storage
+H2 central production,coal,coal chemical CCS,2100,0.95,carbon-storage
+H2 central production,gas,gas ATR CCS,2025,0.85,carbon-storage
+H2 central production,gas,gas ATR CCS,2030,0.86,carbon-storage
+H2 central production,gas,gas ATR CCS,2035,0.86,carbon-storage
+H2 central production,gas,gas ATR CCS,2040,0.87,carbon-storage
+H2 central production,gas,gas ATR CCS,2045,0.88,carbon-storage
+H2 central production,gas,gas ATR CCS,2050,0.88,carbon-storage
+H2 central production,gas,gas ATR CCS,2055,0.89,carbon-storage
+H2 central production,gas,gas ATR CCS,2060,0.9,carbon-storage
+H2 central production,gas,gas ATR CCS,2065,0.9,carbon-storage
+H2 central production,gas,gas ATR CCS,2070,0.91,carbon-storage
+H2 central production,gas,gas ATR CCS,2075,0.92,carbon-storage
+H2 central production,gas,gas ATR CCS,2080,0.92,carbon-storage
+H2 central production,gas,gas ATR CCS,2085,0.93,carbon-storage
+H2 central production,gas,gas ATR CCS,2090,0.94,carbon-storage
+H2 central production,gas,gas ATR CCS,2095,0.94,carbon-storage
+H2 central production,gas,gas ATR CCS,2100,0.95,carbon-storage

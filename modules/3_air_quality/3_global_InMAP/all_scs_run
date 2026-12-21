@@ -1,0 +1,18 @@
+# usage: ./all_scs_run
+# note: use chmod +x all_scs_run to make executable
+
+# note also: emissions downscaling must be completed first to generate the inputs and the config toml
+
+# all scenarios
+for scenario in reference ghg_constr_incLUC_limCCS_strict ghg_constr_incLUC_os0 ghg_constr_incLUC_os1 ghg_constr_incLUC_os2 ghg_constr_incLUC_os3 ghg_constr_incLUC ghg_constr_incLUC_limCCS_strong_15C
+do
+    echo "Submitting InMAP job for scenario: $scenario"
+    sbatch run.sh "$scenario"
+done
+
+### MTFR runs
+for scenario in reference ghg_constr_incLUC_limCCS_strong
+do
+    echo "Submitting MTFR InMAP job for scenario: $scenario"
+    sbatch mtfr_run.sh "$scenario"
+done

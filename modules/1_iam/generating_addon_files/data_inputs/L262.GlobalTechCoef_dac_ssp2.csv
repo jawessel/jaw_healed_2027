@@ -1,0 +1,333 @@
+# ssp2
+# For dac sector, the energy use coefficients from A62.globaltech_coef are interpolated into all model years
+sector.name,subsector.name,technology,year,minicam.energy.input,coefficient
+CO2 removal,dac,hightemp DAC NG,1975,airCO2,1
+CO2 removal,dac,hightemp DAC NG,1990,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2005,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2010,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2015,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2021,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2025,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2030,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2035,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2040,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2045,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2050,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2055,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2060,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2065,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2070,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2075,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2080,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2085,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2090,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2095,airCO2,1
+CO2 removal,dac,hightemp DAC NG,2100,airCO2,1
+CO2 removal,dac,hightemp DAC NG,1975,elect_td_ind,0.0065267
+CO2 removal,dac,hightemp DAC NG,1990,elect_td_ind,0.0065267
+CO2 removal,dac,hightemp DAC NG,2005,elect_td_ind,0.0065267
+CO2 removal,dac,hightemp DAC NG,2010,elect_td_ind,0.0065267
+CO2 removal,dac,hightemp DAC NG,2015,elect_td_ind,0.0065267
+CO2 removal,dac,hightemp DAC NG,2021,elect_td_ind,0.0065267
+CO2 removal,dac,hightemp DAC NG,2025,elect_td_ind,0.0065267
+CO2 removal,dac,hightemp DAC NG,2030,elect_td_ind,0.0061747
+CO2 removal,dac,hightemp DAC NG,2035,elect_td_ind,0.0058227
+CO2 removal,dac,hightemp DAC NG,2040,elect_td_ind,0.0054707
+CO2 removal,dac,hightemp DAC NG,2045,elect_td_ind,0.0051187
+CO2 removal,dac,hightemp DAC NG,2050,elect_td_ind,0.0047667
+CO2 removal,dac,hightemp DAC NG,2055,elect_td_ind,0.0047667
+CO2 removal,dac,hightemp DAC NG,2060,elect_td_ind,0.0047667
+CO2 removal,dac,hightemp DAC NG,2065,elect_td_ind,0.0047667
+CO2 removal,dac,hightemp DAC NG,2070,elect_td_ind,0.0047667
+CO2 removal,dac,hightemp DAC NG,2075,elect_td_ind,0.0047667
+CO2 removal,dac,hightemp DAC NG,2080,elect_td_ind,0.0047667
+CO2 removal,dac,hightemp DAC NG,2085,elect_td_ind,0.0047667
+CO2 removal,dac,hightemp DAC NG,2090,elect_td_ind,0.0047667
+CO2 removal,dac,hightemp DAC NG,2095,elect_td_ind,0.0047667
+CO2 removal,dac,hightemp DAC NG,2100,elect_td_ind,0.0047667
+CO2 removal,dac,hightemp DAC NG,1975,process heat dac,0.0297
+CO2 removal,dac,hightemp DAC NG,1990,process heat dac,0.0297
+CO2 removal,dac,hightemp DAC NG,2005,process heat dac,0.0297
+CO2 removal,dac,hightemp DAC NG,2010,process heat dac,0.0297
+CO2 removal,dac,hightemp DAC NG,2015,process heat dac,0.0297
+CO2 removal,dac,hightemp DAC NG,2021,process heat dac,0.0297
+CO2 removal,dac,hightemp DAC NG,2025,process heat dac,0.0297
+CO2 removal,dac,hightemp DAC NG,2030,process heat dac,0.0276467
+CO2 removal,dac,hightemp DAC NG,2035,process heat dac,0.0255933
+CO2 removal,dac,hightemp DAC NG,2040,process heat dac,0.02354
+CO2 removal,dac,hightemp DAC NG,2045,process heat dac,0.0214867
+CO2 removal,dac,hightemp DAC NG,2050,process heat dac,0.0194333
+CO2 removal,dac,hightemp DAC NG,2055,process heat dac,0.0194333
+CO2 removal,dac,hightemp DAC NG,2060,process heat dac,0.0194333
+CO2 removal,dac,hightemp DAC NG,2065,process heat dac,0.0194333
+CO2 removal,dac,hightemp DAC NG,2070,process heat dac,0.0194333
+CO2 removal,dac,hightemp DAC NG,2075,process heat dac,0.0194333
+CO2 removal,dac,hightemp DAC NG,2080,process heat dac,0.0194333
+CO2 removal,dac,hightemp DAC NG,2085,process heat dac,0.0194333
+CO2 removal,dac,hightemp DAC NG,2090,process heat dac,0.0194333
+CO2 removal,dac,hightemp DAC NG,2095,process heat dac,0.0194333
+CO2 removal,dac,hightemp DAC NG,2100,process heat dac,0.0194333
+CO2 removal,dac,hightemp DAC NG,1975,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,1990,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2005,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2010,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2015,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2021,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2025,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2030,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2035,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2040,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2045,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2050,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2055,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2060,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2065,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2070,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2075,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2080,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2085,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2090,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2095,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,2100,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC NG,1975,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,1990,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2005,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2010,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2015,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2021,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2025,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2030,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2035,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2040,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2045,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2050,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2055,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2060,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2065,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2070,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2075,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2080,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2085,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2090,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2095,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC NG,2100,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,1975,airCO2,1
+CO2 removal,dac,hightemp DAC elec,1990,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2005,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2010,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2015,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2021,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2025,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2030,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2035,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2040,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2045,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2050,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2055,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2060,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2065,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2070,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2075,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2080,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2085,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2090,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2095,airCO2,1
+CO2 removal,dac,hightemp DAC elec,2100,airCO2,1
+CO2 removal,dac,hightemp DAC elec,1975,elect_td_ind,0.0220044
+CO2 removal,dac,hightemp DAC elec,1990,elect_td_ind,0.0220044
+CO2 removal,dac,hightemp DAC elec,2005,elect_td_ind,0.0220044
+CO2 removal,dac,hightemp DAC elec,2010,elect_td_ind,0.0220044
+CO2 removal,dac,hightemp DAC elec,2015,elect_td_ind,0.0220044
+CO2 removal,dac,hightemp DAC elec,2021,elect_td_ind,0.0220044
+CO2 removal,dac,hightemp DAC elec,2025,elect_td_ind,0.0220044
+CO2 removal,dac,hightemp DAC elec,2030,elect_td_ind,0.0213312
+CO2 removal,dac,hightemp DAC elec,2035,elect_td_ind,0.020658
+CO2 removal,dac,hightemp DAC elec,2040,elect_td_ind,0.0199848
+CO2 removal,dac,hightemp DAC elec,2045,elect_td_ind,0.0193116
+CO2 removal,dac,hightemp DAC elec,2050,elect_td_ind,0.0186384
+CO2 removal,dac,hightemp DAC elec,2055,elect_td_ind,0.0186384
+CO2 removal,dac,hightemp DAC elec,2060,elect_td_ind,0.0186384
+CO2 removal,dac,hightemp DAC elec,2065,elect_td_ind,0.0186384
+CO2 removal,dac,hightemp DAC elec,2070,elect_td_ind,0.0186384
+CO2 removal,dac,hightemp DAC elec,2075,elect_td_ind,0.0186384
+CO2 removal,dac,hightemp DAC elec,2080,elect_td_ind,0.0186384
+CO2 removal,dac,hightemp DAC elec,2085,elect_td_ind,0.0186384
+CO2 removal,dac,hightemp DAC elec,2090,elect_td_ind,0.0186384
+CO2 removal,dac,hightemp DAC elec,2095,elect_td_ind,0.0186384
+CO2 removal,dac,hightemp DAC elec,2100,elect_td_ind,0.0186384
+CO2 removal,dac,hightemp DAC elec,1975,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,1990,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2005,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2010,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2015,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2021,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2025,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2030,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2035,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2040,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2045,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2050,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2055,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2060,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2065,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2070,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2075,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2080,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2085,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2090,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2095,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,2100,water_td_ind_C,0.0172333
+CO2 removal,dac,hightemp DAC elec,1975,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,1990,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2005,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2010,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2015,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2021,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2025,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2030,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2035,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2040,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2045,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2050,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2055,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2060,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2065,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2070,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2075,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2080,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2085,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2090,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2095,water_td_ind_W,0.0172333
+CO2 removal,dac,hightemp DAC elec,2100,water_td_ind_W,0.0172333
+CO2 removal,dac,lowtemp DAC heatpump,1975,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,1990,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2005,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2010,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2015,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2021,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2025,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2030,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2035,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2040,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2045,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2050,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2055,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2060,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2065,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2070,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2075,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2080,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2085,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2090,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2095,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,2100,airCO2,1
+CO2 removal,dac,lowtemp DAC heatpump,1975,elect_td_ind,0.0200684
+CO2 removal,dac,lowtemp DAC heatpump,1990,elect_td_ind,0.0200684
+CO2 removal,dac,lowtemp DAC heatpump,2005,elect_td_ind,0.0200684
+CO2 removal,dac,lowtemp DAC heatpump,2010,elect_td_ind,0.0200684
+CO2 removal,dac,lowtemp DAC heatpump,2015,elect_td_ind,0.0200684
+CO2 removal,dac,lowtemp DAC heatpump,2021,elect_td_ind,0.0200684
+CO2 removal,dac,lowtemp DAC heatpump,2025,elect_td_ind,0.0200684
+CO2 removal,dac,lowtemp DAC heatpump,2030,elect_td_ind,0.0179188
+CO2 removal,dac,lowtemp DAC heatpump,2035,elect_td_ind,0.0157691
+CO2 removal,dac,lowtemp DAC heatpump,2040,elect_td_ind,0.0136195
+CO2 removal,dac,lowtemp DAC heatpump,2045,elect_td_ind,0.0114698
+CO2 removal,dac,lowtemp DAC heatpump,2050,elect_td_ind,0.0093202
+CO2 removal,dac,lowtemp DAC heatpump,2055,elect_td_ind,0.0093202
+CO2 removal,dac,lowtemp DAC heatpump,2060,elect_td_ind,0.0093202
+CO2 removal,dac,lowtemp DAC heatpump,2065,elect_td_ind,0.0093202
+CO2 removal,dac,lowtemp DAC heatpump,2070,elect_td_ind,0.0093202
+CO2 removal,dac,lowtemp DAC heatpump,2075,elect_td_ind,0.0093202
+CO2 removal,dac,lowtemp DAC heatpump,2080,elect_td_ind,0.0093202
+CO2 removal,dac,lowtemp DAC heatpump,2085,elect_td_ind,0.0093202
+CO2 removal,dac,lowtemp DAC heatpump,2090,elect_td_ind,0.0093202
+CO2 removal,dac,lowtemp DAC heatpump,2095,elect_td_ind,0.0093202
+CO2 removal,dac,lowtemp DAC heatpump,2100,elect_td_ind,0.0093202
+CO2 removal,dac,no DAC,1975,airCO2,0
+CO2 removal,dac,no DAC,1990,airCO2,0
+CO2 removal,dac,no DAC,2005,airCO2,0
+CO2 removal,dac,no DAC,2010,airCO2,0
+CO2 removal,dac,no DAC,2015,airCO2,0
+CO2 removal,dac,no DAC,2021,airCO2,0
+CO2 removal,dac,no DAC,2025,airCO2,0
+CO2 removal,dac,no DAC,2030,airCO2,0
+CO2 removal,dac,no DAC,2035,airCO2,0
+CO2 removal,dac,no DAC,2040,airCO2,0
+CO2 removal,dac,no DAC,2045,airCO2,0
+CO2 removal,dac,no DAC,2050,airCO2,0
+CO2 removal,dac,no DAC,2055,airCO2,0
+CO2 removal,dac,no DAC,2060,airCO2,0
+CO2 removal,dac,no DAC,2065,airCO2,0
+CO2 removal,dac,no DAC,2070,airCO2,0
+CO2 removal,dac,no DAC,2075,airCO2,0
+CO2 removal,dac,no DAC,2080,airCO2,0
+CO2 removal,dac,no DAC,2085,airCO2,0
+CO2 removal,dac,no DAC,2090,airCO2,0
+CO2 removal,dac,no DAC,2095,airCO2,0
+CO2 removal,dac,no DAC,2100,airCO2,0
+CO2 removal,dac,no DAC,1975,elect_td_ind,0
+CO2 removal,dac,no DAC,1990,elect_td_ind,0
+CO2 removal,dac,no DAC,2005,elect_td_ind,0
+CO2 removal,dac,no DAC,2010,elect_td_ind,0
+CO2 removal,dac,no DAC,2015,elect_td_ind,0
+CO2 removal,dac,no DAC,2021,elect_td_ind,0
+CO2 removal,dac,no DAC,2025,elect_td_ind,0
+CO2 removal,dac,no DAC,2030,elect_td_ind,0
+CO2 removal,dac,no DAC,2035,elect_td_ind,0
+CO2 removal,dac,no DAC,2040,elect_td_ind,0
+CO2 removal,dac,no DAC,2045,elect_td_ind,0
+CO2 removal,dac,no DAC,2050,elect_td_ind,0
+CO2 removal,dac,no DAC,2055,elect_td_ind,0
+CO2 removal,dac,no DAC,2060,elect_td_ind,0
+CO2 removal,dac,no DAC,2065,elect_td_ind,0
+CO2 removal,dac,no DAC,2070,elect_td_ind,0
+CO2 removal,dac,no DAC,2075,elect_td_ind,0
+CO2 removal,dac,no DAC,2080,elect_td_ind,0
+CO2 removal,dac,no DAC,2085,elect_td_ind,0
+CO2 removal,dac,no DAC,2090,elect_td_ind,0
+CO2 removal,dac,no DAC,2095,elect_td_ind,0
+CO2 removal,dac,no DAC,2100,elect_td_ind,0
+CO2 removal,dac,no DAC,1975,process heat dac,0
+CO2 removal,dac,no DAC,1990,process heat dac,0
+CO2 removal,dac,no DAC,2005,process heat dac,0
+CO2 removal,dac,no DAC,2010,process heat dac,0
+CO2 removal,dac,no DAC,2015,process heat dac,0
+CO2 removal,dac,no DAC,2021,process heat dac,0
+CO2 removal,dac,no DAC,2025,process heat dac,0
+CO2 removal,dac,no DAC,2030,process heat dac,0
+CO2 removal,dac,no DAC,2035,process heat dac,0
+CO2 removal,dac,no DAC,2040,process heat dac,0
+CO2 removal,dac,no DAC,2045,process heat dac,0
+CO2 removal,dac,no DAC,2050,process heat dac,0
+CO2 removal,dac,no DAC,2055,process heat dac,0
+CO2 removal,dac,no DAC,2060,process heat dac,0
+CO2 removal,dac,no DAC,2065,process heat dac,0
+CO2 removal,dac,no DAC,2070,process heat dac,0
+CO2 removal,dac,no DAC,2075,process heat dac,0
+CO2 removal,dac,no DAC,2080,process heat dac,0
+CO2 removal,dac,no DAC,2085,process heat dac,0
+CO2 removal,dac,no DAC,2090,process heat dac,0
+CO2 removal,dac,no DAC,2095,process heat dac,0
+CO2 removal,dac,no DAC,2100,process heat dac,0
+process heat dac,gas CCS,gas CCS,1975,wholesale gas,1
+process heat dac,gas CCS,gas CCS,1990,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2005,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2010,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2015,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2021,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2025,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2030,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2035,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2040,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2045,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2050,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2055,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2060,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2065,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2070,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2075,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2080,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2085,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2090,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2095,wholesale gas,1
+process heat dac,gas CCS,gas CCS,2100,wholesale gas,1

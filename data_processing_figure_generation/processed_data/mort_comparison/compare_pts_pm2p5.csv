@@ -1,0 +1,39 @@
+﻿study,year_reported,pop_data,pop_data2,affected_pop,BMR,BMR_source,PM2p5_data,PM2p5_data_source,causes,causes2,TMREL,excess_deaths,lowerCI,upperCI,ERF_used,ERF_source,is_GBD
+Cohen et al. (2005),2000,UN (2002),,"0–5, >30",Cohen,Cohen et al. (2005),GMAPS ,"GMAPS, 2004","Cardiopulmonary, LC",,7.5,0.8,0.2,1.2,LI,"Arden Pope, 2002",1
+Anenberg et al. (2010),2000,Landscan (2008),,>30,WHO,"WHO (2004a, 2004b)",MOZART-2,"Horowitz, 2006","Cardiopulmonary, LC",,5.8,3.72,2.74,4.7,LI,"HEI, 2009",0
+Lim et al. (2012),1990,GPW3 (2005),,"0–5, >25 years",GBD,GBD (IHME),GWR,"van Donkelaar et al., 2010","IHD, stroke, COPD, LC, ALRI",,5.8–8.8,2.91,2.54,3.29,IER,"R. T. Burnett et al., 2014",1
+Lim et al. (2012),2010,GPW3 (2005),,"0–5, >25 years",GBD,GBD (IHME),GWR,"van Donkelaar et al., 2010","IHD, stroke, COPD, LC, ALRI",,5.8–8.8,3.22,2.83,3.62,IER,"R. T. Burnett et al., 2014",1
+Rao et al. (2012),2005,UN (2002),,>30 years,WHO,"WHO (2004a, 2004b)",TM5,"Krol et al., 2005","Cardiopulmonary, LC",,7.5–50,2.7,0.72,4.23,LI,"Arden Pope, 2002",0
+J. Lelieveld et al. (2013),2005,GPW3 (2005),Age UN (2002),>30 years,WHO,WHO (2012),EMAC,"Jöckel et al., 2010","CVD, LC",,Pre-Industrial,2.2,2.2,2.2,LI,"HEI, 2009",0
+Y. Fang et al. (2013),2000,GPW3 (2005),Age UN (2002),>30 years,WHO,WHO (2003),AM3,"Donner et al., 2011","Cardiopulmonary, LC",,PI (1860),1.6,1.3,1.9,LI,"HEI, 2009",0
+Silva et al. (2013),2000,Landscan (2008),Age UN (2002),>30 years,WHO,WHO (2010),ACCMIP,"Lamarque et al., 2013","Cardiopulmonary, LC",,PI (1850),2.11,1.3,3,LI,"HEI, 2009",0
+Evans et al. (2013),2004,GPW3 (2005),Age UN (2002),>30 years,WHO,WHO (2004b),GWR,"van Donkelaar et al., 2010","Cardiopulmonary, IHD, LC",,5.8,3.3,3.3,3.3,LI,"HEI, 2009",0
+J. Lelieveld et al. (2015),2010,GPW3 (2005),Age UN (2002),"0–5, >30 years",WHO,WHO (2012),EMAC,"Jöckel et al., 2010","IHD, stroke, COPD, LC, ALRI",,5.8,3.15,1.52,4.6,IER,"R. T. Burnett et al., 2014",0
+Apte et al. (2015),2010,GPW3 (2005),,"0–5, >25 years",GBD,GBD (IHME),GWR,"Brauer et al., 2012","IHD, stroke, COPD, LC, ALRI",,5.8,3.24,3.24,3.24,IER,"R. T. Burnett et al., 2014",0
+Forouzanfar et al. (2015),1990,GPW3 (2005),IHME age,"0–5, >25 years",GBD,GBD (IHME),GWR,"van Donkelaar et al., 2010","IHD, stroke, COPD, LC, ALRI",,5.9–8.7,2.9,2.7,3,IER,"Forouzanfar et al., 2015",1
+Forouzanfar et al. (2015),2013,GPW3 (2005),IHME age,"0–5, >25 years",GBD,GBD (IHME),GWR,"van Donkelaar et al., 2010","IHD, stroke, COPD, LC, ALRI",,5.9–8.7,2.2,2.1,2.3,IER,"Forouzanfar et al., 2015",1
+"Silva, West, et al. (2016)",2000,Landscan (2008),Age UN (2002),>25 years,GBD,GBD (IHME),ACCMIP,"Lamarque et al., 2013","IHD, stroke, COPD, LC",,PI (1850),1.7,1.3,2.1,IER,"R. T. Burnett et al., 2014",0
+Forouzanfar et al. (2016),2005,GPW4 (2016),IHME age,"0–5, >25 years",GBD,GBD (IHME),GWR,"van Donkelaar et al., 2016","IHD, stroke, COPD, LC, ALRI",,2.4–5.9,3.9,3.4,4.4,IER,"Forouzanfar et al., 2015",1
+J. Lelieveld (2017),2015,GPW3 (2005),Age UN (2002),"0–5, >30 years,",WHO,WHO,EMAC,"Jöckel et al., 2010","IHD, stroke, COPD, LC, ALRI",,2.4,4.04,2,6.03,IER,"R. T. Burnett et al., 2014",0
+Butt et al. (2017),2009,GPW3 (2005),Age UN (2002),>25 years,GBD,GBD (IHME),HadGEM-3,"Turnock et al., 2015","IHD, stroke, COPD, LC, ALRI",,5.8,2.6,1.87,3.57,IER,"Forouzanfar et al., 2015",0
+Zhang et al. (2017),2007,Landscan (2008),Age UN (2002),"0–5, >25 years",GBD,GBD (IHME),GWR,"Shaddick et al., 2018","IHD, stroke, COPD, LC, ALRI",,5.8,3.45,2.38,4.14,IER,"Forouzanfar et al., 2015",0
+Cohen et al. (2017),1990,GPW4 (2016),IHME age,"0–5, >25 years",GBD,GBD (IHME),GWR,"Shaddick et al., 2018","IHD, stroke, COPD, LC, ALRI",,2.4–5.9,3.5,3,4,IER,"Forouzanfar et al., 2016",1
+Cohen et al. (2017),2015,GPW4 (2016),IHME age,"0–5, >25 years",GBD,GBD (IHME),GWR,"Shaddick et al., 2018","IHD, stroke, COPD, LC, ALRI",,2.4–5.9,4.2,3.7,4.8,IER,"Forouzanfar et al., 2016",1
+Stanaway et al. (2018),2007,GPW4 (2016),IHME age,"0–5, >25 years",GBD,GBD (IHME),GWR,"Shaddick et al., 2018","IHD, stroke, COPD, LC, ALRI",T2-DM,2.4–5.9,2.42,2.08,2.76,IER,"Stanaway et al., 2018",1
+Stanaway et al. (2018),2017,GPW4 (2016),IHME age,"0–5, >25 years",GBD,GBD (IHME),GWR,"Shaddick et al., 2018","IHD, stroke, COPD, LC, ALRI",T2-DM,2.4–5.9,2.94,2.5,3.36,IER,"Stanaway et al., 2018",1
+Liang et al. (2018),2010,Landscan (2008),Age UN (2002),>25 years,GBD,GBD (IHME),TF-HTAP2,"HTAP, 2022","IHD, stroke, COPD, LC",,5.8–8.8,2.8,0.5,4.6,IER,"R. T. Burnett et al., 2014",0
+R. Burnett et al. (2018),2015,GPW4 (2016),IHME age,>25 years,GBD,GBD (IHME),GWR,"Shaddick et al., 2018","NCDs, LRI",,2.4,8.9,7.5,10.3,GEMM,"R. Burnett et al., 2018",0
+R. Burnett et al. (2018),2015,GPW4 (2016),IHME age,>25 years,GBD,GBD (IHME),GWR,"Shaddick et al., 2018","IHD, stroke, COPD, LC, ALRI",,2.4,6.9,4.9,8.5,GEMM,"R. Burnett et al., 2018",0
+Crippa et al. (2019),2010,GPW4 (2016),Age UN (2002),"0-5,>25 years",WHO,WHO (2015),TM5-FASST,"Van Dingenen et al., 2018","IHD, stroke, COPD, LC, ALRI",,5.8,2.1,1.1,3.3,IER,"R. T. Burnett et al., 2014",0
+J. Lelieveld et al. (2019),2015,UN (2002),Age UN (2002),"0–5, >25 years",WHO,WHO (2015),EMAC,"Jöckel et al., 2010","NCD, LRI",,2.4,8.5,6.8,10,GEMM,"R. Burnett et al., 2018",0
+J. Lelieveld et al. (2020),2015,UN (2002),Age UN (2002),"0–5, >25 years",WHO,WHO (2015),EMAC,"Jöckel et al., 2010","NCD, LRI",,2.4,8.5,6.8,10,GEMM,"R. Burnett et al., 2018",0
+S. Chowdhury et al. (2020),2000,UN (2002),Age UN (2002),"0–5, >25 years",GBD,GBD (IHME),GWR,"Shaddick et al., 2018","NCDs, LRI",,2.4,6.87,5.57,8.15,GEMM,"R. Burnett et al., 2018",0
+S. Chowdhury et al. (2020),2015,UN (2002),Age UN (2002),"0–5, >25 years",GBD,GBD (IHME),GWR,"Shaddick et al., 2018","NCDs, LRI",,2.4,8.89,7.29,11.04,GEMM,"R. Burnett et al., 2018",0
+H. Yin et al. (2021),2016,GPW4 (2016),Age UN (2002),"0–5, >25 years",GBD,GBD (IHME),GWR,"van Donkelaar et al., 2019","NCDs, LRI",,2.4–5.9,8.42,6.5,10.5,GEMM,"R. Burnett et al., 2018",0
+Murray et al. (2020),2019,GPW4 (2016),IHME age,"0–5, >25 years",GBD,GBD (IHME),GWR,"van Donkelaar et al., 2019","IHD, stroke, COPD, LC, ALRI","T2-DM, neonatal diseases",2.4–5.9,4.14,3.45,4.8,MRBRT,"Murray et al., 2020",1
+Murray et al. (2020),2010,GPW4 (2016),IHME age,"0–5, >25 years",GBD,GBD (IHME),GWR,"van Donkelaar et al., 2019","IHD, stroke, COPD, LC, ALRI","T2-DM, neonatal diseases",2.4–5.9,3.36,2.72,3.99,MRBRT,"Murray et al., 2020",1
+Vohra et al. (2021),2012,GPW4 (2016),,>14 years,GBD,GBD (IHME),GEOS-Chem,"Bey et al., 2001",All cause,,Non-fossil fuel,10.2,-47.1,17,LI,"Vodonos et al., 2018",0
+S. Chowdhury et al. (2022),2015,GPW4 (2016),IHME age,"0–5, >25 years",GBD,GBD (IHME),EMAC,"Jöckel et al., 2010","IHD, stroke, COPD, LC, ALRI","T2-DM, neonatal diseases",0,4.23,3,6.14,MRBRT,"Murray et al., 2020",0
+R. T. Burnett et al. (2022),2019,GPW4 (2016),IHME age,"0–5, >25 years",GBD,GBD (IHME),GWR,"van Donkelaar et al., 2019","IHD, stroke, COPD, LC, ALRI","T2-DM, neonatal diseases",0,8.2,5.9,10,FUSION,"R. T. Burnett et al., 2022",0
+Bu et al. (2021),2017,GPW4 (2016),IHME age,"<5, 5–14, 15–49, 50–69, 70+ years",GBD,GBD (IHME),GWR,,"IHD, stroke, COPD, LC, ALRI",T2-DM,,4.58,4.13,5.03,IER,,0
+Fang et al. (2025),2021,GPW4 (2016),IHME age,All ages,GBD,GBD (IHME),GWR,,"IHD, stroke, COPD, LC, ALRI","T2-DM, neonatal diseases, diarrheal diseases, encephalitis, meningitis, otitis media, sudden infant death syndrome, URI",2.4–5.9,7.833221,6.479474,9.263395,MRBRT,,0

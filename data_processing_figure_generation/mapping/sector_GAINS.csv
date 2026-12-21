@@ -1,0 +1,834 @@
+sector,subsector,AGR,AWB
+Beef,Mixed,True,False
+Beef,Pastoral,True,False
+Corn,CornC4_ArkWhtRedR,False,True
+Corn,CornC4_ArkWhtRedR,True,False
+Corn,CornC4_California,False,True
+Corn,CornC4_California,True,False
+Corn,CornC4_Caribbean,False,True
+Corn,CornC4_Caribbean,True,False
+Corn,CornC4_GreatBasin,False,True
+Corn,CornC4_GreatBasin,True,False
+Corn,CornC4_GreatLakes,False,True
+Corn,CornC4_GreatLakes,True,False
+Corn,CornC4_MexCstNW,False,True
+Corn,CornC4_MexCstNW,True,False
+Corn,CornC4_MissouriR,False,True
+Corn,CornC4_MissouriR,True,False
+Corn,CornC4_MissppRN,False,True
+Corn,CornC4_MissppRN,True,False
+Corn,CornC4_MissppRS,False,True
+Corn,CornC4_MissppRS,True,False
+Corn,CornC4_NelsonR,False,True
+Corn,CornC4_NelsonR,True,False
+Corn,CornC4_OhioR,False,True
+Corn,CornC4_OhioR,True,False
+Corn,CornC4_RioGrande,False,True
+Corn,CornC4_RioGrande,True,False
+Corn,CornC4_TennR,False,True
+Corn,CornC4_TennR,True,False
+Corn,CornC4_TexasCst,False,True
+Corn,CornC4_TexasCst,True,False
+Corn,CornC4_UsaColoRN,False,True
+Corn,CornC4_UsaColoRN,True,False
+Corn,CornC4_UsaColoRS,False,True
+Corn,CornC4_UsaColoRS,True,False
+Corn,CornC4_UsaCstE,False,True
+Corn,CornC4_UsaCstE,True,False
+Corn,CornC4_UsaCstNE,False,True
+Corn,CornC4_UsaCstNE,True,False
+Corn,CornC4_UsaCstSE,False,True
+Corn,CornC4_UsaCstSE,True,False
+Corn,CornC4_UsaPacNW,False,True
+Corn,CornC4_UsaPacNW,True,False
+Dairy,Mixed,True,False
+Dairy,Pastoral,True,False
+FiberCrop,FiberCrop_ArkWhtRedR,False,True
+FiberCrop,FiberCrop_ArkWhtRedR,True,False
+FiberCrop,FiberCrop_California,False,True
+FiberCrop,FiberCrop_California,True,False
+FiberCrop,FiberCrop_MexCstNW,False,True
+FiberCrop,FiberCrop_MexCstNW,True,False
+FiberCrop,FiberCrop_MissouriR,False,True
+FiberCrop,FiberCrop_MissouriR,True,False
+FiberCrop,FiberCrop_MissppRN,False,True
+FiberCrop,FiberCrop_MissppRN,True,False
+FiberCrop,FiberCrop_MissppRS,False,True
+FiberCrop,FiberCrop_MissppRS,True,False
+FiberCrop,FiberCrop_OhioR,False,True
+FiberCrop,FiberCrop_OhioR,True,False
+FiberCrop,FiberCrop_RioGrande,False,True
+FiberCrop,FiberCrop_RioGrande,True,False
+FiberCrop,FiberCrop_TennR,False,True
+FiberCrop,FiberCrop_TennR,True,False
+FiberCrop,FiberCrop_TexasCst,False,True
+FiberCrop,FiberCrop_TexasCst,True,False
+FiberCrop,FiberCrop_UsaColoRS,False,True
+FiberCrop,FiberCrop_UsaColoRS,True,False
+FiberCrop,FiberCrop_UsaCstE,False,True
+FiberCrop,FiberCrop_UsaCstE,True,False
+FiberCrop,FiberCrop_UsaCstSE,False,True
+FiberCrop,FiberCrop_UsaCstSE,True,False
+FodderGrass,FodderGrass_ArkWhtRedR,True,False
+FodderGrass,FodderGrass_California,True,False
+FodderGrass,FodderGrass_FraserR,True,False
+FodderGrass,FodderGrass_GreatBasin,True,False
+FodderGrass,FodderGrass_GreatLakes,True,False
+FodderGrass,FodderGrass_MexCstNW,True,False
+FodderGrass,FodderGrass_MissouriR,True,False
+FodderGrass,FodderGrass_MissppRN,True,False
+FodderGrass,FodderGrass_MissppRS,True,False
+FodderGrass,FodderGrass_NelsonR,True,False
+FodderGrass,FodderGrass_OhioR,True,False
+FodderGrass,FodderGrass_RioGrande,True,False
+FodderGrass,FodderGrass_TennR,True,False
+FodderGrass,FodderGrass_TexasCst,True,False
+FodderGrass,FodderGrass_UsaColoRN,True,False
+FodderGrass,FodderGrass_UsaColoRS,True,False
+FodderGrass,FodderGrass_UsaCstE,True,False
+FodderGrass,FodderGrass_UsaCstNE,True,False
+FodderGrass,FodderGrass_UsaCstSE,True,False
+FodderGrass,FodderGrass_UsaPacNW,True,False
+FodderHerb,FodderHerbC4_ArkWhtRedR,True,False
+FodderHerb,FodderHerbC4_California,True,False
+FodderHerb,FodderHerbC4_FraserR,True,False
+FodderHerb,FodderHerbC4_GreatBasin,True,False
+FodderHerb,FodderHerbC4_GreatLakes,True,False
+FodderHerb,FodderHerbC4_MexCstNW,True,False
+FodderHerb,FodderHerbC4_MissouriR,True,False
+FodderHerb,FodderHerbC4_MissppRN,True,False
+FodderHerb,FodderHerbC4_MissppRS,True,False
+FodderHerb,FodderHerbC4_NelsonR,True,False
+FodderHerb,FodderHerbC4_OhioR,True,False
+FodderHerb,FodderHerbC4_RioGrande,True,False
+FodderHerb,FodderHerbC4_TennR,True,False
+FodderHerb,FodderHerbC4_TexasCst,True,False
+FodderHerb,FodderHerbC4_UsaColoRN,True,False
+FodderHerb,FodderHerbC4_UsaColoRS,True,False
+FodderHerb,FodderHerbC4_UsaCstE,True,False
+FodderHerb,FodderHerbC4_UsaCstNE,True,False
+FodderHerb,FodderHerbC4_UsaCstSE,True,False
+FodderHerb,FodderHerbC4_UsaPacNW,True,False
+FodderHerb,FodderHerb_ArkWhtRedR,True,False
+FodderHerb,FodderHerb_California,True,False
+FodderHerb,FodderHerb_FraserR,True,False
+FodderHerb,FodderHerb_GreatBasin,True,False
+FodderHerb,FodderHerb_GreatLakes,True,False
+FodderHerb,FodderHerb_MexCstNW,True,False
+FodderHerb,FodderHerb_MissouriR,True,False
+FodderHerb,FodderHerb_MissppRN,True,False
+FodderHerb,FodderHerb_MissppRS,True,False
+FodderHerb,FodderHerb_NelsonR,True,False
+FodderHerb,FodderHerb_OhioR,True,False
+FodderHerb,FodderHerb_RioGrande,True,False
+FodderHerb,FodderHerb_TennR,True,False
+FodderHerb,FodderHerb_TexasCst,True,False
+FodderHerb,FodderHerb_UsaColoRN,True,False
+FodderHerb,FodderHerb_UsaColoRS,True,False
+FodderHerb,FodderHerb_UsaCstE,True,False
+FodderHerb,FodderHerb_UsaCstNE,True,False
+FodderHerb,FodderHerb_UsaCstSE,True,False
+FodderHerb,FodderHerb_UsaPacNW,True,False
+Fruits,FruitsTree_ArkWhtRedR,False,True
+Fruits,FruitsTree_ArkWhtRedR,True,False
+Fruits,FruitsTree_California,False,True
+Fruits,FruitsTree_California,True,False
+Fruits,FruitsTree_Caribbean,False,True
+Fruits,FruitsTree_Caribbean,True,False
+Fruits,FruitsTree_FraserR,False,True
+Fruits,FruitsTree_FraserR,True,False
+Fruits,FruitsTree_GreatBasin,False,True
+Fruits,FruitsTree_GreatBasin,True,False
+Fruits,FruitsTree_GreatLakes,False,True
+Fruits,FruitsTree_GreatLakes,True,False
+Fruits,FruitsTree_MexCstNW,False,True
+Fruits,FruitsTree_MexCstNW,True,False
+Fruits,FruitsTree_MissouriR,False,True
+Fruits,FruitsTree_MissouriR,True,False
+Fruits,FruitsTree_MissppRN,False,True
+Fruits,FruitsTree_MissppRN,True,False
+Fruits,FruitsTree_MissppRS,False,True
+Fruits,FruitsTree_MissppRS,True,False
+Fruits,FruitsTree_NelsonR,False,True
+Fruits,FruitsTree_NelsonR,True,False
+Fruits,FruitsTree_OhioR,False,True
+Fruits,FruitsTree_OhioR,True,False
+Fruits,FruitsTree_RioGrande,False,True
+Fruits,FruitsTree_RioGrande,True,False
+Fruits,FruitsTree_TennR,False,True
+Fruits,FruitsTree_TennR,True,False
+Fruits,FruitsTree_TexasCst,False,True
+Fruits,FruitsTree_TexasCst,True,False
+Fruits,FruitsTree_UsaColoRN,False,True
+Fruits,FruitsTree_UsaColoRN,True,False
+Fruits,FruitsTree_UsaColoRS,False,True
+Fruits,FruitsTree_UsaColoRS,True,False
+Fruits,FruitsTree_UsaCstE,False,True
+Fruits,FruitsTree_UsaCstE,True,False
+Fruits,FruitsTree_UsaCstNE,False,True
+Fruits,FruitsTree_UsaCstNE,True,False
+Fruits,FruitsTree_UsaCstSE,False,True
+Fruits,FruitsTree_UsaCstSE,True,False
+Fruits,FruitsTree_UsaPacNW,False,True
+Fruits,FruitsTree_UsaPacNW,True,False
+Fruits,Fruits_ArkWhtRedR,False,True
+Fruits,Fruits_ArkWhtRedR,True,False
+Fruits,Fruits_California,False,True
+Fruits,Fruits_California,True,False
+Fruits,Fruits_Caribbean,False,True
+Fruits,Fruits_Caribbean,True,False
+Fruits,Fruits_FraserR,True,False
+Fruits,Fruits_GreatBasin,False,True
+Fruits,Fruits_GreatBasin,True,False
+Fruits,Fruits_GreatLakes,False,True
+Fruits,Fruits_GreatLakes,True,False
+Fruits,Fruits_MexCstNW,False,True
+Fruits,Fruits_MexCstNW,True,False
+Fruits,Fruits_MissouriR,False,True
+Fruits,Fruits_MissouriR,True,False
+Fruits,Fruits_MissppRN,False,True
+Fruits,Fruits_MissppRN,True,False
+Fruits,Fruits_MissppRS,False,True
+Fruits,Fruits_MissppRS,True,False
+Fruits,Fruits_NelsonR,False,True
+Fruits,Fruits_NelsonR,True,False
+Fruits,Fruits_OhioR,False,True
+Fruits,Fruits_OhioR,True,False
+Fruits,Fruits_RioGrande,False,True
+Fruits,Fruits_RioGrande,True,False
+Fruits,Fruits_TennR,False,True
+Fruits,Fruits_TennR,True,False
+Fruits,Fruits_TexasCst,False,True
+Fruits,Fruits_TexasCst,True,False
+Fruits,Fruits_UsaColoRN,False,True
+Fruits,Fruits_UsaColoRN,True,False
+Fruits,Fruits_UsaColoRS,False,True
+Fruits,Fruits_UsaColoRS,True,False
+Fruits,Fruits_UsaCstE,False,True
+Fruits,Fruits_UsaCstE,True,False
+Fruits,Fruits_UsaCstNE,False,True
+Fruits,Fruits_UsaCstNE,True,False
+Fruits,Fruits_UsaCstSE,False,True
+Fruits,Fruits_UsaCstSE,True,False
+Fruits,Fruits_UsaPacNW,False,True
+Fruits,Fruits_UsaPacNW,True,False
+H2 central production,biomass,False,False
+H2 central production,gas,False,False
+H2 wholesale dispensing,forecourt production,False,False
+Legumes,Legumes_ArkWhtRedR,False,True
+Legumes,Legumes_ArkWhtRedR,True,False
+Legumes,Legumes_California,False,True
+Legumes,Legumes_California,True,False
+Legumes,Legumes_Caribbean,False,True
+Legumes,Legumes_Caribbean,True,False
+Legumes,Legumes_GreatBasin,False,True
+Legumes,Legumes_GreatBasin,True,False
+Legumes,Legumes_GreatLakes,False,True
+Legumes,Legumes_GreatLakes,True,False
+Legumes,Legumes_MexCstNW,False,True
+Legumes,Legumes_MexCstNW,True,False
+Legumes,Legumes_MissouriR,False,True
+Legumes,Legumes_MissouriR,True,False
+Legumes,Legumes_MissppRN,False,True
+Legumes,Legumes_MissppRN,True,False
+Legumes,Legumes_MissppRS,False,True
+Legumes,Legumes_MissppRS,True,False
+Legumes,Legumes_NelsonR,False,True
+Legumes,Legumes_NelsonR,True,False
+Legumes,Legumes_OhioR,False,True
+Legumes,Legumes_OhioR,True,False
+Legumes,Legumes_RioGrande,False,True
+Legumes,Legumes_RioGrande,True,False
+Legumes,Legumes_TennR,False,True
+Legumes,Legumes_TennR,True,False
+Legumes,Legumes_TexasCst,False,True
+Legumes,Legumes_TexasCst,True,False
+Legumes,Legumes_UsaColoRN,False,True
+Legumes,Legumes_UsaColoRN,True,False
+Legumes,Legumes_UsaColoRS,False,True
+Legumes,Legumes_UsaColoRS,True,False
+Legumes,Legumes_UsaCstE,False,True
+Legumes,Legumes_UsaCstE,True,False
+Legumes,Legumes_UsaCstNE,False,True
+Legumes,Legumes_UsaCstNE,True,False
+Legumes,Legumes_UsaCstSE,False,True
+Legumes,Legumes_UsaCstSE,True,False
+Legumes,Legumes_UsaPacNW,False,True
+Legumes,Legumes_UsaPacNW,True,False
+MiscCrop,MiscCropTree_Caribbean,False,True
+MiscCrop,MiscCropTree_Caribbean,True,False
+MiscCrop,MiscCrop_ArkWhtRedR,False,True
+MiscCrop,MiscCrop_ArkWhtRedR,True,False
+MiscCrop,MiscCrop_Caribbean,True,False
+MiscCrop,MiscCrop_GreatBasin,False,True
+MiscCrop,MiscCrop_GreatBasin,True,False
+MiscCrop,MiscCrop_MissouriR,False,True
+MiscCrop,MiscCrop_MissouriR,True,False
+MiscCrop,MiscCrop_MissppRN,False,True
+MiscCrop,MiscCrop_MissppRN,True,False
+MiscCrop,MiscCrop_MissppRS,False,True
+MiscCrop,MiscCrop_MissppRS,True,False
+MiscCrop,MiscCrop_OhioR,False,True
+MiscCrop,MiscCrop_OhioR,True,False
+MiscCrop,MiscCrop_TennR,False,True
+MiscCrop,MiscCrop_TennR,True,False
+MiscCrop,MiscCrop_UsaCstE,False,True
+MiscCrop,MiscCrop_UsaCstE,True,False
+MiscCrop,MiscCrop_UsaCstNE,False,True
+MiscCrop,MiscCrop_UsaCstNE,True,False
+MiscCrop,MiscCrop_UsaCstSE,False,True
+MiscCrop,MiscCrop_UsaCstSE,True,False
+MiscCrop,MiscCrop_UsaPacNW,False,True
+MiscCrop,MiscCrop_UsaPacNW,True,False
+NutsSeeds,NutsSeedsTree_ArkWhtRedR,False,True
+NutsSeeds,NutsSeedsTree_ArkWhtRedR,True,False
+NutsSeeds,NutsSeedsTree_California,False,True
+NutsSeeds,NutsSeedsTree_California,True,False
+NutsSeeds,NutsSeedsTree_FraserR,False,True
+NutsSeeds,NutsSeedsTree_FraserR,True,False
+NutsSeeds,NutsSeedsTree_GreatBasin,False,True
+NutsSeeds,NutsSeedsTree_GreatBasin,True,False
+NutsSeeds,NutsSeedsTree_GreatLakes,False,True
+NutsSeeds,NutsSeedsTree_GreatLakes,True,False
+NutsSeeds,NutsSeedsTree_MexCstNW,False,True
+NutsSeeds,NutsSeedsTree_MexCstNW,True,False
+NutsSeeds,NutsSeedsTree_MissouriR,False,True
+NutsSeeds,NutsSeedsTree_MissouriR,True,False
+NutsSeeds,NutsSeedsTree_MissppRN,False,True
+NutsSeeds,NutsSeedsTree_MissppRN,True,False
+NutsSeeds,NutsSeedsTree_MissppRS,False,True
+NutsSeeds,NutsSeedsTree_MissppRS,True,False
+NutsSeeds,NutsSeedsTree_NelsonR,False,True
+NutsSeeds,NutsSeedsTree_NelsonR,True,False
+NutsSeeds,NutsSeedsTree_OhioR,False,True
+NutsSeeds,NutsSeedsTree_OhioR,True,False
+NutsSeeds,NutsSeedsTree_RioGrande,False,True
+NutsSeeds,NutsSeedsTree_RioGrande,True,False
+NutsSeeds,NutsSeedsTree_TennR,False,True
+NutsSeeds,NutsSeedsTree_TennR,True,False
+NutsSeeds,NutsSeedsTree_TexasCst,False,True
+NutsSeeds,NutsSeedsTree_TexasCst,True,False
+NutsSeeds,NutsSeedsTree_UsaColoRN,False,True
+NutsSeeds,NutsSeedsTree_UsaColoRN,True,False
+NutsSeeds,NutsSeedsTree_UsaColoRS,False,True
+NutsSeeds,NutsSeedsTree_UsaColoRS,True,False
+NutsSeeds,NutsSeedsTree_UsaCstE,False,True
+NutsSeeds,NutsSeedsTree_UsaCstE,True,False
+NutsSeeds,NutsSeedsTree_UsaCstNE,False,True
+NutsSeeds,NutsSeedsTree_UsaCstNE,True,False
+NutsSeeds,NutsSeedsTree_UsaCstSE,False,True
+NutsSeeds,NutsSeedsTree_UsaCstSE,True,False
+NutsSeeds,NutsSeedsTree_UsaPacNW,False,True
+NutsSeeds,NutsSeedsTree_UsaPacNW,True,False
+NutsSeeds,NutsSeeds_ArkWhtRedR,False,True
+NutsSeeds,NutsSeeds_ArkWhtRedR,True,False
+NutsSeeds,NutsSeeds_MissppRS,False,True
+NutsSeeds,NutsSeeds_MissppRS,True,False
+NutsSeeds,NutsSeeds_OhioR,False,True
+NutsSeeds,NutsSeeds_OhioR,True,False
+NutsSeeds,NutsSeeds_RioGrande,False,True
+NutsSeeds,NutsSeeds_RioGrande,True,False
+NutsSeeds,NutsSeeds_TennR,False,True
+NutsSeeds,NutsSeeds_TennR,True,False
+NutsSeeds,NutsSeeds_TexasCst,False,True
+NutsSeeds,NutsSeeds_TexasCst,True,False
+NutsSeeds,NutsSeeds_UsaCstE,False,True
+NutsSeeds,NutsSeeds_UsaCstE,True,False
+NutsSeeds,NutsSeeds_UsaCstSE,False,True
+NutsSeeds,NutsSeeds_UsaCstSE,True,False
+OilCrop,OilCropTree_California,False,True
+OilCrop,OilCropTree_California,True,False
+OilCrop,OilCropTree_Caribbean,False,True
+OilCrop,OilCropTree_Caribbean,True,False
+OilCrop,OilCrop_ArkWhtRedR,False,True
+OilCrop,OilCrop_ArkWhtRedR,True,False
+OilCrop,OilCrop_California,False,True
+OilCrop,OilCrop_California,True,False
+OilCrop,OilCrop_GreatBasin,False,True
+OilCrop,OilCrop_GreatBasin,True,False
+OilCrop,OilCrop_GreatLakes,False,True
+OilCrop,OilCrop_GreatLakes,True,False
+OilCrop,OilCrop_MissouriR,False,True
+OilCrop,OilCrop_MissouriR,True,False
+OilCrop,OilCrop_MissppRN,False,True
+OilCrop,OilCrop_MissppRN,True,False
+OilCrop,OilCrop_MissppRS,False,True
+OilCrop,OilCrop_MissppRS,True,False
+OilCrop,OilCrop_NelsonR,False,True
+OilCrop,OilCrop_NelsonR,True,False
+OilCrop,OilCrop_OhioR,False,True
+OilCrop,OilCrop_OhioR,True,False
+OilCrop,OilCrop_RioGrande,False,True
+OilCrop,OilCrop_RioGrande,True,False
+OilCrop,OilCrop_TennR,False,True
+OilCrop,OilCrop_TennR,True,False
+OilCrop,OilCrop_TexasCst,False,True
+OilCrop,OilCrop_TexasCst,True,False
+OilCrop,OilCrop_UsaColoRN,False,True
+OilCrop,OilCrop_UsaColoRN,True,False
+OilCrop,OilCrop_UsaColoRS,False,True
+OilCrop,OilCrop_UsaColoRS,True,False
+OilCrop,OilCrop_UsaCstE,False,True
+OilCrop,OilCrop_UsaCstE,True,False
+OilCrop,OilCrop_UsaCstNE,False,True
+OilCrop,OilCrop_UsaCstNE,True,False
+OilCrop,OilCrop_UsaCstSE,False,True
+OilCrop,OilCrop_UsaCstSE,True,False
+OilCrop,OilCrop_UsaPacNW,False,True
+OilCrop,OilCrop_UsaPacNW,True,False
+OtherGrain,OtherGrainC4_ArkWhtRedR,False,True
+OtherGrain,OtherGrainC4_ArkWhtRedR,True,False
+OtherGrain,OtherGrainC4_California,False,True
+OtherGrain,OtherGrainC4_California,True,False
+OtherGrain,OtherGrainC4_GreatBasin,False,True
+OtherGrain,OtherGrainC4_GreatBasin,True,False
+OtherGrain,OtherGrainC4_GreatLakes,False,True
+OtherGrain,OtherGrainC4_GreatLakes,True,False
+OtherGrain,OtherGrainC4_MexCstNW,False,True
+OtherGrain,OtherGrainC4_MexCstNW,True,False
+OtherGrain,OtherGrainC4_MissouriR,False,True
+OtherGrain,OtherGrainC4_MissouriR,True,False
+OtherGrain,OtherGrainC4_MissppRN,False,True
+OtherGrain,OtherGrainC4_MissppRN,True,False
+OtherGrain,OtherGrainC4_MissppRS,False,True
+OtherGrain,OtherGrainC4_MissppRS,True,False
+OtherGrain,OtherGrainC4_NelsonR,False,True
+OtherGrain,OtherGrainC4_NelsonR,True,False
+OtherGrain,OtherGrainC4_OhioR,False,True
+OtherGrain,OtherGrainC4_OhioR,True,False
+OtherGrain,OtherGrainC4_RioGrande,False,True
+OtherGrain,OtherGrainC4_RioGrande,True,False
+OtherGrain,OtherGrainC4_TennR,False,True
+OtherGrain,OtherGrainC4_TennR,True,False
+OtherGrain,OtherGrainC4_TexasCst,False,True
+OtherGrain,OtherGrainC4_TexasCst,True,False
+OtherGrain,OtherGrainC4_UsaColoRN,False,True
+OtherGrain,OtherGrainC4_UsaColoRN,True,False
+OtherGrain,OtherGrainC4_UsaColoRS,False,True
+OtherGrain,OtherGrainC4_UsaColoRS,True,False
+OtherGrain,OtherGrainC4_UsaCstE,False,True
+OtherGrain,OtherGrainC4_UsaCstE,True,False
+OtherGrain,OtherGrainC4_UsaCstSE,False,True
+OtherGrain,OtherGrainC4_UsaCstSE,True,False
+OtherGrain,OtherGrainC4_UsaPacNW,False,True
+OtherGrain,OtherGrainC4_UsaPacNW,True,False
+OtherGrain,OtherGrain_ArkWhtRedR,False,True
+OtherGrain,OtherGrain_ArkWhtRedR,True,False
+OtherGrain,OtherGrain_California,False,True
+OtherGrain,OtherGrain_California,True,False
+OtherGrain,OtherGrain_FraserR,True,False
+OtherGrain,OtherGrain_GreatBasin,False,True
+OtherGrain,OtherGrain_GreatBasin,True,False
+OtherGrain,OtherGrain_GreatLakes,False,True
+OtherGrain,OtherGrain_GreatLakes,True,False
+OtherGrain,OtherGrain_MexCstNW,False,True
+OtherGrain,OtherGrain_MexCstNW,True,False
+OtherGrain,OtherGrain_MissouriR,False,True
+OtherGrain,OtherGrain_MissouriR,True,False
+OtherGrain,OtherGrain_MissppRN,False,True
+OtherGrain,OtherGrain_MissppRN,True,False
+OtherGrain,OtherGrain_MissppRS,False,True
+OtherGrain,OtherGrain_MissppRS,True,False
+OtherGrain,OtherGrain_NelsonR,False,True
+OtherGrain,OtherGrain_NelsonR,True,False
+OtherGrain,OtherGrain_OhioR,False,True
+OtherGrain,OtherGrain_OhioR,True,False
+OtherGrain,OtherGrain_RioGrande,False,True
+OtherGrain,OtherGrain_RioGrande,True,False
+OtherGrain,OtherGrain_TennR,False,True
+OtherGrain,OtherGrain_TennR,True,False
+OtherGrain,OtherGrain_TexasCst,False,True
+OtherGrain,OtherGrain_TexasCst,True,False
+OtherGrain,OtherGrain_UsaColoRN,False,True
+OtherGrain,OtherGrain_UsaColoRN,True,False
+OtherGrain,OtherGrain_UsaColoRS,False,True
+OtherGrain,OtherGrain_UsaColoRS,True,False
+OtherGrain,OtherGrain_UsaCstE,False,True
+OtherGrain,OtherGrain_UsaCstE,True,False
+OtherGrain,OtherGrain_UsaCstNE,False,True
+OtherGrain,OtherGrain_UsaCstNE,True,False
+OtherGrain,OtherGrain_UsaCstSE,False,True
+OtherGrain,OtherGrain_UsaCstSE,True,False
+OtherGrain,OtherGrain_UsaPacNW,False,True
+OtherGrain,OtherGrain_UsaPacNW,True,False
+Pork,Mixed,True,False
+Poultry,Mixed,True,False
+Rice,Rice_ArkWhtRedR,False,True
+Rice,Rice_ArkWhtRedR,True,False
+Rice,Rice_California,False,True
+Rice,Rice_California,True,False
+Rice,Rice_MissppRN,False,True
+Rice,Rice_MissppRN,True,False
+Rice,Rice_MissppRS,False,True
+Rice,Rice_MissppRS,True,False
+Rice,Rice_TexasCst,False,True
+Rice,Rice_TexasCst,True,False
+Rice,Rice_UsaCstSE,False,True
+Rice,Rice_UsaCstSE,True,False
+RootTuber,RootTuber_ArkWhtRedR,False,True
+RootTuber,RootTuber_ArkWhtRedR,True,False
+RootTuber,RootTuber_California,False,True
+RootTuber,RootTuber_California,True,False
+RootTuber,RootTuber_Caribbean,False,True
+RootTuber,RootTuber_Caribbean,True,False
+RootTuber,RootTuber_FraserR,False,True
+RootTuber,RootTuber_FraserR,True,False
+RootTuber,RootTuber_GreatBasin,False,True
+RootTuber,RootTuber_GreatBasin,True,False
+RootTuber,RootTuber_GreatLakes,False,True
+RootTuber,RootTuber_GreatLakes,True,False
+RootTuber,RootTuber_MexCstNW,False,True
+RootTuber,RootTuber_MexCstNW,True,False
+RootTuber,RootTuber_MissouriR,False,True
+RootTuber,RootTuber_MissouriR,True,False
+RootTuber,RootTuber_MissppRN,False,True
+RootTuber,RootTuber_MissppRN,True,False
+RootTuber,RootTuber_MissppRS,False,True
+RootTuber,RootTuber_MissppRS,True,False
+RootTuber,RootTuber_NelsonR,False,True
+RootTuber,RootTuber_NelsonR,True,False
+RootTuber,RootTuber_OhioR,False,True
+RootTuber,RootTuber_OhioR,True,False
+RootTuber,RootTuber_RioGrande,False,True
+RootTuber,RootTuber_RioGrande,True,False
+RootTuber,RootTuber_TennR,False,True
+RootTuber,RootTuber_TennR,True,False
+RootTuber,RootTuber_TexasCst,False,True
+RootTuber,RootTuber_TexasCst,True,False
+RootTuber,RootTuber_UsaColoRN,False,True
+RootTuber,RootTuber_UsaColoRN,True,False
+RootTuber,RootTuber_UsaColoRS,False,True
+RootTuber,RootTuber_UsaColoRS,True,False
+RootTuber,RootTuber_UsaCstE,False,True
+RootTuber,RootTuber_UsaCstE,True,False
+RootTuber,RootTuber_UsaCstNE,False,True
+RootTuber,RootTuber_UsaCstNE,True,False
+RootTuber,RootTuber_UsaCstSE,False,True
+RootTuber,RootTuber_UsaCstSE,True,False
+RootTuber,RootTuber_UsaPacNW,False,True
+RootTuber,RootTuber_UsaPacNW,True,False
+SheepGoat,Mixed,True,False
+SheepGoat,Pastoral,True,False
+Soybean,Soybean_ArkWhtRedR,False,True
+Soybean,Soybean_ArkWhtRedR,True,False
+Soybean,Soybean_GreatLakes,False,True
+Soybean,Soybean_GreatLakes,True,False
+Soybean,Soybean_MissouriR,False,True
+Soybean,Soybean_MissouriR,True,False
+Soybean,Soybean_MissppRN,False,True
+Soybean,Soybean_MissppRN,True,False
+Soybean,Soybean_MissppRS,False,True
+Soybean,Soybean_MissppRS,True,False
+Soybean,Soybean_NelsonR,False,True
+Soybean,Soybean_NelsonR,True,False
+Soybean,Soybean_OhioR,False,True
+Soybean,Soybean_OhioR,True,False
+Soybean,Soybean_RioGrande,False,True
+Soybean,Soybean_RioGrande,True,False
+Soybean,Soybean_TennR,False,True
+Soybean,Soybean_TennR,True,False
+Soybean,Soybean_TexasCst,False,True
+Soybean,Soybean_TexasCst,True,False
+Soybean,Soybean_UsaCstE,False,True
+Soybean,Soybean_UsaCstE,True,False
+Soybean,Soybean_UsaCstNE,False,True
+Soybean,Soybean_UsaCstNE,True,False
+Soybean,Soybean_UsaCstSE,False,True
+Soybean,Soybean_UsaCstSE,True,False
+SugarCrop,SugarCropC4_Caribbean,False,True
+SugarCrop,SugarCropC4_Caribbean,True,False
+SugarCrop,SugarCropC4_MissppRS,False,True
+SugarCrop,SugarCropC4_MissppRS,True,False
+SugarCrop,SugarCropC4_RioGrande,False,True
+SugarCrop,SugarCropC4_RioGrande,True,False
+SugarCrop,SugarCropC4_TexasCst,False,True
+SugarCrop,SugarCropC4_TexasCst,True,False
+SugarCrop,SugarCropC4_UsaCstSE,False,True
+SugarCrop,SugarCropC4_UsaCstSE,True,False
+SugarCrop,SugarCrop_California,False,True
+SugarCrop,SugarCrop_California,True,False
+SugarCrop,SugarCrop_GreatBasin,False,True
+SugarCrop,SugarCrop_GreatBasin,True,False
+SugarCrop,SugarCrop_GreatLakes,False,True
+SugarCrop,SugarCrop_GreatLakes,True,False
+SugarCrop,SugarCrop_MissouriR,False,True
+SugarCrop,SugarCrop_MissouriR,True,False
+SugarCrop,SugarCrop_MissppRN,False,True
+SugarCrop,SugarCrop_MissppRN,True,False
+SugarCrop,SugarCrop_NelsonR,False,True
+SugarCrop,SugarCrop_NelsonR,True,False
+SugarCrop,SugarCrop_UsaColoRN,False,True
+SugarCrop,SugarCrop_UsaColoRN,True,False
+SugarCrop,SugarCrop_UsaColoRS,False,True
+SugarCrop,SugarCrop_UsaColoRS,True,False
+SugarCrop,SugarCrop_UsaPacNW,False,True
+SugarCrop,SugarCrop_UsaPacNW,True,False
+UnmanagedLand,Deforest_ArkWhtRedR,False,False
+UnmanagedLand,Deforest_California,False,False
+UnmanagedLand,Deforest_Caribbean,False,False
+UnmanagedLand,Deforest_FraserR,False,False
+UnmanagedLand,Deforest_GreatBasin,False,False
+UnmanagedLand,Deforest_GreatLakes,False,False
+UnmanagedLand,Deforest_MexCstNW,False,False
+UnmanagedLand,Deforest_MissouriR,False,False
+UnmanagedLand,Deforest_MissppRN,False,False
+UnmanagedLand,Deforest_MissppRS,False,False
+UnmanagedLand,Deforest_NelsonR,False,False
+UnmanagedLand,Deforest_OhioR,False,False
+UnmanagedLand,Deforest_PacArctic,False,False
+UnmanagedLand,Deforest_RioGrande,False,False
+UnmanagedLand,Deforest_TennR,False,False
+UnmanagedLand,Deforest_TexasCst,False,False
+UnmanagedLand,Deforest_UsaColoRN,False,False
+UnmanagedLand,Deforest_UsaColoRS,False,False
+UnmanagedLand,Deforest_UsaCstE,False,False
+UnmanagedLand,Deforest_UsaCstNE,False,False
+UnmanagedLand,Deforest_UsaCstSE,False,False
+UnmanagedLand,Deforest_UsaPacNW,False,False
+UnmanagedLand,ForestFire_ArkWhtRedR,False,False
+UnmanagedLand,ForestFire_California,False,False
+UnmanagedLand,ForestFire_Caribbean,False,False
+UnmanagedLand,ForestFire_FraserR,False,False
+UnmanagedLand,ForestFire_GreatBasin,False,False
+UnmanagedLand,ForestFire_MexCstNW,False,False
+UnmanagedLand,ForestFire_MissouriR,False,False
+UnmanagedLand,ForestFire_MissppRN,False,False
+UnmanagedLand,ForestFire_MissppRS,False,False
+UnmanagedLand,ForestFire_NelsonR,False,False
+UnmanagedLand,ForestFire_OhioR,False,False
+UnmanagedLand,ForestFire_PacArctic,False,False
+UnmanagedLand,ForestFire_RioGrande,False,False
+UnmanagedLand,ForestFire_TennR,False,False
+UnmanagedLand,ForestFire_UsaColoRN,False,False
+UnmanagedLand,ForestFire_UsaColoRS,False,False
+UnmanagedLand,ForestFire_UsaCstE,False,False
+UnmanagedLand,ForestFire_UsaCstNE,False,False
+UnmanagedLand,ForestFire_UsaCstSE,False,False
+UnmanagedLand,ForestFire_UsaPacNW,False,False
+UnmanagedLand,GrasslandFires_ArkWhtRedR,False,False
+UnmanagedLand,GrasslandFires_California,False,False
+UnmanagedLand,GrasslandFires_Caribbean,False,False
+UnmanagedLand,GrasslandFires_FraserR,False,False
+UnmanagedLand,GrasslandFires_GreatBasin,False,False
+UnmanagedLand,GrasslandFires_GreatLakes,False,False
+UnmanagedLand,GrasslandFires_Hawaii,False,False
+UnmanagedLand,GrasslandFires_MexCstNW,False,False
+UnmanagedLand,GrasslandFires_MissouriR,False,False
+UnmanagedLand,GrasslandFires_MissppRN,False,False
+UnmanagedLand,GrasslandFires_MissppRS,False,False
+UnmanagedLand,GrasslandFires_NelsonR,False,False
+UnmanagedLand,GrasslandFires_OhioR,False,False
+UnmanagedLand,GrasslandFires_PacArctic,False,False
+UnmanagedLand,GrasslandFires_RioGrande,False,False
+UnmanagedLand,GrasslandFires_TennR,False,False
+UnmanagedLand,GrasslandFires_TexasCst,False,False
+UnmanagedLand,GrasslandFires_UsaColoRN,False,False
+UnmanagedLand,GrasslandFires_UsaColoRS,False,False
+UnmanagedLand,GrasslandFires_UsaCstE,False,False
+UnmanagedLand,GrasslandFires_UsaCstNE,False,False
+UnmanagedLand,GrasslandFires_UsaCstSE,False,False
+UnmanagedLand,GrasslandFires_UsaPacNW,False,False
+Vegetables,Vegetables_ArkWhtRedR,False,True
+Vegetables,Vegetables_ArkWhtRedR,True,False
+Vegetables,Vegetables_California,False,True
+Vegetables,Vegetables_California,True,False
+Vegetables,Vegetables_Caribbean,False,True
+Vegetables,Vegetables_Caribbean,True,False
+Vegetables,Vegetables_FraserR,False,True
+Vegetables,Vegetables_FraserR,True,False
+Vegetables,Vegetables_GreatBasin,False,True
+Vegetables,Vegetables_GreatBasin,True,False
+Vegetables,Vegetables_GreatLakes,False,True
+Vegetables,Vegetables_GreatLakes,True,False
+Vegetables,Vegetables_MexCstNW,False,True
+Vegetables,Vegetables_MexCstNW,True,False
+Vegetables,Vegetables_MissouriR,False,True
+Vegetables,Vegetables_MissouriR,True,False
+Vegetables,Vegetables_MissppRN,False,True
+Vegetables,Vegetables_MissppRN,True,False
+Vegetables,Vegetables_MissppRS,False,True
+Vegetables,Vegetables_MissppRS,True,False
+Vegetables,Vegetables_NelsonR,False,True
+Vegetables,Vegetables_NelsonR,True,False
+Vegetables,Vegetables_OhioR,False,True
+Vegetables,Vegetables_OhioR,True,False
+Vegetables,Vegetables_RioGrande,False,True
+Vegetables,Vegetables_RioGrande,True,False
+Vegetables,Vegetables_TennR,False,True
+Vegetables,Vegetables_TennR,True,False
+Vegetables,Vegetables_TexasCst,False,True
+Vegetables,Vegetables_TexasCst,True,False
+Vegetables,Vegetables_UsaColoRN,False,True
+Vegetables,Vegetables_UsaColoRN,True,False
+Vegetables,Vegetables_UsaColoRS,False,True
+Vegetables,Vegetables_UsaColoRS,True,False
+Vegetables,Vegetables_UsaCstE,False,True
+Vegetables,Vegetables_UsaCstE,True,False
+Vegetables,Vegetables_UsaCstNE,False,True
+Vegetables,Vegetables_UsaCstNE,True,False
+Vegetables,Vegetables_UsaCstSE,False,True
+Vegetables,Vegetables_UsaCstSE,True,False
+Vegetables,Vegetables_UsaPacNW,False,True
+Vegetables,Vegetables_UsaPacNW,True,False
+Wheat,Wheat_ArkWhtRedR,False,True
+Wheat,Wheat_ArkWhtRedR,True,False
+Wheat,Wheat_California,False,True
+Wheat,Wheat_California,True,False
+Wheat,Wheat_FraserR,False,True
+Wheat,Wheat_FraserR,True,False
+Wheat,Wheat_GreatBasin,False,True
+Wheat,Wheat_GreatBasin,True,False
+Wheat,Wheat_GreatLakes,False,True
+Wheat,Wheat_GreatLakes,True,False
+Wheat,Wheat_MexCstNW,False,True
+Wheat,Wheat_MexCstNW,True,False
+Wheat,Wheat_MissouriR,False,True
+Wheat,Wheat_MissouriR,True,False
+Wheat,Wheat_MissppRN,False,True
+Wheat,Wheat_MissppRN,True,False
+Wheat,Wheat_MissppRS,False,True
+Wheat,Wheat_MissppRS,True,False
+Wheat,Wheat_NelsonR,False,True
+Wheat,Wheat_NelsonR,True,False
+Wheat,Wheat_OhioR,False,True
+Wheat,Wheat_OhioR,True,False
+Wheat,Wheat_RioGrande,False,True
+Wheat,Wheat_RioGrande,True,False
+Wheat,Wheat_TennR,False,True
+Wheat,Wheat_TennR,True,False
+Wheat,Wheat_TexasCst,False,True
+Wheat,Wheat_TexasCst,True,False
+Wheat,Wheat_UsaColoRN,False,True
+Wheat,Wheat_UsaColoRN,True,False
+Wheat,Wheat_UsaColoRS,False,True
+Wheat,Wheat_UsaColoRS,True,False
+Wheat,Wheat_UsaCstE,False,True
+Wheat,Wheat_UsaCstE,True,False
+Wheat,Wheat_UsaCstNE,False,True
+Wheat,Wheat_UsaCstNE,True,False
+Wheat,Wheat_UsaCstSE,False,True
+Wheat,Wheat_UsaCstSE,True,False
+Wheat,Wheat_UsaPacNW,False,True
+Wheat,Wheat_UsaPacNW,True,False
+agricultural energy use,mobile,False,False
+agricultural energy use,stationary,False,False
+alumina,gas,False,False
+ammonia,gas,False,False
+chemical energy use,biomass,False,False
+chemical energy use,coal,False,False
+chemical energy use,gas,False,False
+chemical energy use,refined liquids,False,False
+comm cooling,gas,False,False
+comm heating,biomass,False,False
+comm heating,gas,False,False
+comm heating,refined liquids,False,False
+comm others,biomass,False,False
+comm others,coal,False,False
+comm others,gas,False,False
+comm others,refined liquids,False,False
+construction energy use,mobile,False,False
+construction energy use,stationary,False,False
+electricity,biomass,False,False
+electricity,coal,False,False
+electricity,gas,False,False
+electricity,refined liquids,False,False
+industrial processes,other industrial processes,False,False
+industrial processes,solvents,False,False
+iron and steel,BLASTFUR,False,False
+iron and steel,EAF with DRI,False,False
+iron and steel,EAF with scrap,False,False
+mining energy use,mobile,False,False
+mining energy use,stationary,False,False
+other industrial energy use,coal,False,False
+other industrial energy use,gas,False,False
+other industrial energy use,refined liquids,False,False
+process heat cement,biomass,False,False
+process heat cement,coal,False,False
+process heat cement,gas,False,False
+process heat cement,refined liquids,False,False
+process heat food processing,coal,False,False
+process heat food processing,gas,False,False
+process heat food processing,refined liquids,False,False
+process heat paper,coal,False,False
+process heat paper,gas,False,False
+process heat paper,refined liquids,False,False
+refining,biomass liquids,False,False
+refining,coal to liquids,False,False
+refining,gas to liquids,False,False
+resid heating TradBio_d1,traditional biomass,False,False
+resid heating TradBio_d10,traditional biomass,False,False
+resid heating TradBio_d2,traditional biomass,False,False
+resid heating TradBio_d3,traditional biomass,False,False
+resid heating TradBio_d4,traditional biomass,False,False
+resid heating TradBio_d5,traditional biomass,False,False
+resid heating TradBio_d6,traditional biomass,False,False
+resid heating TradBio_d7,traditional biomass,False,False
+resid heating TradBio_d8,traditional biomass,False,False
+resid heating TradBio_d9,traditional biomass,False,False
+resid heating modern_d1,gas,False,False
+resid heating modern_d1,refined liquids,False,False
+resid heating modern_d10,gas,False,False
+resid heating modern_d10,refined liquids,False,False
+resid heating modern_d2,gas,False,False
+resid heating modern_d2,refined liquids,False,False
+resid heating modern_d3,gas,False,False
+resid heating modern_d3,refined liquids,False,False
+resid heating modern_d4,gas,False,False
+resid heating modern_d4,refined liquids,False,False
+resid heating modern_d5,gas,False,False
+resid heating modern_d5,refined liquids,False,False
+resid heating modern_d6,gas,False,False
+resid heating modern_d6,refined liquids,False,False
+resid heating modern_d7,gas,False,False
+resid heating modern_d7,refined liquids,False,False
+resid heating modern_d8,gas,False,False
+resid heating modern_d8,refined liquids,False,False
+resid heating modern_d9,gas,False,False
+resid heating modern_d9,refined liquids,False,False
+resid others TradBio_d1,traditional biomass,False,False
+resid others TradBio_d10,traditional biomass,False,False
+resid others TradBio_d2,traditional biomass,False,False
+resid others TradBio_d3,traditional biomass,False,False
+resid others TradBio_d4,traditional biomass,False,False
+resid others TradBio_d5,traditional biomass,False,False
+resid others TradBio_d6,traditional biomass,False,False
+resid others TradBio_d7,traditional biomass,False,False
+resid others TradBio_d8,traditional biomass,False,False
+resid others TradBio_d9,traditional biomass,False,False
+resid others modern_d1,gas,False,False
+resid others modern_d1,refined liquids,False,False
+resid others modern_d10,gas,False,False
+resid others modern_d10,refined liquids,False,False
+resid others modern_d2,gas,False,False
+resid others modern_d2,refined liquids,False,False
+resid others modern_d3,gas,False,False
+resid others modern_d3,refined liquids,False,False
+resid others modern_d4,gas,False,False
+resid others modern_d4,refined liquids,False,False
+resid others modern_d5,gas,False,False
+resid others modern_d5,refined liquids,False,False
+resid others modern_d6,gas,False,False
+resid others modern_d6,refined liquids,False,False
+resid others modern_d7,gas,False,False
+resid others modern_d7,refined liquids,False,False
+resid others modern_d8,gas,False,False
+resid others modern_d8,refined liquids,False,False
+resid others modern_d9,gas,False,False
+resid others modern_d9,refined liquids,False,False
+trn_aviation_intl,International Aviation,False,False
+trn_freight,Domestic Ship,False,False
+trn_freight,Freight Rail,False,False
+trn_freight_road,Heavy truck,False,False
+trn_freight_road,Light truck,False,False
+trn_freight_road,Medium truck,False,False
+trn_pass,Domestic Aviation,False,False
+trn_pass,Passenger Rail,False,False
+trn_pass_road,Bus,False,False
+trn_pass_road_LDV,2W and 3W,False,False
+trn_pass_road_LDV_4W,Car,False,False
+trn_pass_road_LDV_4W,Large Car and Truck,False,False
+trn_shipping_intl,International Ship,False,False
+urban processes,landfills,False,False
+urban processes,waste_incineration,False,False
+urban processes,wastewater,False,False
+waste biomass for paper,biomass,False,False

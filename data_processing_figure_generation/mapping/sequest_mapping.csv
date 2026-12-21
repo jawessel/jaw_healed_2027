@@ -1,0 +1,51 @@
+﻿sector,subsector,technology,new_sector,new_subsector,new_technology
+process heat dac,gas CCS,gas CCS,DAC,DAC,DAC
+CO2 removal,dac,hightemp DAC NG,DAC,DAC,DAC
+CO2 removal,dac,hightemp DAC elec,DAC,DAC,DAC
+CO2 removal,dac,lowtemp DAC heatpump,DAC,DAC,DAC
+ammonia,gas,gas CCS,chemical and industrial feedstocks,"Iron & steel, chemicals, cement, industry",Fossil CCS
+ammonia,coal,coal CCS,chemical and industrial feedstocks,"Iron & steel, chemicals, cement, industry",Fossil CCS
+cement,cement,cement CCS,chemical and industrial feedstocks,"Iron & steel, chemicals, cement, industry",Fossil CCS
+chemical energy use,refined liquids,refined liquids CCS,chemical and industrial feedstocks,"Iron & steel, chemicals, cement, industry",Fossil CCS
+chemical energy use,biomass,biomass CCS,chemical and industrial feedstocks,BECCS,BECCS
+chemical energy use,coal,coal CCS,chemical and industrial feedstocks,"Iron & steel, chemicals, cement, industry",Fossil CCS
+chemical energy use,gas,gas CCS,chemical and industrial feedstocks,"Iron & steel, chemicals, cement, industry",Fossil CCS
+chemical feedstocks,refined liquids,refined liquids,chemical and industrial feedstocks,"Iron & steel, chemicals, cement, industry",Fossil CCS
+construction feedstocks,refined liquids,refined liquids,chemical and industrial feedstocks,"Iron & steel, chemicals, cement, industry",Fossil CCS
+elec_biomass (conv CCS),biomass (conv CCS),biomass (conv CCS) (dry cooling),electricity,BECCS,BECCS
+elec_biomass (conv CCS),biomass (conv CCS),biomass (conv CCS) (once through),electricity,BECCS,BECCS
+elec_biomass (conv CCS),biomass (conv CCS),biomass (conv CCS) (recirculating),electricity,BECCS,BECCS
+elec_biomass (conv CCS),biomass (conv CCS),biomass (conv CCS) (seawater),electricity,BECCS,BECCS
+elec_biomass (IGCC CCS),biomass (IGCC CCS),biomass (IGCC CCS) (dry cooling),electricity,BECCS,BECCS
+elec_biomass (IGCC CCS),biomass (IGCC CCS),biomass (IGCC CCS) (once through),electricity,BECCS,BECCS
+elec_biomass (IGCC CCS),biomass (IGCC CCS),biomass (IGCC CCS) (recirculating),electricity,BECCS,BECCS
+elec_biomass (IGCC CCS),biomass (IGCC CCS),biomass (IGCC CCS) (seawater),electricity,BECCS,BECCS
+elec_coal (conv pul CCS),coal (conv pul CCS),coal (conv pul CCS) (dry cooling),electricity,Fossil CCS,Fossil CCS
+elec_coal (conv pul CCS),coal (conv pul CCS),coal (conv pul CCS) (once through),electricity,Fossil CCS,Fossil CCS
+elec_coal (conv pul CCS),coal (conv pul CCS),coal (conv pul CCS) (recirculating),electricity,Fossil CCS,Fossil CCS
+elec_coal (conv pul CCS),coal (conv pul CCS),coal (conv pul CCS) (seawater),electricity,Fossil CCS,Fossil CCS
+elec_coal (IGCC CCS),coal (IGCC CCS),coal (IGCC CCS) (dry cooling),electricity,Fossil CCS,Fossil CCS
+elec_coal (IGCC CCS),coal (IGCC CCS),coal (IGCC CCS) (once through),electricity,Fossil CCS,Fossil CCS
+elec_coal (IGCC CCS),coal (IGCC CCS),coal (IGCC CCS) (recirculating),electricity,Fossil CCS,Fossil CCS
+elec_coal (IGCC CCS),coal (IGCC CCS),coal (IGCC CCS) (seawater),electricity,Fossil CCS,Fossil CCS
+elec_gas (CC CCS),gas (CC CCS),gas (CC CCS) (dry cooling),electricity,Fossil CCS,Fossil CCS
+elec_gas (CC CCS),gas (CC CCS),gas (CC CCS) (once through),electricity,Fossil CCS,Fossil CCS
+elec_gas (CC CCS),gas (CC CCS),gas (CC CCS) (recirculating),electricity,Fossil CCS,Fossil CCS
+elec_gas (CC CCS),gas (CC CCS),gas (CC CCS) (seawater),electricity,Fossil CCS,Fossil CCS
+elec_refined liquids (CC CCS),refined liquids (CC CCS),refined liquids (CC CCS) (dry cooling),electricity,Fossil CCS,Fossil CCS
+elec_refined liquids (CC CCS),refined liquids (CC CCS),refined liquids (CC CCS) (once through),electricity,Fossil CCS,Fossil CCS
+elec_refined liquids (CC CCS),refined liquids (CC CCS),refined liquids (CC CCS) (recirculating),electricity,Fossil CCS,Fossil CCS
+elec_refined liquids (CC CCS),refined liquids (CC CCS),refined liquids (CC CCS) (seawater),electricity,Fossil CCS,Fossil CCS
+H2 central production,biomass,biomass to H2 CCS,hydrogen,BECCS,BECCS
+H2 central production,coal,coal chemical CCS,hydrogen,Fossil CCS,Fossil CCS
+H2 central production,gas,gas ATR CCS,hydrogen,Fossil CCS,Fossil CCS
+iron and steel,BLASTFUR,BLASTFUR CCS,iron and steel,"Iron & steel, chemicals, cement, industry",Fossil CCS
+iron and steel,EAF with DRI,EAF with DRI CCS,iron and steel,"Iron & steel, chemicals, cement, industry",Fossil CCS
+other industrial feedstocks,refined liquids,refined liquids,chemical and industrial feedstocks,"Iron & steel, chemicals, cement, industry",Fossil CCS
+refining,biomass liquids,FT biofuels CCS level 1,refining,BECCS,BECCS
+refining,biomass liquids,FT biofuels CCS level 2,refining,BECCS,BECCS
+refining,biomass liquids,cellulosic ethanol CCS level 1,refining,BECCS,BECCS
+refining,biomass liquids,cellulosic ethanol CCS level 2,refining,BECCS,BECCS
+refining,coal to liquids,coal to liquids CCS level 1,refining,Fossil CCS,Fossil CCS
+refining,coal to liquids,coal to liquids CCS level 2,refining,Fossil CCS,Fossil CCS
+waste biomass for paper,biomass,biomass CCS,chemical and industrial feedstocks,BECCS,BECCS

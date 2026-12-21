@@ -1,0 +1,94 @@
+# build GCAM8.7 - 3/5/2026
+
+# run commands from 1_iam directory
+gcamdir=$(pwd)
+
+# assumes the following modules are available on compute cluster
+module load gcc-toolset/14
+module load intel/2024.2
+module load cmake/3.30.8
+module load java/11
+module load intel-tbb/2021.13
+
+#download GCAM
+mkdir $gcamdir
+cd $gcamdir
+
+#wget https://github.com/JGCRI/gcam-core/archive/refs/tags/gcam-v8.2.zip
+#unzip gcam-v8.2.zip
+#rm gcam-v8.2.zip
+#mv gcam-core-gcam-v8.2 gcam-core
+
+wget https://github.com/JGCRI/gcam-core/archive/f4b040f207eb2576e2f70f1d8bf0d91abc82ac95.zip
+unzip gcam-core-f4b040f207eb2576e2f70f1d8bf0d91abc82ac95.zip
+rm gcam-core-f4b040f207eb2576e2f70f1d8bf0d91abc82ac95.zip
+mv gcam-core-f4b040f207eb2576e2f70f1d8bf0d91abc82ac95 gcam-core
+
+# boost
+cd $gcamdir
+mkdir build
+mkdir libs
+cd build
+wget https://archives.boost.io/release/1.78.0/source/boost_1_78_0.tar.bz2
+tar --bzip2 -xf ./boost_1_78_0.tar.bz2
+mv boost_1_78_0 ../libs/boost-lib
+cd ../libs/boost-lib
+./bootstrap.sh --with-libraries=system,filesystem --prefix=~/work/GCAM/libs/boost-lib/stage/lib
+./b2 stage
+rm $gcamdir/build/boost_1_78_0.tar.bz2
+rmdir $gcamdir/build
+
+# eigen
+cd $gcamdir/libs
+wget https://gitlab.com/libeigen/eigen/-/archive/3.4.0/eigen-3.4.0.tar.gz
+tar -zxf eigen-3.4.0.tar.gz
+mv eigen-3.4.0 eigen
+rm eigen-3.4.0.tar.gz
+
+# hector
+cd $gcamdir/gcam-core/cvs/objects/climate/source
+wget https://github.com/JGCRI/hector/archive/refs/tags/v3.1.1.zip
+unzip v3.1.1.zip
+if [ -d "hector" ]; then rm -Rf hector; fi
+mv hector-3.1.1 hector
+rm v3.1.1.zip
+
+# tbb
+cd $gcamdir/libs
+wget https://github.com/uxlfoundation/oneTBB/archive/refs/tags/v2022.0.0.tar.gz 
+tar -zxf v2022.0.0.tar.gz
+mv oneTBB-2022.0.0 tbb
+rm v2022.0.0.tar.gz
+
+# jars
+cd $gcamdir/libs
+wget https://github.com/JGCRI/modelinterface/releases/download/v5.1/jars.zip
+unzip jars.zip
+rm jars.zip
+
+# Java openjdk
+cd $gcamdir/libs
+wget https://download.java.net/java/GA/jdk22.0.1/c7ec1332f7bb44aeba2eb341ae18aca4/8/GPL/openjdk-22.0.1_linux-x64_bin.tar.gz
+tar -zxf openjdk-22.0.1_linux-x64_bin.tar.gz
+rm openjdk-22.0.1_linux-x64_bin.tar.gz
+
+# compiling
+export CXX="g++" 
+export GCAM_HOME=$gcamdir
+export GCAMLIB_HOME=${GCAM_HOME}/libs 
+export BOOST_INCLUDE=${GCAMLIB_HOME}/boost-lib
+export BOOST_LIB=${GCAMLIB_HOME}/boost-lib/stage/lib/
+export JAVA_INCLUDE=${GCAMLIB_HOME}/jdk-22.0.1/include
+export JAVA_LIB=${GCAMLIB_HOME}/jdk-22.0.1/lib/server
+export JARS_LIB=${GCAMLIB_HOME}/jars/*
+export EIGEN_INCLUDE=${GCAMLIB_HOME}/eigen
+export TBB_INCLUDE=${HOME}/libs/tbb/include
+export TBB_LIB=${HOME}/libs/tbb/lib
+export USE_GCAM_PARALLEL=0
+
+# open $gcamdir/gcam-core-gcam-v8.2/cvs/objects/util/base/include/manage_state_variables.hpp
+# insert: #include <stdint.h> on line 50
+
+cd $gcamdir/gcam-core-gcam-v8.2/cvs/objects/build/linux
+make clean
+make gcam -j 8

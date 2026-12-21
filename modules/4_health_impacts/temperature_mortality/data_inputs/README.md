@@ -1,0 +1,2 @@
+Data inputs from repository of:
+Harding, A., Vecchi, G. A., Yang, W. & Keith, D. W. Impact of solar geoengineering on temperature-attributable mortality. Proceedings of the National Academy of Sciences 121, e2401801121 (2024).

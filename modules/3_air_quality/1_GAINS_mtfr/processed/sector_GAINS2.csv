@@ -1,0 +1,837 @@
+sector,subsector,AGR,AWB
+Beef,Mixed,AGR,NA
+Beef,Pastoral,AGR,NA
+Corn,CornC4_ArkWhtRedR,AGR,NA
+Corn,CornC4_ArkWhtRedR,NA,AWB
+Corn,CornC4_California,AGR,NA
+Corn,CornC4_California,NA,AWB
+Corn,CornC4_Caribbean,AGR,NA
+Corn,CornC4_Caribbean,NA,AWB
+Corn,CornC4_GreatBasin,AGR,NA
+Corn,CornC4_GreatBasin,NA,AWB
+Corn,CornC4_GreatLakes,AGR,NA
+Corn,CornC4_GreatLakes,NA,AWB
+Corn,CornC4_MexCstNW,AGR,NA
+Corn,CornC4_MexCstNW,NA,AWB
+Corn,CornC4_MissouriR,AGR,NA
+Corn,CornC4_MissouriR,NA,AWB
+Corn,CornC4_MissppRN,AGR,NA
+Corn,CornC4_MissppRN,NA,AWB
+Corn,CornC4_MissppRS,AGR,NA
+Corn,CornC4_MissppRS,NA,AWB
+Corn,CornC4_NelsonR,AGR,NA
+Corn,CornC4_NelsonR,NA,AWB
+Corn,CornC4_OhioR,AGR,NA
+Corn,CornC4_OhioR,NA,AWB
+Corn,CornC4_RioGrande,AGR,NA
+Corn,CornC4_RioGrande,NA,AWB
+Corn,CornC4_TennR,AGR,NA
+Corn,CornC4_TennR,NA,AWB
+Corn,CornC4_TexasCst,AGR,NA
+Corn,CornC4_TexasCst,NA,AWB
+Corn,CornC4_UsaColoRN,AGR,NA
+Corn,CornC4_UsaColoRN,NA,AWB
+Corn,CornC4_UsaColoRS,AGR,NA
+Corn,CornC4_UsaColoRS,NA,AWB
+Corn,CornC4_UsaCstE,AGR,NA
+Corn,CornC4_UsaCstE,NA,AWB
+Corn,CornC4_UsaCstNE,AGR,NA
+Corn,CornC4_UsaCstNE,NA,AWB
+Corn,CornC4_UsaCstSE,AGR,NA
+Corn,CornC4_UsaCstSE,NA,AWB
+Corn,CornC4_UsaPacNW,AGR,NA
+Corn,CornC4_UsaPacNW,NA,AWB
+Dairy,Mixed,AGR,NA
+Dairy,Pastoral,AGR,NA
+FiberCrop,FiberCrop_ArkWhtRedR,AGR,NA
+FiberCrop,FiberCrop_ArkWhtRedR,NA,AWB
+FiberCrop,FiberCrop_California,AGR,NA
+FiberCrop,FiberCrop_California,NA,AWB
+FiberCrop,FiberCrop_MexCstNW,AGR,NA
+FiberCrop,FiberCrop_MexCstNW,NA,AWB
+FiberCrop,FiberCrop_MissouriR,AGR,NA
+FiberCrop,FiberCrop_MissouriR,NA,AWB
+FiberCrop,FiberCrop_MissppRN,AGR,NA
+FiberCrop,FiberCrop_MissppRN,NA,AWB
+FiberCrop,FiberCrop_MissppRS,AGR,NA
+FiberCrop,FiberCrop_MissppRS,NA,AWB
+FiberCrop,FiberCrop_OhioR,AGR,NA
+FiberCrop,FiberCrop_OhioR,NA,AWB
+FiberCrop,FiberCrop_RioGrande,AGR,NA
+FiberCrop,FiberCrop_RioGrande,NA,AWB
+FiberCrop,FiberCrop_TennR,AGR,NA
+FiberCrop,FiberCrop_TennR,NA,AWB
+FiberCrop,FiberCrop_TexasCst,AGR,NA
+FiberCrop,FiberCrop_TexasCst,NA,AWB
+FiberCrop,FiberCrop_UsaColoRS,AGR,NA
+FiberCrop,FiberCrop_UsaColoRS,NA,AWB
+FiberCrop,FiberCrop_UsaCstE,AGR,NA
+FiberCrop,FiberCrop_UsaCstE,NA,AWB
+FiberCrop,FiberCrop_UsaCstSE,AGR,NA
+FiberCrop,FiberCrop_UsaCstSE,NA,AWB
+FodderGrass,FodderGrass_ArkWhtRedR,AGR,NA
+FodderGrass,FodderGrass_California,AGR,NA
+FodderGrass,FodderGrass_FraserR,AGR,NA
+FodderGrass,FodderGrass_GreatBasin,AGR,NA
+FodderGrass,FodderGrass_GreatLakes,AGR,NA
+FodderGrass,FodderGrass_MexCstNW,AGR,NA
+FodderGrass,FodderGrass_MissouriR,AGR,NA
+FodderGrass,FodderGrass_MissppRN,AGR,NA
+FodderGrass,FodderGrass_MissppRS,AGR,NA
+FodderGrass,FodderGrass_NelsonR,AGR,NA
+FodderGrass,FodderGrass_OhioR,AGR,NA
+FodderGrass,FodderGrass_RioGrande,AGR,NA
+FodderGrass,FodderGrass_TennR,AGR,NA
+FodderGrass,FodderGrass_TexasCst,AGR,NA
+FodderGrass,FodderGrass_UsaColoRN,AGR,NA
+FodderGrass,FodderGrass_UsaColoRS,AGR,NA
+FodderGrass,FodderGrass_UsaCstE,AGR,NA
+FodderGrass,FodderGrass_UsaCstNE,AGR,NA
+FodderGrass,FodderGrass_UsaCstSE,AGR,NA
+FodderGrass,FodderGrass_UsaPacNW,AGR,NA
+FodderHerb,FodderHerbC4_ArkWhtRedR,AGR,NA
+FodderHerb,FodderHerbC4_California,AGR,NA
+FodderHerb,FodderHerbC4_FraserR,AGR,NA
+FodderHerb,FodderHerbC4_GreatBasin,AGR,NA
+FodderHerb,FodderHerbC4_GreatLakes,AGR,NA
+FodderHerb,FodderHerbC4_MexCstNW,AGR,NA
+FodderHerb,FodderHerbC4_MissouriR,AGR,NA
+FodderHerb,FodderHerbC4_MissppRN,AGR,NA
+FodderHerb,FodderHerbC4_MissppRS,AGR,NA
+FodderHerb,FodderHerbC4_NelsonR,AGR,NA
+FodderHerb,FodderHerbC4_OhioR,AGR,NA
+FodderHerb,FodderHerbC4_RioGrande,AGR,NA
+FodderHerb,FodderHerbC4_TennR,AGR,NA
+FodderHerb,FodderHerbC4_TexasCst,AGR,NA
+FodderHerb,FodderHerbC4_UsaColoRN,AGR,NA
+FodderHerb,FodderHerbC4_UsaColoRS,AGR,NA
+FodderHerb,FodderHerbC4_UsaCstE,AGR,NA
+FodderHerb,FodderHerbC4_UsaCstNE,AGR,NA
+FodderHerb,FodderHerbC4_UsaCstSE,AGR,NA
+FodderHerb,FodderHerbC4_UsaPacNW,AGR,NA
+FodderHerb,FodderHerb_ArkWhtRedR,AGR,NA
+FodderHerb,FodderHerb_California,AGR,NA
+FodderHerb,FodderHerb_FraserR,AGR,NA
+FodderHerb,FodderHerb_GreatBasin,AGR,NA
+FodderHerb,FodderHerb_GreatLakes,AGR,NA
+FodderHerb,FodderHerb_MexCstNW,AGR,NA
+FodderHerb,FodderHerb_MissouriR,AGR,NA
+FodderHerb,FodderHerb_MissppRN,AGR,NA
+FodderHerb,FodderHerb_MissppRS,AGR,NA
+FodderHerb,FodderHerb_NelsonR,AGR,NA
+FodderHerb,FodderHerb_OhioR,AGR,NA
+FodderHerb,FodderHerb_RioGrande,AGR,NA
+FodderHerb,FodderHerb_TennR,AGR,NA
+FodderHerb,FodderHerb_TexasCst,AGR,NA
+FodderHerb,FodderHerb_UsaColoRN,AGR,NA
+FodderHerb,FodderHerb_UsaColoRS,AGR,NA
+FodderHerb,FodderHerb_UsaCstE,AGR,NA
+FodderHerb,FodderHerb_UsaCstNE,AGR,NA
+FodderHerb,FodderHerb_UsaCstSE,AGR,NA
+FodderHerb,FodderHerb_UsaPacNW,AGR,NA
+Fruits,FruitsTree_ArkWhtRedR,AGR,NA
+Fruits,FruitsTree_ArkWhtRedR,NA,AWB
+Fruits,FruitsTree_California,AGR,NA
+Fruits,FruitsTree_California,NA,AWB
+Fruits,FruitsTree_Caribbean,AGR,NA
+Fruits,FruitsTree_Caribbean,NA,AWB
+Fruits,FruitsTree_FraserR,AGR,NA
+Fruits,FruitsTree_FraserR,NA,AWB
+Fruits,FruitsTree_GreatBasin,AGR,NA
+Fruits,FruitsTree_GreatBasin,NA,AWB
+Fruits,FruitsTree_GreatLakes,AGR,NA
+Fruits,FruitsTree_GreatLakes,NA,AWB
+Fruits,FruitsTree_MexCstNW,AGR,NA
+Fruits,FruitsTree_MexCstNW,NA,AWB
+Fruits,FruitsTree_MissouriR,AGR,NA
+Fruits,FruitsTree_MissouriR,NA,AWB
+Fruits,FruitsTree_MissppRN,AGR,NA
+Fruits,FruitsTree_MissppRN,NA,AWB
+Fruits,FruitsTree_MissppRS,AGR,NA
+Fruits,FruitsTree_MissppRS,NA,AWB
+Fruits,FruitsTree_NelsonR,AGR,NA
+Fruits,FruitsTree_NelsonR,NA,AWB
+Fruits,FruitsTree_OhioR,AGR,NA
+Fruits,FruitsTree_OhioR,NA,AWB
+Fruits,FruitsTree_RioGrande,AGR,NA
+Fruits,FruitsTree_RioGrande,NA,AWB
+Fruits,FruitsTree_TennR,AGR,NA
+Fruits,FruitsTree_TennR,NA,AWB
+Fruits,FruitsTree_TexasCst,AGR,NA
+Fruits,FruitsTree_TexasCst,NA,AWB
+Fruits,FruitsTree_UsaColoRN,AGR,NA
+Fruits,FruitsTree_UsaColoRN,NA,AWB
+Fruits,FruitsTree_UsaColoRS,AGR,NA
+Fruits,FruitsTree_UsaColoRS,NA,AWB
+Fruits,FruitsTree_UsaCstE,AGR,NA
+Fruits,FruitsTree_UsaCstE,NA,AWB
+Fruits,FruitsTree_UsaCstNE,AGR,NA
+Fruits,FruitsTree_UsaCstNE,NA,AWB
+Fruits,FruitsTree_UsaCstSE,AGR,NA
+Fruits,FruitsTree_UsaCstSE,NA,AWB
+Fruits,FruitsTree_UsaPacNW,AGR,NA
+Fruits,FruitsTree_UsaPacNW,NA,AWB
+Fruits,Fruits_ArkWhtRedR,AGR,NA
+Fruits,Fruits_ArkWhtRedR,NA,AWB
+Fruits,Fruits_California,AGR,NA
+Fruits,Fruits_California,NA,AWB
+Fruits,Fruits_Caribbean,AGR,NA
+Fruits,Fruits_Caribbean,NA,AWB
+Fruits,Fruits_FraserR,AGR,NA
+Fruits,Fruits_FraserR,NA,AWB
+Fruits,Fruits_GreatBasin,AGR,NA
+Fruits,Fruits_GreatBasin,NA,AWB
+Fruits,Fruits_GreatLakes,AGR,NA
+Fruits,Fruits_GreatLakes,NA,AWB
+Fruits,Fruits_MexCstNW,AGR,NA
+Fruits,Fruits_MexCstNW,NA,AWB
+Fruits,Fruits_MissouriR,AGR,NA
+Fruits,Fruits_MissouriR,NA,AWB
+Fruits,Fruits_MissppRN,AGR,NA
+Fruits,Fruits_MissppRN,NA,AWB
+Fruits,Fruits_MissppRS,AGR,NA
+Fruits,Fruits_MissppRS,NA,AWB
+Fruits,Fruits_NelsonR,AGR,NA
+Fruits,Fruits_NelsonR,NA,AWB
+Fruits,Fruits_OhioR,AGR,NA
+Fruits,Fruits_OhioR,NA,AWB
+Fruits,Fruits_RioGrande,AGR,NA
+Fruits,Fruits_RioGrande,NA,AWB
+Fruits,Fruits_TennR,AGR,NA
+Fruits,Fruits_TennR,NA,AWB
+Fruits,Fruits_TexasCst,AGR,NA
+Fruits,Fruits_TexasCst,NA,AWB
+Fruits,Fruits_UsaColoRN,AGR,NA
+Fruits,Fruits_UsaColoRN,NA,AWB
+Fruits,Fruits_UsaColoRS,AGR,NA
+Fruits,Fruits_UsaColoRS,NA,AWB
+Fruits,Fruits_UsaCstE,AGR,NA
+Fruits,Fruits_UsaCstE,NA,AWB
+Fruits,Fruits_UsaCstNE,AGR,NA
+Fruits,Fruits_UsaCstNE,NA,AWB
+Fruits,Fruits_UsaCstSE,AGR,NA
+Fruits,Fruits_UsaCstSE,NA,AWB
+Fruits,Fruits_UsaPacNW,AGR,NA
+Fruits,Fruits_UsaPacNW,NA,AWB
+H2 central production,biomass,NA,NA
+H2 central production,gas,NA,NA
+H2 wholesale dispensing,forecourt production,NA,NA
+Legumes,Legumes_ArkWhtRedR,AGR,NA
+Legumes,Legumes_ArkWhtRedR,NA,AWB
+Legumes,Legumes_California,AGR,NA
+Legumes,Legumes_California,NA,AWB
+Legumes,Legumes_Caribbean,AGR,NA
+Legumes,Legumes_Caribbean,NA,AWB
+Legumes,Legumes_GreatBasin,AGR,NA
+Legumes,Legumes_GreatBasin,NA,AWB
+Legumes,Legumes_GreatLakes,AGR,NA
+Legumes,Legumes_GreatLakes,NA,AWB
+Legumes,Legumes_MexCstNW,AGR,NA
+Legumes,Legumes_MexCstNW,NA,AWB
+Legumes,Legumes_MissouriR,AGR,NA
+Legumes,Legumes_MissouriR,NA,AWB
+Legumes,Legumes_MissppRN,AGR,NA
+Legumes,Legumes_MissppRN,NA,AWB
+Legumes,Legumes_MissppRS,AGR,NA
+Legumes,Legumes_MissppRS,NA,AWB
+Legumes,Legumes_NelsonR,AGR,NA
+Legumes,Legumes_NelsonR,NA,AWB
+Legumes,Legumes_OhioR,AGR,NA
+Legumes,Legumes_OhioR,NA,AWB
+Legumes,Legumes_RioGrande,AGR,NA
+Legumes,Legumes_RioGrande,NA,AWB
+Legumes,Legumes_TennR,AGR,NA
+Legumes,Legumes_TennR,NA,AWB
+Legumes,Legumes_TexasCst,AGR,NA
+Legumes,Legumes_TexasCst,NA,AWB
+Legumes,Legumes_UsaColoRN,AGR,NA
+Legumes,Legumes_UsaColoRN,NA,AWB
+Legumes,Legumes_UsaColoRS,AGR,NA
+Legumes,Legumes_UsaColoRS,NA,AWB
+Legumes,Legumes_UsaCstE,AGR,NA
+Legumes,Legumes_UsaCstE,NA,AWB
+Legumes,Legumes_UsaCstNE,AGR,NA
+Legumes,Legumes_UsaCstNE,NA,AWB
+Legumes,Legumes_UsaCstSE,AGR,NA
+Legumes,Legumes_UsaCstSE,NA,AWB
+Legumes,Legumes_UsaPacNW,AGR,NA
+Legumes,Legumes_UsaPacNW,NA,AWB
+MiscCrop,MiscCropTree_Caribbean,AGR,NA
+MiscCrop,MiscCropTree_Caribbean,NA,AWB
+MiscCrop,MiscCrop_ArkWhtRedR,AGR,NA
+MiscCrop,MiscCrop_ArkWhtRedR,NA,AWB
+MiscCrop,MiscCrop_Caribbean,AGR,NA
+MiscCrop,MiscCrop_Caribbean,NA,AWB
+MiscCrop,MiscCrop_GreatBasin,AGR,NA
+MiscCrop,MiscCrop_GreatBasin,NA,AWB
+MiscCrop,MiscCrop_MissouriR,AGR,NA
+MiscCrop,MiscCrop_MissouriR,NA,AWB
+MiscCrop,MiscCrop_MissppRN,AGR,NA
+MiscCrop,MiscCrop_MissppRN,NA,AWB
+MiscCrop,MiscCrop_MissppRS,AGR,NA
+MiscCrop,MiscCrop_MissppRS,NA,AWB
+MiscCrop,MiscCrop_OhioR,AGR,NA
+MiscCrop,MiscCrop_OhioR,NA,AWB
+MiscCrop,MiscCrop_TennR,AGR,NA
+MiscCrop,MiscCrop_TennR,NA,AWB
+MiscCrop,MiscCrop_UsaCstE,AGR,NA
+MiscCrop,MiscCrop_UsaCstE,NA,AWB
+MiscCrop,MiscCrop_UsaCstNE,AGR,NA
+MiscCrop,MiscCrop_UsaCstNE,NA,AWB
+MiscCrop,MiscCrop_UsaCstSE,AGR,NA
+MiscCrop,MiscCrop_UsaCstSE,NA,AWB
+MiscCrop,MiscCrop_UsaPacNW,AGR,NA
+MiscCrop,MiscCrop_UsaPacNW,NA,AWB
+NutsSeeds,NutsSeedsTree_ArkWhtRedR,AGR,NA
+NutsSeeds,NutsSeedsTree_ArkWhtRedR,NA,AWB
+NutsSeeds,NutsSeedsTree_California,AGR,NA
+NutsSeeds,NutsSeedsTree_California,NA,AWB
+NutsSeeds,NutsSeedsTree_FraserR,AGR,NA
+NutsSeeds,NutsSeedsTree_FraserR,NA,AWB
+NutsSeeds,NutsSeedsTree_GreatBasin,AGR,NA
+NutsSeeds,NutsSeedsTree_GreatBasin,NA,AWB
+NutsSeeds,NutsSeedsTree_GreatLakes,AGR,NA
+NutsSeeds,NutsSeedsTree_GreatLakes,NA,AWB
+NutsSeeds,NutsSeedsTree_MexCstNW,AGR,NA
+NutsSeeds,NutsSeedsTree_MexCstNW,NA,AWB
+NutsSeeds,NutsSeedsTree_MissouriR,AGR,NA
+NutsSeeds,NutsSeedsTree_MissouriR,NA,AWB
+NutsSeeds,NutsSeedsTree_MissppRN,AGR,NA
+NutsSeeds,NutsSeedsTree_MissppRN,NA,AWB
+NutsSeeds,NutsSeedsTree_MissppRS,AGR,NA
+NutsSeeds,NutsSeedsTree_MissppRS,NA,AWB
+NutsSeeds,NutsSeedsTree_NelsonR,AGR,NA
+NutsSeeds,NutsSeedsTree_NelsonR,NA,AWB
+NutsSeeds,NutsSeedsTree_OhioR,AGR,NA
+NutsSeeds,NutsSeedsTree_OhioR,NA,AWB
+NutsSeeds,NutsSeedsTree_RioGrande,AGR,NA
+NutsSeeds,NutsSeedsTree_RioGrande,NA,AWB
+NutsSeeds,NutsSeedsTree_TennR,AGR,NA
+NutsSeeds,NutsSeedsTree_TennR,NA,AWB
+NutsSeeds,NutsSeedsTree_TexasCst,AGR,NA
+NutsSeeds,NutsSeedsTree_TexasCst,NA,AWB
+NutsSeeds,NutsSeedsTree_UsaColoRN,AGR,NA
+NutsSeeds,NutsSeedsTree_UsaColoRN,NA,AWB
+NutsSeeds,NutsSeedsTree_UsaColoRS,AGR,NA
+NutsSeeds,NutsSeedsTree_UsaColoRS,NA,AWB
+NutsSeeds,NutsSeedsTree_UsaCstE,AGR,NA
+NutsSeeds,NutsSeedsTree_UsaCstE,NA,AWB
+NutsSeeds,NutsSeedsTree_UsaCstNE,AGR,NA
+NutsSeeds,NutsSeedsTree_UsaCstNE,NA,AWB
+NutsSeeds,NutsSeedsTree_UsaCstSE,AGR,NA
+NutsSeeds,NutsSeedsTree_UsaCstSE,NA,AWB
+NutsSeeds,NutsSeedsTree_UsaPacNW,AGR,NA
+NutsSeeds,NutsSeedsTree_UsaPacNW,NA,AWB
+NutsSeeds,NutsSeeds_ArkWhtRedR,AGR,NA
+NutsSeeds,NutsSeeds_ArkWhtRedR,NA,AWB
+NutsSeeds,NutsSeeds_MissppRS,AGR,NA
+NutsSeeds,NutsSeeds_MissppRS,NA,AWB
+NutsSeeds,NutsSeeds_OhioR,AGR,NA
+NutsSeeds,NutsSeeds_OhioR,NA,AWB
+NutsSeeds,NutsSeeds_RioGrande,AGR,NA
+NutsSeeds,NutsSeeds_RioGrande,NA,AWB
+NutsSeeds,NutsSeeds_TennR,AGR,NA
+NutsSeeds,NutsSeeds_TennR,NA,AWB
+NutsSeeds,NutsSeeds_TexasCst,AGR,NA
+NutsSeeds,NutsSeeds_TexasCst,NA,AWB
+NutsSeeds,NutsSeeds_UsaCstE,AGR,NA
+NutsSeeds,NutsSeeds_UsaCstE,NA,AWB
+NutsSeeds,NutsSeeds_UsaCstSE,AGR,NA
+NutsSeeds,NutsSeeds_UsaCstSE,NA,AWB
+OilCrop,OilCropTree_California,AGR,NA
+OilCrop,OilCropTree_California,NA,AWB
+OilCrop,OilCropTree_Caribbean,AGR,NA
+OilCrop,OilCropTree_Caribbean,NA,AWB
+OilCrop,OilCrop_ArkWhtRedR,AGR,NA
+OilCrop,OilCrop_ArkWhtRedR,NA,AWB
+OilCrop,OilCrop_California,AGR,NA
+OilCrop,OilCrop_California,NA,AWB
+OilCrop,OilCrop_GreatBasin,AGR,NA
+OilCrop,OilCrop_GreatBasin,NA,AWB
+OilCrop,OilCrop_GreatLakes,AGR,NA
+OilCrop,OilCrop_GreatLakes,NA,AWB
+OilCrop,OilCrop_MissouriR,AGR,NA
+OilCrop,OilCrop_MissouriR,NA,AWB
+OilCrop,OilCrop_MissppRN,AGR,NA
+OilCrop,OilCrop_MissppRN,NA,AWB
+OilCrop,OilCrop_MissppRS,AGR,NA
+OilCrop,OilCrop_MissppRS,NA,AWB
+OilCrop,OilCrop_NelsonR,AGR,NA
+OilCrop,OilCrop_NelsonR,NA,AWB
+OilCrop,OilCrop_OhioR,AGR,NA
+OilCrop,OilCrop_OhioR,NA,AWB
+OilCrop,OilCrop_RioGrande,AGR,NA
+OilCrop,OilCrop_RioGrande,NA,AWB
+OilCrop,OilCrop_TennR,AGR,NA
+OilCrop,OilCrop_TennR,NA,AWB
+OilCrop,OilCrop_TexasCst,AGR,NA
+OilCrop,OilCrop_TexasCst,NA,AWB
+OilCrop,OilCrop_UsaColoRN,AGR,NA
+OilCrop,OilCrop_UsaColoRN,NA,AWB
+OilCrop,OilCrop_UsaColoRS,AGR,NA
+OilCrop,OilCrop_UsaColoRS,NA,AWB
+OilCrop,OilCrop_UsaCstE,AGR,NA
+OilCrop,OilCrop_UsaCstE,NA,AWB
+OilCrop,OilCrop_UsaCstNE,AGR,NA
+OilCrop,OilCrop_UsaCstNE,NA,AWB
+OilCrop,OilCrop_UsaCstSE,AGR,NA
+OilCrop,OilCrop_UsaCstSE,NA,AWB
+OilCrop,OilCrop_UsaPacNW,AGR,NA
+OilCrop,OilCrop_UsaPacNW,NA,AWB
+OtherGrain,OtherGrainC4_ArkWhtRedR,AGR,NA
+OtherGrain,OtherGrainC4_ArkWhtRedR,NA,AWB
+OtherGrain,OtherGrainC4_California,AGR,NA
+OtherGrain,OtherGrainC4_California,NA,AWB
+OtherGrain,OtherGrainC4_GreatBasin,AGR,NA
+OtherGrain,OtherGrainC4_GreatBasin,NA,AWB
+OtherGrain,OtherGrainC4_GreatLakes,AGR,NA
+OtherGrain,OtherGrainC4_GreatLakes,NA,AWB
+OtherGrain,OtherGrainC4_MexCstNW,AGR,NA
+OtherGrain,OtherGrainC4_MexCstNW,NA,AWB
+OtherGrain,OtherGrainC4_MissouriR,AGR,NA
+OtherGrain,OtherGrainC4_MissouriR,NA,AWB
+OtherGrain,OtherGrainC4_MissppRN,AGR,NA
+OtherGrain,OtherGrainC4_MissppRN,NA,AWB
+OtherGrain,OtherGrainC4_MissppRS,AGR,NA
+OtherGrain,OtherGrainC4_MissppRS,NA,AWB
+OtherGrain,OtherGrainC4_NelsonR,AGR,NA
+OtherGrain,OtherGrainC4_NelsonR,NA,AWB
+OtherGrain,OtherGrainC4_OhioR,AGR,NA
+OtherGrain,OtherGrainC4_OhioR,NA,AWB
+OtherGrain,OtherGrainC4_RioGrande,AGR,NA
+OtherGrain,OtherGrainC4_RioGrande,NA,AWB
+OtherGrain,OtherGrainC4_TennR,AGR,NA
+OtherGrain,OtherGrainC4_TennR,NA,AWB
+OtherGrain,OtherGrainC4_TexasCst,AGR,NA
+OtherGrain,OtherGrainC4_TexasCst,NA,AWB
+OtherGrain,OtherGrainC4_UsaColoRN,AGR,NA
+OtherGrain,OtherGrainC4_UsaColoRN,NA,AWB
+OtherGrain,OtherGrainC4_UsaColoRS,AGR,NA
+OtherGrain,OtherGrainC4_UsaColoRS,NA,AWB
+OtherGrain,OtherGrainC4_UsaCstE,AGR,NA
+OtherGrain,OtherGrainC4_UsaCstE,NA,AWB
+OtherGrain,OtherGrainC4_UsaCstSE,AGR,NA
+OtherGrain,OtherGrainC4_UsaCstSE,NA,AWB
+OtherGrain,OtherGrainC4_UsaPacNW,AGR,NA
+OtherGrain,OtherGrainC4_UsaPacNW,NA,AWB
+OtherGrain,OtherGrain_ArkWhtRedR,AGR,NA
+OtherGrain,OtherGrain_ArkWhtRedR,NA,AWB
+OtherGrain,OtherGrain_California,AGR,NA
+OtherGrain,OtherGrain_California,NA,AWB
+OtherGrain,OtherGrain_FraserR,AGR,NA
+OtherGrain,OtherGrain_FraserR,NA,AWB
+OtherGrain,OtherGrain_GreatBasin,AGR,NA
+OtherGrain,OtherGrain_GreatBasin,NA,AWB
+OtherGrain,OtherGrain_GreatLakes,AGR,NA
+OtherGrain,OtherGrain_GreatLakes,NA,AWB
+OtherGrain,OtherGrain_MexCstNW,AGR,NA
+OtherGrain,OtherGrain_MexCstNW,NA,AWB
+OtherGrain,OtherGrain_MissouriR,AGR,NA
+OtherGrain,OtherGrain_MissouriR,NA,AWB
+OtherGrain,OtherGrain_MissppRN,AGR,NA
+OtherGrain,OtherGrain_MissppRN,NA,AWB
+OtherGrain,OtherGrain_MissppRS,AGR,NA
+OtherGrain,OtherGrain_MissppRS,NA,AWB
+OtherGrain,OtherGrain_NelsonR,AGR,NA
+OtherGrain,OtherGrain_NelsonR,NA,AWB
+OtherGrain,OtherGrain_OhioR,AGR,NA
+OtherGrain,OtherGrain_OhioR,NA,AWB
+OtherGrain,OtherGrain_RioGrande,AGR,NA
+OtherGrain,OtherGrain_RioGrande,NA,AWB
+OtherGrain,OtherGrain_TennR,AGR,NA
+OtherGrain,OtherGrain_TennR,NA,AWB
+OtherGrain,OtherGrain_TexasCst,AGR,NA
+OtherGrain,OtherGrain_TexasCst,NA,AWB
+OtherGrain,OtherGrain_UsaColoRN,AGR,NA
+OtherGrain,OtherGrain_UsaColoRN,NA,AWB
+OtherGrain,OtherGrain_UsaColoRS,AGR,NA
+OtherGrain,OtherGrain_UsaColoRS,NA,AWB
+OtherGrain,OtherGrain_UsaCstE,AGR,NA
+OtherGrain,OtherGrain_UsaCstE,NA,AWB
+OtherGrain,OtherGrain_UsaCstNE,AGR,NA
+OtherGrain,OtherGrain_UsaCstNE,NA,AWB
+OtherGrain,OtherGrain_UsaCstSE,AGR,NA
+OtherGrain,OtherGrain_UsaCstSE,NA,AWB
+OtherGrain,OtherGrain_UsaPacNW,AGR,NA
+OtherGrain,OtherGrain_UsaPacNW,NA,AWB
+Pork,Mixed,AGR,NA
+Poultry,Mixed,AGR,NA
+Rice,Rice_ArkWhtRedR,AGR,NA
+Rice,Rice_ArkWhtRedR,NA,AWB
+Rice,Rice_California,AGR,NA
+Rice,Rice_California,NA,AWB
+Rice,Rice_MissppRN,AGR,NA
+Rice,Rice_MissppRN,NA,AWB
+Rice,Rice_MissppRS,AGR,NA
+Rice,Rice_MissppRS,NA,AWB
+Rice,Rice_TexasCst,AGR,NA
+Rice,Rice_TexasCst,NA,AWB
+Rice,Rice_UsaCstSE,AGR,NA
+Rice,Rice_UsaCstSE,NA,AWB
+RootTuber,RootTuber_ArkWhtRedR,AGR,NA
+RootTuber,RootTuber_ArkWhtRedR,NA,AWB
+RootTuber,RootTuber_California,AGR,NA
+RootTuber,RootTuber_California,NA,AWB
+RootTuber,RootTuber_Caribbean,AGR,NA
+RootTuber,RootTuber_Caribbean,NA,AWB
+RootTuber,RootTuber_FraserR,AGR,NA
+RootTuber,RootTuber_FraserR,NA,AWB
+RootTuber,RootTuber_GreatBasin,AGR,NA
+RootTuber,RootTuber_GreatBasin,NA,AWB
+RootTuber,RootTuber_GreatLakes,AGR,NA
+RootTuber,RootTuber_GreatLakes,NA,AWB
+RootTuber,RootTuber_MexCstNW,AGR,NA
+RootTuber,RootTuber_MexCstNW,NA,AWB
+RootTuber,RootTuber_MissouriR,AGR,NA
+RootTuber,RootTuber_MissouriR,NA,AWB
+RootTuber,RootTuber_MissppRN,AGR,NA
+RootTuber,RootTuber_MissppRN,NA,AWB
+RootTuber,RootTuber_MissppRS,AGR,NA
+RootTuber,RootTuber_MissppRS,NA,AWB
+RootTuber,RootTuber_NelsonR,AGR,NA
+RootTuber,RootTuber_NelsonR,NA,AWB
+RootTuber,RootTuber_OhioR,AGR,NA
+RootTuber,RootTuber_OhioR,NA,AWB
+RootTuber,RootTuber_RioGrande,AGR,NA
+RootTuber,RootTuber_RioGrande,NA,AWB
+RootTuber,RootTuber_TennR,AGR,NA
+RootTuber,RootTuber_TennR,NA,AWB
+RootTuber,RootTuber_TexasCst,AGR,NA
+RootTuber,RootTuber_TexasCst,NA,AWB
+RootTuber,RootTuber_UsaColoRN,AGR,NA
+RootTuber,RootTuber_UsaColoRN,NA,AWB
+RootTuber,RootTuber_UsaColoRS,AGR,NA
+RootTuber,RootTuber_UsaColoRS,NA,AWB
+RootTuber,RootTuber_UsaCstE,AGR,NA
+RootTuber,RootTuber_UsaCstE,NA,AWB
+RootTuber,RootTuber_UsaCstNE,AGR,NA
+RootTuber,RootTuber_UsaCstNE,NA,AWB
+RootTuber,RootTuber_UsaCstSE,AGR,NA
+RootTuber,RootTuber_UsaCstSE,NA,AWB
+RootTuber,RootTuber_UsaPacNW,AGR,NA
+RootTuber,RootTuber_UsaPacNW,NA,AWB
+SheepGoat,Mixed,AGR,NA
+SheepGoat,Pastoral,AGR,NA
+Soybean,Soybean_ArkWhtRedR,AGR,NA
+Soybean,Soybean_ArkWhtRedR,NA,AWB
+Soybean,Soybean_GreatLakes,AGR,NA
+Soybean,Soybean_GreatLakes,NA,AWB
+Soybean,Soybean_MissouriR,AGR,NA
+Soybean,Soybean_MissouriR,NA,AWB
+Soybean,Soybean_MissppRN,AGR,NA
+Soybean,Soybean_MissppRN,NA,AWB
+Soybean,Soybean_MissppRS,AGR,NA
+Soybean,Soybean_MissppRS,NA,AWB
+Soybean,Soybean_NelsonR,AGR,NA
+Soybean,Soybean_NelsonR,NA,AWB
+Soybean,Soybean_OhioR,AGR,NA
+Soybean,Soybean_OhioR,NA,AWB
+Soybean,Soybean_RioGrande,AGR,NA
+Soybean,Soybean_RioGrande,NA,AWB
+Soybean,Soybean_TennR,AGR,NA
+Soybean,Soybean_TennR,NA,AWB
+Soybean,Soybean_TexasCst,AGR,NA
+Soybean,Soybean_TexasCst,NA,AWB
+Soybean,Soybean_UsaCstE,AGR,NA
+Soybean,Soybean_UsaCstE,NA,AWB
+Soybean,Soybean_UsaCstNE,AGR,NA
+Soybean,Soybean_UsaCstNE,NA,AWB
+Soybean,Soybean_UsaCstSE,AGR,NA
+Soybean,Soybean_UsaCstSE,NA,AWB
+SugarCrop,SugarCropC4_Caribbean,AGR,NA
+SugarCrop,SugarCropC4_Caribbean,NA,AWB
+SugarCrop,SugarCropC4_MissppRS,AGR,NA
+SugarCrop,SugarCropC4_MissppRS,NA,AWB
+SugarCrop,SugarCropC4_RioGrande,AGR,NA
+SugarCrop,SugarCropC4_RioGrande,NA,AWB
+SugarCrop,SugarCropC4_TexasCst,AGR,NA
+SugarCrop,SugarCropC4_TexasCst,NA,AWB
+SugarCrop,SugarCropC4_UsaCstSE,AGR,NA
+SugarCrop,SugarCropC4_UsaCstSE,NA,AWB
+SugarCrop,SugarCrop_California,AGR,NA
+SugarCrop,SugarCrop_California,NA,AWB
+SugarCrop,SugarCrop_GreatBasin,AGR,NA
+SugarCrop,SugarCrop_GreatBasin,NA,AWB
+SugarCrop,SugarCrop_GreatLakes,AGR,NA
+SugarCrop,SugarCrop_GreatLakes,NA,AWB
+SugarCrop,SugarCrop_MissouriR,AGR,NA
+SugarCrop,SugarCrop_MissouriR,NA,AWB
+SugarCrop,SugarCrop_MissppRN,AGR,NA
+SugarCrop,SugarCrop_MissppRN,NA,AWB
+SugarCrop,SugarCrop_NelsonR,AGR,NA
+SugarCrop,SugarCrop_NelsonR,NA,AWB
+SugarCrop,SugarCrop_UsaColoRN,AGR,NA
+SugarCrop,SugarCrop_UsaColoRN,NA,AWB
+SugarCrop,SugarCrop_UsaColoRS,AGR,NA
+SugarCrop,SugarCrop_UsaColoRS,NA,AWB
+SugarCrop,SugarCrop_UsaPacNW,AGR,NA
+SugarCrop,SugarCrop_UsaPacNW,NA,AWB
+UnmanagedLand,Deforest_ArkWhtRedR,NA,NA
+UnmanagedLand,Deforest_California,NA,NA
+UnmanagedLand,Deforest_Caribbean,NA,NA
+UnmanagedLand,Deforest_FraserR,NA,NA
+UnmanagedLand,Deforest_GreatBasin,NA,NA
+UnmanagedLand,Deforest_GreatLakes,NA,NA
+UnmanagedLand,Deforest_MexCstNW,NA,NA
+UnmanagedLand,Deforest_MissouriR,NA,NA
+UnmanagedLand,Deforest_MissppRN,NA,NA
+UnmanagedLand,Deforest_MissppRS,NA,NA
+UnmanagedLand,Deforest_NelsonR,NA,NA
+UnmanagedLand,Deforest_OhioR,NA,NA
+UnmanagedLand,Deforest_PacArctic,NA,NA
+UnmanagedLand,Deforest_RioGrande,NA,NA
+UnmanagedLand,Deforest_TennR,NA,NA
+UnmanagedLand,Deforest_TexasCst,NA,NA
+UnmanagedLand,Deforest_UsaColoRN,NA,NA
+UnmanagedLand,Deforest_UsaColoRS,NA,NA
+UnmanagedLand,Deforest_UsaCstE,NA,NA
+UnmanagedLand,Deforest_UsaCstNE,NA,NA
+UnmanagedLand,Deforest_UsaCstSE,NA,NA
+UnmanagedLand,Deforest_UsaPacNW,NA,NA
+UnmanagedLand,ForestFire_ArkWhtRedR,NA,NA
+UnmanagedLand,ForestFire_California,NA,NA
+UnmanagedLand,ForestFire_Caribbean,NA,NA
+UnmanagedLand,ForestFire_FraserR,NA,NA
+UnmanagedLand,ForestFire_GreatBasin,NA,NA
+UnmanagedLand,ForestFire_MexCstNW,NA,NA
+UnmanagedLand,ForestFire_MissouriR,NA,NA
+UnmanagedLand,ForestFire_MissppRN,NA,NA
+UnmanagedLand,ForestFire_MissppRS,NA,NA
+UnmanagedLand,ForestFire_NelsonR,NA,NA
+UnmanagedLand,ForestFire_OhioR,NA,NA
+UnmanagedLand,ForestFire_PacArctic,NA,NA
+UnmanagedLand,ForestFire_RioGrande,NA,NA
+UnmanagedLand,ForestFire_TennR,NA,NA
+UnmanagedLand,ForestFire_UsaColoRN,NA,NA
+UnmanagedLand,ForestFire_UsaColoRS,NA,NA
+UnmanagedLand,ForestFire_UsaCstE,NA,NA
+UnmanagedLand,ForestFire_UsaCstNE,NA,NA
+UnmanagedLand,ForestFire_UsaCstSE,NA,NA
+UnmanagedLand,ForestFire_UsaPacNW,NA,NA
+UnmanagedLand,GrasslandFires_ArkWhtRedR,NA,NA
+UnmanagedLand,GrasslandFires_California,NA,NA
+UnmanagedLand,GrasslandFires_Caribbean,NA,NA
+UnmanagedLand,GrasslandFires_FraserR,NA,NA
+UnmanagedLand,GrasslandFires_GreatBasin,NA,NA
+UnmanagedLand,GrasslandFires_GreatLakes,NA,NA
+UnmanagedLand,GrasslandFires_Hawaii,NA,NA
+UnmanagedLand,GrasslandFires_MexCstNW,NA,NA
+UnmanagedLand,GrasslandFires_MissouriR,NA,NA
+UnmanagedLand,GrasslandFires_MissppRN,NA,NA
+UnmanagedLand,GrasslandFires_MissppRS,NA,NA
+UnmanagedLand,GrasslandFires_NelsonR,NA,NA
+UnmanagedLand,GrasslandFires_OhioR,NA,NA
+UnmanagedLand,GrasslandFires_PacArctic,NA,NA
+UnmanagedLand,GrasslandFires_RioGrande,NA,NA
+UnmanagedLand,GrasslandFires_TennR,NA,NA
+UnmanagedLand,GrasslandFires_TexasCst,NA,NA
+UnmanagedLand,GrasslandFires_UsaColoRN,NA,NA
+UnmanagedLand,GrasslandFires_UsaColoRS,NA,NA
+UnmanagedLand,GrasslandFires_UsaCstE,NA,NA
+UnmanagedLand,GrasslandFires_UsaCstNE,NA,NA
+UnmanagedLand,GrasslandFires_UsaCstSE,NA,NA
+UnmanagedLand,GrasslandFires_UsaPacNW,NA,NA
+Vegetables,Vegetables_ArkWhtRedR,AGR,NA
+Vegetables,Vegetables_ArkWhtRedR,NA,AWB
+Vegetables,Vegetables_California,AGR,NA
+Vegetables,Vegetables_California,NA,AWB
+Vegetables,Vegetables_Caribbean,AGR,NA
+Vegetables,Vegetables_Caribbean,NA,AWB
+Vegetables,Vegetables_FraserR,AGR,NA
+Vegetables,Vegetables_FraserR,NA,AWB
+Vegetables,Vegetables_GreatBasin,AGR,NA
+Vegetables,Vegetables_GreatBasin,NA,AWB
+Vegetables,Vegetables_GreatLakes,AGR,NA
+Vegetables,Vegetables_GreatLakes,NA,AWB
+Vegetables,Vegetables_MexCstNW,AGR,NA
+Vegetables,Vegetables_MexCstNW,NA,AWB
+Vegetables,Vegetables_MissouriR,AGR,NA
+Vegetables,Vegetables_MissouriR,NA,AWB
+Vegetables,Vegetables_MissppRN,AGR,NA
+Vegetables,Vegetables_MissppRN,NA,AWB
+Vegetables,Vegetables_MissppRS,AGR,NA
+Vegetables,Vegetables_MissppRS,NA,AWB
+Vegetables,Vegetables_NelsonR,AGR,NA
+Vegetables,Vegetables_NelsonR,NA,AWB
+Vegetables,Vegetables_OhioR,AGR,NA
+Vegetables,Vegetables_OhioR,NA,AWB
+Vegetables,Vegetables_RioGrande,AGR,NA
+Vegetables,Vegetables_RioGrande,NA,AWB
+Vegetables,Vegetables_TennR,AGR,NA
+Vegetables,Vegetables_TennR,NA,AWB
+Vegetables,Vegetables_TexasCst,AGR,NA
+Vegetables,Vegetables_TexasCst,NA,AWB
+Vegetables,Vegetables_UsaColoRN,AGR,NA
+Vegetables,Vegetables_UsaColoRN,NA,AWB
+Vegetables,Vegetables_UsaColoRS,AGR,NA
+Vegetables,Vegetables_UsaColoRS,NA,AWB
+Vegetables,Vegetables_UsaCstE,AGR,NA
+Vegetables,Vegetables_UsaCstE,NA,AWB
+Vegetables,Vegetables_UsaCstNE,AGR,NA
+Vegetables,Vegetables_UsaCstNE,NA,AWB
+Vegetables,Vegetables_UsaCstSE,AGR,NA
+Vegetables,Vegetables_UsaCstSE,NA,AWB
+Vegetables,Vegetables_UsaPacNW,AGR,NA
+Vegetables,Vegetables_UsaPacNW,NA,AWB
+Wheat,Wheat_ArkWhtRedR,AGR,NA
+Wheat,Wheat_ArkWhtRedR,NA,AWB
+Wheat,Wheat_California,AGR,NA
+Wheat,Wheat_California,NA,AWB
+Wheat,Wheat_FraserR,AGR,NA
+Wheat,Wheat_FraserR,NA,AWB
+Wheat,Wheat_GreatBasin,AGR,NA
+Wheat,Wheat_GreatBasin,NA,AWB
+Wheat,Wheat_GreatLakes,AGR,NA
+Wheat,Wheat_GreatLakes,NA,AWB
+Wheat,Wheat_MexCstNW,AGR,NA
+Wheat,Wheat_MexCstNW,NA,AWB
+Wheat,Wheat_MissouriR,AGR,NA
+Wheat,Wheat_MissouriR,NA,AWB
+Wheat,Wheat_MissppRN,AGR,NA
+Wheat,Wheat_MissppRN,NA,AWB
+Wheat,Wheat_MissppRS,AGR,NA
+Wheat,Wheat_MissppRS,NA,AWB
+Wheat,Wheat_NelsonR,AGR,NA
+Wheat,Wheat_NelsonR,NA,AWB
+Wheat,Wheat_OhioR,AGR,NA
+Wheat,Wheat_OhioR,NA,AWB
+Wheat,Wheat_RioGrande,AGR,NA
+Wheat,Wheat_RioGrande,NA,AWB
+Wheat,Wheat_TennR,AGR,NA
+Wheat,Wheat_TennR,NA,AWB
+Wheat,Wheat_TexasCst,AGR,NA
+Wheat,Wheat_TexasCst,NA,AWB
+Wheat,Wheat_UsaColoRN,AGR,NA
+Wheat,Wheat_UsaColoRN,NA,AWB
+Wheat,Wheat_UsaColoRS,AGR,NA
+Wheat,Wheat_UsaColoRS,NA,AWB
+Wheat,Wheat_UsaCstE,AGR,NA
+Wheat,Wheat_UsaCstE,NA,AWB
+Wheat,Wheat_UsaCstNE,AGR,NA
+Wheat,Wheat_UsaCstNE,NA,AWB
+Wheat,Wheat_UsaCstSE,AGR,NA
+Wheat,Wheat_UsaCstSE,NA,AWB
+Wheat,Wheat_UsaPacNW,AGR,NA
+Wheat,Wheat_UsaPacNW,NA,AWB
+agricultural energy use,mobile,NA,NA
+agricultural energy use,stationary,NA,NA
+alumina,gas,NA,NA
+ammonia,gas,NA,NA
+chemical energy use,biomass,NA,NA
+chemical energy use,coal,NA,NA
+chemical energy use,gas,NA,NA
+chemical energy use,refined liquids,NA,NA
+comm cooling,gas,NA,NA
+comm heating,biomass,NA,NA
+comm heating,gas,NA,NA
+comm heating,refined liquids,NA,NA
+comm others,biomass,NA,NA
+comm others,coal,NA,NA
+comm others,gas,NA,NA
+comm others,refined liquids,NA,NA
+construction energy use,mobile,NA,NA
+construction energy use,stationary,NA,NA
+electricity,biomass,NA,NA
+electricity,coal,NA,NA
+electricity,gas,NA,NA
+electricity,refined liquids,NA,NA
+industrial processes,other industrial processes,NA,NA
+industrial processes,solvents,NA,NA
+iron and steel,BLASTFUR,NA,NA
+iron and steel,EAF with DRI,NA,NA
+iron and steel,EAF with scrap,NA,NA
+mining energy use,mobile,NA,NA
+mining energy use,stationary,NA,NA
+other industrial energy use,coal,NA,NA
+other industrial energy use,gas,NA,NA
+other industrial energy use,refined liquids,NA,NA
+process heat cement,biomass,NA,NA
+process heat cement,coal,NA,NA
+process heat cement,gas,NA,NA
+process heat cement,refined liquids,NA,NA
+process heat food processing,coal,NA,NA
+process heat food processing,gas,NA,NA
+process heat food processing,refined liquids,NA,NA
+process heat paper,coal,NA,NA
+process heat paper,gas,NA,NA
+process heat paper,refined liquids,NA,NA
+refining,biomass liquids,NA,NA
+refining,coal to liquids,NA,NA
+refining,gas to liquids,NA,NA
+resid heating TradBio_d1,traditional biomass,NA,NA
+resid heating TradBio_d10,traditional biomass,NA,NA
+resid heating TradBio_d2,traditional biomass,NA,NA
+resid heating TradBio_d3,traditional biomass,NA,NA
+resid heating TradBio_d4,traditional biomass,NA,NA
+resid heating TradBio_d5,traditional biomass,NA,NA
+resid heating TradBio_d6,traditional biomass,NA,NA
+resid heating TradBio_d7,traditional biomass,NA,NA
+resid heating TradBio_d8,traditional biomass,NA,NA
+resid heating TradBio_d9,traditional biomass,NA,NA
+resid heating modern_d1,gas,NA,NA
+resid heating modern_d1,refined liquids,NA,NA
+resid heating modern_d10,gas,NA,NA
+resid heating modern_d10,refined liquids,NA,NA
+resid heating modern_d2,gas,NA,NA
+resid heating modern_d2,refined liquids,NA,NA
+resid heating modern_d3,gas,NA,NA
+resid heating modern_d3,refined liquids,NA,NA
+resid heating modern_d4,gas,NA,NA
+resid heating modern_d4,refined liquids,NA,NA
+resid heating modern_d5,gas,NA,NA
+resid heating modern_d5,refined liquids,NA,NA
+resid heating modern_d6,gas,NA,NA
+resid heating modern_d6,refined liquids,NA,NA
+resid heating modern_d7,gas,NA,NA
+resid heating modern_d7,refined liquids,NA,NA
+resid heating modern_d8,gas,NA,NA
+resid heating modern_d8,refined liquids,NA,NA
+resid heating modern_d9,gas,NA,NA
+resid heating modern_d9,refined liquids,NA,NA
+resid others TradBio_d1,traditional biomass,NA,NA
+resid others TradBio_d10,traditional biomass,NA,NA
+resid others TradBio_d2,traditional biomass,NA,NA
+resid others TradBio_d3,traditional biomass,NA,NA
+resid others TradBio_d4,traditional biomass,NA,NA
+resid others TradBio_d5,traditional biomass,NA,NA
+resid others TradBio_d6,traditional biomass,NA,NA
+resid others TradBio_d7,traditional biomass,NA,NA
+resid others TradBio_d8,traditional biomass,NA,NA
+resid others TradBio_d9,traditional biomass,NA,NA
+resid others modern_d1,gas,NA,NA
+resid others modern_d1,refined liquids,NA,NA
+resid others modern_d10,gas,NA,NA
+resid others modern_d10,refined liquids,NA,NA
+resid others modern_d2,gas,NA,NA
+resid others modern_d2,refined liquids,NA,NA
+resid others modern_d3,gas,NA,NA
+resid others modern_d3,refined liquids,NA,NA
+resid others modern_d4,gas,NA,NA
+resid others modern_d4,refined liquids,NA,NA
+resid others modern_d5,gas,NA,NA
+resid others modern_d5,refined liquids,NA,NA
+resid others modern_d6,gas,NA,NA
+resid others modern_d6,refined liquids,NA,NA
+resid others modern_d7,gas,NA,NA
+resid others modern_d7,refined liquids,NA,NA
+resid others modern_d8,gas,NA,NA
+resid others modern_d8,refined liquids,NA,NA
+resid others modern_d9,gas,NA,NA
+resid others modern_d9,refined liquids,NA,NA
+trn_aviation_intl,International Aviation,NA,NA
+trn_freight,Domestic Ship,NA,NA
+trn_freight,Freight Rail,NA,NA
+trn_freight_road,Heavy truck,NA,NA
+trn_freight_road,Light truck,NA,NA
+trn_freight_road,Medium truck,NA,NA
+trn_pass,Domestic Aviation,NA,NA
+trn_pass,Passenger Rail,NA,NA
+trn_pass_road,Bus,NA,NA
+trn_pass_road_LDV,2W and 3W,NA,NA
+trn_pass_road_LDV_4W,Car,NA,NA
+trn_pass_road_LDV_4W,Large Car and Truck,NA,NA
+trn_shipping_intl,International Ship,NA,NA
+urban processes,landfills,NA,NA
+urban processes,waste_incineration,NA,NA
+urban processes,wastewater,NA,NA
+waste biomass for paper,biomass,NA,NA

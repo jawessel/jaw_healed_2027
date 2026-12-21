@@ -1,0 +1,6 @@
+﻿ESM,ESM_Input_Location,Output_Location,Reference_Dataset,Reference_Input_Location,Variable,Scenario,Ensemble,target_period,application_period,daily,monthly,stitched
+CanESM5,ref_plus/input/stitched_data,ref_plus/output,W5E5v2,input/obs_data,tas,GCAM82_reference,,1980-2014,2015-2100,TRUE,TRUE,TRUE
+,,,,,tasmin,co2_constr_global2,,,,,,
+,,,,,tasmax,co2_constr_global2_limCCS_global,,,,,,
+,,,,,,co2_constr_global2_limCDR_global,,,,,,
+,,,,,,GCAM82_reference_srm,,,,,,

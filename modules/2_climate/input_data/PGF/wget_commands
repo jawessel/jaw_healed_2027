@@ -1,0 +1,16 @@
+# this will download all years of data as individual netcdf files. these files must be aggregated into a single netcdf file (see combine_tas_files script) which will take about 40GB of storage.
+
+
+# for individual variables:
+
+wget -r -np -nd -c -N -A "*tas*" https://hydrology.soton.ac.uk/data/pgf/v3/0.25deg/daily/
+
+# wget -r -np -nd -c -N -A "*tmin*" https://hydrology.soton.ac.uk/data/pgf/v3/0.25deg/daily/
+
+# wget -r -np -nd -c -N -A "*tmax*" https://hydrology.soton.ac.uk/data/pgf/v3/0.25deg/daily/
+
+# for all three:
+
+wget -r -np -nd -c -N -A "*tas*,*tmin*,*tmax*" https://hydrology.soton.ac.uk/data/pgf/v3/0.25deg/daily/
+
+# other variables available here are: dlwrf, dswrf, prcp, pres, shum, wind.

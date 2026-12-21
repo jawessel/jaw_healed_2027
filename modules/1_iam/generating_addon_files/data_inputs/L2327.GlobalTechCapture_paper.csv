@@ -1,0 +1,18 @@
+# For paper sector, the remove fractions from A327.globaltech_co2capture are interpolated into all model years
+sector.name,subsector.name,technology,year,remove.fraction,storage.market
+waste biomass for paper,biomass,biomass CCS,2025,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2030,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2035,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2040,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2045,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2050,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2055,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2060,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2065,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2070,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2075,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2080,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2085,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2090,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2095,0.9,carbon-storage
+waste biomass for paper,biomass,biomass CCS,2100,0.9,carbon-storage

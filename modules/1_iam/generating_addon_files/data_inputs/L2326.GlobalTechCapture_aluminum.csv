@@ -1,0 +1,66 @@
+# For aluminum sector, the remove fractions from A326.globaltech_co2capture are interpolated into all model years
+sector.name,subsector.name,technology,year,remove.fraction,storage.market
+alumina,biomass,biomass CCS,2025,0.9,carbon-storage
+alumina,biomass,biomass CCS,2030,0.9,carbon-storage
+alumina,biomass,biomass CCS,2035,0.9,carbon-storage
+alumina,biomass,biomass CCS,2040,0.9,carbon-storage
+alumina,biomass,biomass CCS,2045,0.9,carbon-storage
+alumina,biomass,biomass CCS,2050,0.9,carbon-storage
+alumina,biomass,biomass CCS,2055,0.9,carbon-storage
+alumina,biomass,biomass CCS,2060,0.9,carbon-storage
+alumina,biomass,biomass CCS,2065,0.9,carbon-storage
+alumina,biomass,biomass CCS,2070,0.9,carbon-storage
+alumina,biomass,biomass CCS,2075,0.9,carbon-storage
+alumina,biomass,biomass CCS,2080,0.9,carbon-storage
+alumina,biomass,biomass CCS,2085,0.9,carbon-storage
+alumina,biomass,biomass CCS,2090,0.9,carbon-storage
+alumina,biomass,biomass CCS,2095,0.9,carbon-storage
+alumina,biomass,biomass CCS,2100,0.9,carbon-storage
+alumina,coal,coal CCS,2025,0.9,carbon-storage
+alumina,coal,coal CCS,2030,0.9,carbon-storage
+alumina,coal,coal CCS,2035,0.9,carbon-storage
+alumina,coal,coal CCS,2040,0.9,carbon-storage
+alumina,coal,coal CCS,2045,0.9,carbon-storage
+alumina,coal,coal CCS,2050,0.9,carbon-storage
+alumina,coal,coal CCS,2055,0.9,carbon-storage
+alumina,coal,coal CCS,2060,0.9,carbon-storage
+alumina,coal,coal CCS,2065,0.9,carbon-storage
+alumina,coal,coal CCS,2070,0.9,carbon-storage
+alumina,coal,coal CCS,2075,0.9,carbon-storage
+alumina,coal,coal CCS,2080,0.9,carbon-storage
+alumina,coal,coal CCS,2085,0.9,carbon-storage
+alumina,coal,coal CCS,2090,0.9,carbon-storage
+alumina,coal,coal CCS,2095,0.9,carbon-storage
+alumina,coal,coal CCS,2100,0.9,carbon-storage
+alumina,gas,gas CCS,2025,0.9,carbon-storage
+alumina,gas,gas CCS,2030,0.9,carbon-storage
+alumina,gas,gas CCS,2035,0.9,carbon-storage
+alumina,gas,gas CCS,2040,0.9,carbon-storage
+alumina,gas,gas CCS,2045,0.9,carbon-storage
+alumina,gas,gas CCS,2050,0.9,carbon-storage
+alumina,gas,gas CCS,2055,0.9,carbon-storage
+alumina,gas,gas CCS,2060,0.9,carbon-storage
+alumina,gas,gas CCS,2065,0.9,carbon-storage
+alumina,gas,gas CCS,2070,0.9,carbon-storage
+alumina,gas,gas CCS,2075,0.9,carbon-storage
+alumina,gas,gas CCS,2080,0.9,carbon-storage
+alumina,gas,gas CCS,2085,0.9,carbon-storage
+alumina,gas,gas CCS,2090,0.9,carbon-storage
+alumina,gas,gas CCS,2095,0.9,carbon-storage
+alumina,gas,gas CCS,2100,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2025,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2030,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2035,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2040,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2045,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2050,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2055,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2060,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2065,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2070,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2075,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2080,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2085,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2090,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2095,0.9,carbon-storage
+alumina,refined liquids,refined liquids CCS,2100,0.9,carbon-storage

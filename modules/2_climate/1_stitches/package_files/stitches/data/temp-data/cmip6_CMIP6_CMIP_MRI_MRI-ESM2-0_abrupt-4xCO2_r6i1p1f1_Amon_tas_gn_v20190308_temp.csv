@@ -1,0 +1,7 @@
+variable,experiment,units,frequency,ensemble,model,year,value
+tas,abrupt-4xCO2,K,mon,r6i1p1f1,MRI-ESM2-0,1850,287.38074575900447
+tas,abrupt-4xCO2,K,mon,r6i1p1f1,MRI-ESM2-0,1851,288.31019718436335
+tas,abrupt-4xCO2,K,mon,r6i1p1f1,MRI-ESM2-0,1852,288.7746703241661
+tas,abrupt-4xCO2,K,mon,r6i1p1f1,MRI-ESM2-0,1853,289.2322842333894
+tas,abrupt-4xCO2,K,mon,r6i1p1f1,MRI-ESM2-0,1854,289.40924196661996
+tas,abrupt-4xCO2,K,mon,r6i1p1f1,MRI-ESM2-0,1855,289.5343216954316

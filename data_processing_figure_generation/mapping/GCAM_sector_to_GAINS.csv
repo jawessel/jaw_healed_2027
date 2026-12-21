@@ -1,0 +1,175 @@
+sector,subsector,AGR,AWB,GAINS_sector,sector_abbrev
+agricultural energy use,,AGR,NA,0:Agriculture,AGR
+airCO2,,NA,NA,1:Energy,ENE
+alumina,,NA,NA,2:Industrial,IND
+ammonia,,NA,NA,2:Industrial,IND
+backup_electricity,,NA,NA,1:Energy,ENE
+Beef,,AGR,NA,0:Agriculture,AGR
+cement,,NA,NA,2:Industrial,IND
+chemical energy use,,NA,NA,2:Industrial,IND
+coal,,NA,NA,1:Energy,ENE
+comm heating,,NA,NA,4:Residential,RCO
+comm cooling,,NA,NA,4:Residential,RCO
+comm others,,NA,NA,4:Residential,RCO
+construction energy use,,NA,NA,2:Industrial,IND
+crude oil,,NA,NA,1:Energy,ENE
+Corn,,AGR,NA,0:Agriculture,AGR
+Corn,,NA,AWB,Agricultural_waste_burning,AWB
+csp_backup,,NA,NA,1:Energy,ENE
+Dairy,,AGR,NA,0:Agriculture,AGR
+district heat,,NA,NA,4:Residential,RCO
+elec_biomass (conv CCS),,NA,NA,1:Energy,ENE
+elec_biomass (conv),,NA,NA,1:Energy,ENE
+elec_biomass (IGCC CCS),,NA,NA,1:Energy,ENE
+elec_biomass (IGCC),,NA,NA,1:Energy,ENE
+elec_coal (conv pul CCS),,NA,NA,1:Energy,ENE
+elec_coal (conv pul),,NA,NA,1:Energy,ENE
+elec_coal (IGCC CCS),,NA,NA,1:Energy,ENE
+elec_coal (IGCC),,NA,NA,1:Energy,ENE
+elec_gas (CC CCS),,NA,NA,1:Energy,ENE
+elec_gas (CC),,NA,NA,1:Energy,ENE
+elec_gas (steam/CT),,NA,NA,1:Energy,ENE
+elec_refined liquids (CC CCS),,NA,NA,1:Energy,ENE
+elec_refined liquids (CC),,NA,NA,1:Energy,ENE
+elec_refined liquids (steam/CT),,NA,NA,1:Energy,ENE
+electricity,,NA,NA,1:Energy,ENE
+electricity_net_ownuse,,NA,NA,1:Energy,ENE
+FiberCrop,,AGR,NA,0:Agriculture,AGR
+FiberCrop,,NA,AWB,Agricultural_waste_burning,AWB
+FodderGrass,,AGR,NA,0:Agriculture,AGR
+FodderHerb,,AGR,NA,0:Agriculture,AGR
+Fruits,,AGR,NA,0:Agriculture,AGR
+Fruits,,NA,AWB,Agricultural_waste_burning,AWB
+gas pipeline,,NA,NA,1:Energy,ENE
+gas processing,,NA,NA,1:Energy,ENE
+H2 central production,,NA,NA,1:Energy,ENE
+H2 forecourt production,,NA,NA,1:Energy,ENE
+H2 wholesale dispensing,,NA,NA,1:Energy,ENE
+industrial processes,other industrial processes,NA,NA,2:Industrial,IND
+industrial processes,solvents,NA,NA,5:Solvents_production_and_application,SLV
+iron and steel,,NA,NA,2:Industrial,IND
+Legumes,,AGR,NA,0:Agriculture,AGR
+Legumes,,NA,AWB,Agricultural_waste_burning,AWB
+mining energy use,,NA,NA,2:Industrial,IND
+MiscCrop,,AGR,NA,0:Agriculture,AGR
+MiscCrop,,NA,AWB,Agricultural_waste_burning,AWB
+N fertilizer,,NA,NA,2:Industrial,IND
+natural gas,,NA,NA,1:Energy,ENE
+NutsSeeds,,AGR,NA,0:Agriculture,AGR
+NutsSeeds,,NA,AWB,Agricultural_waste_burning,AWB
+OilCrop,,AGR,NA,0:Agriculture,AGR
+OilCrop,,NA,AWB,Agricultural_waste_burning,AWB
+OilPalm,,AGR,NA,0:Agriculture,AGR
+OilPalm,,NA,AWB,Agricultural_waste_burning,AWB
+other industrial energy use,,NA,NA,2:Industrial,IND
+OtherGrain,,AGR,NA,0:Agriculture,AGR
+OtherGrain,,NA,AWB,Agricultural_waste_burning,AWB
+Pork,,AGR,NA,0:Agriculture,AGR
+Poultry,,AGR,NA,0:Agriculture,AGR
+process heat cement,,NA,NA,2:Industrial,IND
+process heat dac,,NA,NA,2:Industrial,IND
+process heat food processing,,NA,NA,2:Industrial,IND
+process heat paper,,NA,NA,2:Industrial,IND
+refining,,NA,NA,1:Energy,ENE
+regional biomass,,NA,NA,1:Energy,ENE
+regional biomassOil,,NA,NA,1:Energy,ENE
+regional corn for ethanol,,NA,NA,1:Energy,ENE
+regional sugar for ethanol,,NA,NA,1:Energy,ENE
+resid cooling modern_d1,,NA,NA,4:Residential,RCO
+resid cooling modern_d2,,NA,NA,4:Residential,RCO
+resid cooling modern_d3,,NA,NA,4:Residential,RCO
+resid cooling modern_d4,,NA,NA,4:Residential,RCO
+resid cooling modern_d5,,NA,NA,4:Residential,RCO
+resid cooling modern_d6,,NA,NA,4:Residential,RCO
+resid cooling modern_d7,,NA,NA,4:Residential,RCO
+resid cooling modern_d8,,NA,NA,4:Residential,RCO
+resid cooling modern_d9,,NA,NA,4:Residential,RCO
+resid cooling modern_d10,,NA,NA,4:Residential,RCO
+resid heating coal_d1,,NA,NA,4:Residential,RCO
+resid heating coal_d2,,NA,NA,4:Residential,RCO
+resid heating coal_d3,,NA,NA,4:Residential,RCO
+resid heating coal_d4,,NA,NA,4:Residential,RCO
+resid heating coal_d5,,NA,NA,4:Residential,RCO
+resid heating coal_d6,,NA,NA,4:Residential,RCO
+resid heating coal_d7,,NA,NA,4:Residential,RCO
+resid heating coal_d8,,NA,NA,4:Residential,RCO
+resid heating coal_d9,,NA,NA,4:Residential,RCO
+resid heating coal_d10,,NA,NA,4:Residential,RCO
+resid heating modern_d1,,NA,NA,4:Residential,RCO
+resid heating modern_d10,,NA,NA,4:Residential,RCO
+resid heating modern_d2,,NA,NA,4:Residential,RCO
+resid heating modern_d3,,NA,NA,4:Residential,RCO
+resid heating modern_d4,,NA,NA,4:Residential,RCO
+resid heating modern_d5,,NA,NA,4:Residential,RCO
+resid heating modern_d6,,NA,NA,4:Residential,RCO
+resid heating modern_d7,,NA,NA,4:Residential,RCO
+resid heating modern_d8,,NA,NA,4:Residential,RCO
+resid heating modern_d9,,NA,NA,4:Residential,RCO
+resid heating TradBio_d1,,NA,NA,4:Residential,RCO
+resid heating TradBio_d10,,NA,NA,4:Residential,RCO
+resid heating TradBio_d2,,NA,NA,4:Residential,RCO
+resid heating TradBio_d3,,NA,NA,4:Residential,RCO
+resid heating TradBio_d4,,NA,NA,4:Residential,RCO
+resid heating TradBio_d5,,NA,NA,4:Residential,RCO
+resid heating TradBio_d6,,NA,NA,4:Residential,RCO
+resid heating TradBio_d7,,NA,NA,4:Residential,RCO
+resid heating TradBio_d8,,NA,NA,4:Residential,RCO
+resid heating TradBio_d9,,NA,NA,4:Residential,RCO
+resid others coal_d1,,NA,NA,4:Residential,RCO
+resid others coal_d2,,NA,NA,4:Residential,RCO
+resid others coal_d3,,NA,NA,4:Residential,RCO
+resid others coal_d4,,NA,NA,4:Residential,RCO
+resid others coal_d5,,NA,NA,4:Residential,RCO
+resid others coal_d6,,NA,NA,4:Residential,RCO
+resid others coal_d7,,NA,NA,4:Residential,RCO
+resid others coal_d8,,NA,NA,4:Residential,RCO
+resid others coal_d9,,NA,NA,4:Residential,RCO
+resid others coal_d10,,NA,NA,4:Residential,RCO
+resid others modern_d1,,NA,NA,4:Residential,RCO
+resid others modern_d10,,NA,NA,4:Residential,RCO
+resid others modern_d2,,NA,NA,4:Residential,RCO
+resid others modern_d3,,NA,NA,4:Residential,RCO
+resid others modern_d4,,NA,NA,4:Residential,RCO
+resid others modern_d5,,NA,NA,4:Residential,RCO
+resid others modern_d6,,NA,NA,4:Residential,RCO
+resid others modern_d7,,NA,NA,4:Residential,RCO
+resid others modern_d8,,NA,NA,4:Residential,RCO
+resid others modern_d9,,NA,NA,4:Residential,RCO
+resid others TradBio_d1,,NA,NA,4:Residential,RCO
+resid others TradBio_d10,,NA,NA,4:Residential,RCO
+resid others TradBio_d2,,NA,NA,4:Residential,RCO
+resid others TradBio_d3,,NA,NA,4:Residential,RCO
+resid others TradBio_d4,,NA,NA,4:Residential,RCO
+resid others TradBio_d5,,NA,NA,4:Residential,RCO
+resid others TradBio_d6,,NA,NA,4:Residential,RCO
+resid others TradBio_d7,,NA,NA,4:Residential,RCO
+resid others TradBio_d8,,NA,NA,4:Residential,RCO
+resid others TradBio_d9,,NA,NA,4:Residential,RCO
+resource_production,,NA,NA,1:Energy,ENE
+Rice,,AGR,NA,0:Agriculture,AGR
+Rice,,NA,AWB,Agricultural_waste_burning,AWB
+RootTuber,,AGR,NA,0:Agriculture,AGR
+RootTuber,,NA,AWB,Agricultural_waste_burning,AWB
+SheepGoat,,AGR,NA,0:Agriculture,AGR
+Soybean,,AGR,NA,0:Agriculture,AGR
+Soybean,,NA,AWB,Agricultural_waste_burning,AWB
+SugarCrop,,AGR,NA,0:Agriculture,AGR
+SugarCrop,,NA,AWB,Agricultural_waste_burning,AWB
+trn_aviation_intl,,NA,NA,Aircraft,AIR
+trn_freight,,NA,NA,3:Transportation,TRA
+trn_freight_road,,NA,NA,3:Transportation,TRA
+trn_pass,Passenger Rail,NA,NA,3:Transportation,TRA
+trn_pass,Domestic Aviation,NA,NA,Aircraft,AIR
+trn_pass_road,,NA,NA,3:Transportation,TRA
+trn_pass_road_LDV,,NA,NA,3:Transportation,TRA
+trn_pass_road_LDV_4W,,NA,NA,3:Transportation,TRA
+trn_shipping_intl,,NA,NA,7:International_Shipping,SHP
+UnmanagedLand,ForestFire,NA,NA,Forest Burning,FRTB
+UnmanagedLand,GrasslandFires,NA,NA,Grassland Burning,SAVA
+UnmanagedLand,Deforest,NA,NA,Forest Burning,FRTB
+urban processes,,NA,NA,6:Waste,WST
+Vegetables,,AGR,NA,0:Agriculture,AGR
+Vegetables,,NA,AWB,Agricultural_waste_burning,AWB
+waste biomass for paper,,NA,NA,2:Industrial,IND
+Wheat,,AGR,NA,0:Agriculture,AGR
+Wheat,,NA,AWB,Agricultural_waste_burning,AWB

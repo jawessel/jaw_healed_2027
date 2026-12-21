@@ -1,0 +1,47 @@
+name: stitch
+channels:
+  - conda-forge
+  - defaults
+dependencies:
+  - geopandas
+  - numpy
+  - rasterio
+  - dask
+  - xesmf
+  - zarr
+  - plotly
+  - xarray
+  - pip
+  - python=3.9
+  - gcsfs
+  - distributed
+  - cartopy
+  - xagg
+  - seaborn
+  - h5netcdf
+  - fsspec
+  - tqdm
+  - ipykernel
+  - pandas
+  - cmocean
+  - intake
+  - scipy
+  - ipywidgets
+  - r-future.apply
+  - r-progressr
+  - r-dosnow
+  - r-pracma
+  - r-lubridate
+  - r-tidync
+  - intake-esm
+  - r-sf
+  - nco
+  - tomlkit
+  - openpyxl
+  - r-tidyverse
+  - r-zoo
+  - pyarrow
+  # Pin problematic packages to versions compatible with older GLIBCXX
+  - numba=0.56.4
+  - llvmlite=0.39.1
+  # note: using custom versions of stitches and basd, so don't install via conda/pip.

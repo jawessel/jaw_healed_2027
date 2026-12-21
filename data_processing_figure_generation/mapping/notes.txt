@@ -1,0 +1,9 @@
+Mapping files
+
+sequest_mapping			manual, mapping all biomass to BECCS
+GCAM_sector_to_EDGAR		manual, based on Huang et al. previous version
+iso_GCAM_regID			unchanged GCAM file
+GCAM_region_names		unchanged GCAM file
+disease_categories		manual, based on Huang et al. previous version
+country_to_heat_region		direct from MimiGIVE (https://github.com/rffscghg/MimiGIVE.jl), but added additional countries from iso_GCAM_regID. also changed Japan and Korea to East Asia instead of Australia/Oceania
+sector_mapping_v3		mapping file used in Huang et al.
