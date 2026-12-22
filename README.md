@@ -10,6 +10,8 @@
 
 See README files in each directory for more detailed instructions on setting up and running the modeling workflow
 
+In general, any compressed zip files should be opened up prior to running code.
+
 
 
 ## modules
