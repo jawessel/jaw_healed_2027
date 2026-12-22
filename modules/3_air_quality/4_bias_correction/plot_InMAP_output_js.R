@@ -105,9 +105,9 @@ if (nrow(grid_lookup) != nrow(inmap_sf) ||
     !identical(grid_lookup$grid_id, seq_len(nrow(inmap_sf)))) {
   stop("Could not establish a one-to-one InMAP grid lookup")}
 
-inmap_values <- as.numeric(inmap_sf$TotalPM25) # XX
+inmap_values <- as.numeric(inmap_sf$TotalPM25)
 inmap_table <- copy(grid_lookup)
-inmap_table[, `:=`(year = 2021L, PM25 = inmap_values)] # XX
+inmap_table[, `:=`(year = 2021L, PM25 = inmap_values)]
 
 coordinate_columns <- c("longitude", "latitude", "xmin", "xmax", "ymin", "ymax","grid_width", "grid_height")
 inmap_csv <- copy(inmap_table)
@@ -209,13 +209,13 @@ make_pm25_map <- function(map_sf, title) {
 
 
 inmap_plot_sf <- inmap_sf
-inmap_plot_sf$TotalPM25 <- inmap_values # XX
+inmap_plot_sf$TotalPM25 <- inmap_values
 p_inmap_global <- make_pm25_map(inmap_plot_sf, paste0("InMAP PM2.5 concentrations: ",scenario," (",year,")"))
 atomic_ggsave(p_inmap_global, inmap_global_png_file)
 
 
 satellite_plot_sf <- inmap_sf
-satellite_plot_sf$TotalPM25 <- satellite$PM25 # XX
+satellite_plot_sf$TotalPM25 <- satellite$PM25
 p_satellite_global <- make_pm25_map(satellite_plot_sf, "Satellite PM2.5 concentrations (2019-2023 mean)")
 atomic_ggsave(p_satellite_global, satellite_global_png_file)
 

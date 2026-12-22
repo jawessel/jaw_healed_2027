@@ -88,7 +88,7 @@ for (scen in scenarios) {
     
     mort_0_iso <- read.csv(paste0("../data_inputs/HIA/mort_0/COPD_SSP2_mort_0.csv"),stringsAsFactors=F) %>% mutate(iso = replace(iso, iso == 'ROU', 'ROM'))
     common.region <- intersect(unique(pm2p5$iso), unique(mort_0_iso$iso)) ### note: pm2p5 missing DMA because it's not in SSP pop files (also not in IFs)
-    pm2p5 <- pm2p5 %>% filter(iso %in% common.region) %>% arrange(iso) %>% ### XX: pm2p5 missing SGP (Singapore), bundled in grid cell structure
+    pm2p5 <- pm2p5 %>% filter(iso %in% common.region) %>% arrange(iso) %>% ### pm2p5 missing SGP (Singapore) as separate country, bundled in grid cell structure
       mutate(gridpop = pop_weight * total) %>%
       mutate(gpop_wt = gridpop / sum(gridpop) ) %>%
       mutate(grid_wt_pm = gpop_wt * PM_TOT)

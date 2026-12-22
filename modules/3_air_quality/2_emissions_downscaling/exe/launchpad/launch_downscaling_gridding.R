@@ -13,7 +13,7 @@
 # 0. Read in global settings and headers ----------------------------------
 
 # append libPaths to find env pkgs
-.libPaths(c("/scratch/gpfs/WEIPENG/.conda-jw8664/envs/r_dnscl/lib/R/library", .libPaths()))
+#.libPaths(c("<path-to-conda>/envs/r_dnscl/lib/R/library", .libPaths()))
 
 # Must be run from the emissions_downscaling/input directory
 if ( !endsWith( getwd(), '/input' ) ) setwd( 'input' )

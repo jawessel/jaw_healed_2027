@@ -27,6 +27,8 @@
 # the conda environment "r_dnscl" was used to install the necessary dependencies. (run the install_deps.R script)
 conda activate r_dnscl
 
+# may need to edit ./exe/launchpad/launch_downscaling_gridding.R and append to libPaths if having trouble connecting to conda env
+
 # running individual pollutants (GCAM paths and final-output paths are not updated here):
 #Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R GCAM82 Harmonized-DB IAM_emissions/GCAM/GCAM_output_reference.xlsx ../final-output/module-B/Sulfur/ ../final-output/module-C/Sulfur/ gridding Sulfur  
 #Rscript --no-save --no-restore exe/launchpad/launch_downscaling_gridding.R GCAM82 Harmonized-DB IAM_emissions/GCAM/GCAM_output_reference.xlsx ../final-output/module-B/BC/ ../final-output/module-C/BC/ gridding BC

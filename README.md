@@ -1,3 +1,11 @@
+Modeling workflow with input data, results, and code for running modeling workflow, processing model outputs, and generating figures for Wessel, Guo, Keller, Shiwang, Srikrishnan, and Peng. "Substituting solar geoengineering for emission reduction increases human mortality through higher air pollution".
+
+
+
+Fully reproducing the workflow requires also downloading the "Intermediate model outputs" Zenodo repository that accompanies the same publication.
+
+
+
 # Directory structure
 
 

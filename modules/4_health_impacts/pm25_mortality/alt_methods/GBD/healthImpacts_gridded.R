@@ -136,7 +136,7 @@ run_grhealthImpacts <- function(scen, scen_ssp=2, correct_bias=TRUE) {
                                 `40-44`, `45-49`, `50-54`, `55-59`, `60-64`, `65-69`, `70-74`, `75-79`, `80-84`, `85-89`, `90-94`, `95+`)
       
       common.region <- intersect(unique(pm2p5$iso), unique(COPD_SSP2_mort_0$iso)) ### note: pm2p5 missing DMA because it's not in SSP pop files (also not in IFs)
-      pm2p5 <- pm2p5 %>% filter(iso %in% common.region) %>% arrange(iso) ### XX: pm2p5 missing SGP (Singapore), bundled in grid cell structure
+      pm2p5 <- pm2p5 %>% filter(iso %in% common.region) %>% arrange(iso) ### pm2p5 missing SGP (Singapore) as separate country, bundled in grid cell structure
       
       if(year=="2020"){y <- "2021"}else{y <- year} #GCAM8 uses 2021 instead of 2020
 

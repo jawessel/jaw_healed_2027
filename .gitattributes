@@ -18,6 +18,7 @@ modules/2_climate/input_data/SSP2_pop_gdp_by_IR.nc4 filter=lfs diff=lfs merge=lf
 modules/4_health_impacts/pm25_mortality/alt_methods/TM5_FASST.zip filter=lfs diff=lfs merge=lfs -text
 modules/4_health_impacts/temperature_mortality/alt_methods/non_bias_corrected/IR_mortrate.zip filter=lfs diff=lfs merge=lfs -text
 modules/4_health_impacts/temperature_mortality/outputs/IR_mortrate_redvln.zip filter=lfs diff=lfs merge=lfs -text
-modules/4_health_impacts/temperature_mortality/outputs/IR_mortrate.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/temperature_mortality/outputs/IR_mortrate1.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/temperature_mortality/outputs/IR_mortrate2.zip filter=lfs diff=lfs merge=lfs -text
 data_processing_figure_generation/processed_data/temperature_mortality/main/main_tmort_bycountry_with_cumul.csv filter=lfs diff=lfs merge=lfs -text
 data_processing_figure_generation/processed_data/temperature_mortality/redvln/redvln_tmort_bycountry_with_cumul.csv filter=lfs diff=lfs merge=lfs -text
