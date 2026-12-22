@@ -22,3 +22,19 @@ modules/4_health_impacts/temperature_mortality/outputs/IR_mortrate1.zip filter=l
 modules/4_health_impacts/temperature_mortality/outputs/IR_mortrate2.zip filter=lfs diff=lfs merge=lfs -text
 data_processing_figure_generation/processed_data/temperature_mortality/main/main_tmort_bycountry_with_cumul.csv filter=lfs diff=lfs merge=lfs -text
 data_processing_figure_generation/processed_data/temperature_mortality/redvln/redvln_tmort_bycountry_with_cumul.csv filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/alt_methods/GBD/gridded_aq_mort_gbd.zip
+git[[:space:]]lfs[[:space:]]track[[:space:]]modules/4_health_impacts/pm25_mortality/alt_methods/non_bias_corrected/TotalPM25_nonba.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/alt_methods/non_bias_corrected/TotalPM25_nonba_mtfr.zip
+git[[:space:]]lfs[[:space:]]track[[:space:]]modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/TotalPM25_bc.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/TotalPM25_bc_mtfr.zip
+git[[:space:]]lfs[[:space:]]track[[:space:]]modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/TotalPM25_bc_shift10L_redvln.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/TotalPM25_bc_shift20L_redvln.zip
+git[[:space:]]lfs[[:space:]]track[[:space:]]modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/TotalPM25_bc_shift5L_redvln.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/TotalPM25_bc_shift5L_redvln_mtfr.zip
+git[[:space:]]lfs[[:space:]]track[[:space:]]modules/4_health_impacts/temperature_mortality/alt_methods/non_bias_corrected/IR_mortrate.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/temperature_mortality/outputs/2100_montecarlo/ghg_constr_incLUC_limCCS_strict.zip
+git[[:space:]]lfs[[:space:]]track[[:space:]]modules/4_health_impacts/temperature_mortality/outputs/2100_montecarlo/reference.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/temperature_mortality/outputs/2100_montecarlo/reference_srm.zip
+git[[:space:]]lfs[[:space:]]track[[:space:]]modules/4_health_impacts/temperature_mortality/outputs/IR_mortrate1.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/temperature_mortality/outputs/IR_mortrate2.zip
+git[[:space:]]lfs[[:space:]]track[[:space:]]modules/4_health_impacts/temperature_mortality/outputs/IR_mortrate_redvln.zip filter=lfs diff=lfs merge=lfs -text
