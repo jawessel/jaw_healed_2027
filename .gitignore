@@ -9,13 +9,13 @@ renv
 intermediate_model_outputs
 
 ### tracked with git lfs: ###
-##modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/*.zip
-##modules/4_health_impacts/pm25_mortality/alt_methods/GBD/*.zip
-##modules/4_health_impacts/pm25_mortality/alt_methods/non_bias_corrected/*.zip
-##modules/4_health_impacts/pm25_mortality/alt_methods/TM5_FASST.zip
-##modules/4_health_impacts/temperature_mortality/outputs/2100_montecarlo/*.zip
-##modules/4_health_impacts/temperature_mortality/outputs/*.zip
-##modules/4_health_impacts/temperature_mortality/alt_methods/non_bias_corrected/IR_mortrate.zip
-##modules/2_climate/input_data/SSP2_pop_gdp_by_IR.nc4
-##data_processing_figure_generation/processed_data/temperature_mortality/main/main_tmort_bycountry_with_cumul.csv
-##data_processing_figure_generation/processed_data/temperature_mortality/redvln/redvln_tmort_bycountry_with_cumul.csv
+#modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/*.zip
+#modules/4_health_impacts/pm25_mortality/alt_methods/GBD/*.zip
+#modules/4_health_impacts/pm25_mortality/alt_methods/non_bias_corrected/*.zip
+#modules/4_health_impacts/pm25_mortality/alt_methods/TM5_FASST.zip
+#modules/4_health_impacts/temperature_mortality/outputs/2100_montecarlo/*.zip
+#modules/4_health_impacts/temperature_mortality/outputs/*.zip
+#modules/4_health_impacts/temperature_mortality/alt_methods/non_bias_corrected/IR_mortrate.zip
+#modules/2_climate/input_data/SSP2_pop_gdp_by_IR.nc4
+#data_processing_figure_generation/processed_data/temperature_mortality/main/main_tmort_bycountry_with_cumul.csv
+#data_processing_figure_generation/processed_data/temperature_mortality/redvln/redvln_tmort_bycountry_with_cumul.csv
