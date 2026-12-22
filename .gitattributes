@@ -1,2 +1,23 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+modules/4_health_impacts/temperature_mortality/outputs/2100_monte_carlo/*.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/TotalPM25_bc_mtfr.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/TotalPM25_bc_shift10L_redvln.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/TotalPM25_bc_shift20L_redvln.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/TotalPM25_bc_shift5L_redvln.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/TotalPM25_bc_shift5L_redvln_mtfr.zip filter=lfs diff=lfs merge=lfs -text
+ filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/outputs/gridded_aq_mort/TotalPM25_bc.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/alt_methods/GBD/gridded_aq_mort_gbd.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/alt_methods/non_bias_corrected/TotalPM25_nonba.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/alt_methods/non_bias_corrected/TotalPM25_nonba_mtfr.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/temperature_mortality/outputs/2100_montecarlo/ghg_constr_incLUC_limCCS_strict.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/temperature_mortality/outputs/2100_montecarlo/reference.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/temperature_mortality/outputs/2100_montecarlo/reference_srm.zip filter=lfs diff=lfs merge=lfs -text
+modules/2_climate/input_data/SSP2_pop_gdp_by_IR.nc4 filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/pm25_mortality/alt_methods/TM5_FASST.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/temperature_mortality/alt_methods/non_bias_corrected/IR_mortrate.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/temperature_mortality/outputs/IR_mortrate_redvln.zip filter=lfs diff=lfs merge=lfs -text
+modules/4_health_impacts/temperature_mortality/outputs/IR_mortrate.zip filter=lfs diff=lfs merge=lfs -text
+data_processing_figure_generation/processed_data/temperature_mortality/main/main_tmort_bycountry_with_cumul.csv filter=lfs diff=lfs merge=lfs -text
+data_processing_figure_generation/processed_data/temperature_mortality/redvln/redvln_tmort_bycountry_with_cumul.csv filter=lfs diff=lfs merge=lfs -text
